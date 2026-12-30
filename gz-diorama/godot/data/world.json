@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "title": {
+    "zh": "广州 · 新中轴",
+    "en": "Guangzhou · New Central Axis"
+  },
+  "projection": {
+    "type": "iso_2to1_uniform_metric",
+    "orientation": "compass_accurate_A",
+    "lat0": 23.124,
+    "lon0": 113.3193,
+    "isoUnitsPerMeter": 0.225,
+    "metersPerUnit": 4.4444,
+    "northVector": [16, -8],
+    "eastVector": [16, 8],
+    "southVector": [-16, 8],
+    "westVector": [-16, -8],
+    "tileW": 32,
+    "tileH": 16,
+    "halfW": 16,
+    "halfH": 8
+  },
+  "defaultDistrict": "central_axis",
+  "palette": "aseprite/palettes/gz_paper.gpl",
+  "manifest": "assets/iso/manifest.json",
+  "camera": {
+    "defaultCenter": [40, 20],
+    "defaultZoom": 0.80,
+    "minZoom": 0.50,
+    "maxZoom": 4.0,
+    "zoomPresets": [1, 2, 3, 4],
+    "panBounds": {
+      "minX": -1200,
+      "maxX": 1240,
+      "minY": -820,
+      "maxY": 860
+    }
+  },
+  "districts": [
+    {
+      "id": "central_axis",
+      "nameZh": "新中轴线 · 珠江两岸",
+      "nameEn": "New Central Axis & Pearl River",
+      "status": "active",
+      "data": "data/districts/central_axis.json",
+      "worldOffset": [0, 0],
+      "canvas": { "width": 1792, "height": 1152, "origin": [-896, -544] }
+    },
+    {
+      "id": "yuexiu_oldtown",
+      "nameZh": "越秀老城",
+      "nameEn": "Yuexiu Historic Quarter",
+      "subtitleZh": "骑楼 · 镇海楼 · 东山口",
+      "status": "planned",
+      "worldOffset": [-880, -340],
+      "footprintHint": [[-1080, -420], [-740, -520], [-610, -240], [-950, -140]]
+    },
+    {
+      "id": "pazhou_east",
+      "nameZh": "琶洲东翼",
+      "nameEn": "Pazhou Innovation Bay",
+      "subtitleZh": "广交会馆 · 琶洲西区",
+      "status": "planned",
+      "worldOffset": [600, 480],
+      "footprintHint": [[280, 340], [740, 360], [880, 620], [420, 620]]
+    },
+    {
+      "id": "baiyun_north",
+      "nameZh": "白云山麓",
+      "nameEn": "Baiyun Mountain Foothills",
+      "subtitleZh": "云道 · 摩星岭北脊",
+      "status": "planned",
+      "worldOffset": [780, -520],
+      "footprintHint": [[520, -640], [980, -700], [1080, -420], [640, -380]]
+    },
+    {
+      "id": "haizhu_wetland",
+      "nameZh": "海珠湿地",
+      "nameEn": "Haizhu Wetland Park",
+      "subtitleZh": "万亩果林 · 城央绿心",
+      "status": "planned",
+      "worldOffset": [-460, 560],
+      "footprintHint": [[-720, 440], [-240, 440], [-140, 700], [-640, 700]]
+    }
+  ],
+  "cartographicHints": {
+    "riverContinuationWest": [
+      [-675, -18],
+      [-840, -96],
+      [-1030, -158],
+      [-1220, -196]
+    ],
+    "riverContinuationEast": [
+      [180, 370],
+      [420, 445],
+      [700, 512],
+      [1040, 558]
+    ],
+    "axisMeridianLine": {
+      "label": "113.319°E",
+      "startWorld": [760, -380],
+      "endWorld": [-620, 310]
+    }
+  }
+}

@@ -1,0 +1,2165 @@
+{
+  "id": "central_axis",
+  "version": 3,
+  "nameZh": "广州新中轴线 · 中信至广州塔（实测 OSM 版）",
+  "nameEn": "Guangzhou New Central Axis (Real OSM Geometry)",
+  "projection": {
+    "type": "iso_2to1_uniform_metric",
+    "lat0": 23.124,
+    "lon0": 113.3193,
+    "isoUnitsPerMeter": 0.225,
+    "metersPerUnit": 4.4444
+  },
+  "grid": {
+    "width": 72,
+    "height": 74,
+    "tileW": 32,
+    "tileH": 16,
+    "center": [
+      35.5,
+      36.5
+    ],
+    "orientation": "compass_accurate_A"
+  },
+  "canvas": {
+    "width": 1792,
+    "height": 1152,
+    "origin": [
+      -896,
+      -544
+    ],
+    "anchor": [
+      896,
+      544
+    ],
+    "cliffHeight": 26,
+    "riverDrop": 5
+  },
+  "plates": {
+    "groundDay": "assets/iso/tiles/diorama_ground_day.png",
+    "groundNormal": "assets/iso/tiles/diorama_ground_n.png",
+    "riverBed": "assets/iso/tiles/diorama_river_bed.png",
+    "riverMask": "assets/iso/tiles/diorama_river_mask.png",
+    "islandClip": "assets/iso/tiles/diorama_island_clip.png"
+  },
+  "fabricManifest": "assets/iso/fabric/manifest.json",
+  "cameraPresets": [
+    {
+      "id": "overview",
+      "key": "1",
+      "labelZh": "全景",
+      "labelEn": "Overview",
+      "center": [
+        40,
+        20
+      ],
+      "zoom": 0.8
+    },
+    {
+      "id": "north_crown",
+      "key": "2",
+      "labelZh": "中信·天体",
+      "labelEn": "CITIC & Tianhe",
+      "center": [
+        410,
+        -205
+      ],
+      "zoom": 2.0
+    },
+    {
+      "id": "cbd_core",
+      "key": "3",
+      "labelZh": "花城·双塔",
+      "labelEn": "Huacheng & Twin Towers",
+      "center": [
+        -85,
+        38
+      ],
+      "zoom": 2.0
+    },
+    {
+      "id": "pearl_river",
+      "key": "4",
+      "labelZh": "珠江·海心沙",
+      "labelEn": "Pearl River & Haixinsha",
+      "center": [
+        -225,
+        165
+      ],
+      "zoom": 2.0
+    },
+    {
+      "id": "canton_tower",
+      "key": "5",
+      "labelZh": "广州塔",
+      "labelEn": "Canton Tower",
+      "center": [
+        -385,
+        150
+      ],
+      "zoom": 2.0
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "east_station_waterfall",
+      "nameZh": "东站水景瀑布",
+      "nameEn": "Guangzhou East Station Waterfall",
+      "zone": "north_crown",
+      "owner": "landmark-north",
+      "grid": [
+        35,
+        7
+      ],
+      "osmCenter": [
+        631.4,
+        -314.8
+      ],
+      "world": [
+        631,
+        -296
+      ],
+      "sortY": -315,
+      "footprint": [
+        4,
+        1
+      ],
+      "realHeightM": 8,
+      "scaledHeightPx": 10,
+      "sprite": {
+        "day": "assets/iso/landmarks/east_station_waterfall.png",
+        "normal": "assets/iso/landmarks/east_station_waterfall_n.png",
+        "emit": "assets/iso/landmarks/east_station_waterfall_emit.png",
+        "suggestedCanvas": [
+          112,
+          64
+        ],
+        "anchor": [
+          56,
+          56
+        ]
+      },
+      "captionZh": "天河飘绢临轴飞泻，以水幕光影开启新中轴。",
+      "captionEn": "Tianhe Piaojuan glass-wall waterfall opening the northern axis.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#8FD3E8"
+    },
+    {
+      "id": "sinopec_tower",
+      "code": "F01",
+      "nameZh": "中石化大厦",
+      "nameEn": "Sinopec Tower",
+      "zone": "tianhe_north",
+      "owner": "landmark-north",
+      "osmCenter": [
+        378.7,
+        -279.8
+      ],
+      "world": [
+        378.7,
+        -279.8
+      ],
+      "sortY": -279.8,
+      "realHeightM": 180,
+      "scaledHeightPx": 56,
+      "sprite": {
+        "day": "assets/iso/landmarks/sinopec_tower.png",
+        "normal": "assets/iso/landmarks/sinopec_tower_n.png",
+        "emit": "assets/iso/landmarks/sinopec_tower_emit.png",
+        "suggestedCanvas": [
+          56,
+          88
+        ],
+        "anchor": [
+          28,
+          72
+        ]
+      },
+      "captionZh": "新月双翼石冠环抱蓝灰弧幕，天河北西翼的能源地标。",
+      "captionEn": "Crescent-winged stone crown framing blue-grey curved glass in Tianhe North.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "metro_mayors_plaza",
+      "code": "F02",
+      "nameZh": "大都会广场·中国市长大厦",
+      "nameEn": "Metro Plaza & China Mayors Tower",
+      "zone": "tianhe_north",
+      "owner": "landmark-north",
+      "osmCenter": [
+        458.7,
+        -279.3
+      ],
+      "world": [
+        458.7,
+        -279.3
+      ],
+      "sortY": -279.3,
+      "realHeightM": 199,
+      "scaledHeightPx": 60,
+      "sprite": {
+        "day": "assets/iso/landmarks/metro_mayors_plaza.png",
+        "normal": "assets/iso/landmarks/metro_mayors_plaza_n.png",
+        "emit": "assets/iso/landmarks/metro_mayors_plaza_emit.png",
+        "suggestedCanvas": [
+          72,
+          96
+        ],
+        "anchor": [
+          36,
+          76
+        ]
+      },
+      "captionZh": "银白竖梃主塔携手香槟金市长大厦，古典山花门廊映照天河北。",
+      "captionEn": "Silver-mullion tower paired with golden stone China Mayors Tower and pediment portico.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#E0B46C"
+    },
+    {
+      "id": "citic_plaza",
+      "nameZh": "中信广场",
+      "nameEn": "CITIC Plaza",
+      "zone": "north_crown",
+      "owner": "landmark-north",
+      "grid": [
+        35,
+        11
+      ],
+      "osmCenter": [
+        516.2,
+        -257.2
+      ],
+      "world": [
+        516,
+        -229
+      ],
+      "sortY": -257,
+      "footprint": [
+        5,
+        2
+      ],
+      "realHeightM": 390,
+      "scaledHeightPx": 110,
+      "sprite": {
+        "day": "assets/iso/landmarks/citic_plaza.png",
+        "normal": "assets/iso/landmarks/citic_plaza_n.png",
+        "emit": "assets/iso/landmarks/citic_plaza_emit.png",
+        "suggestedCanvas": [
+          144,
+          160
+        ],
+        "anchor": [
+          72,
+          152
+        ]
+      },
+      "captionZh": "碧玉玻璃与双尖顶，铭刻天河崛起的黄金年代。",
+      "captionEn": "Turquoise glass and twin spires crowning the northern skyline.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#5CB7B8"
+    },
+    {
+      "id": "victory_plaza",
+      "code": "F04",
+      "nameZh": "维多利广场",
+      "nameEn": "Victory Plaza",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "osmCenter": [
+        247.7,
+        -214.2
+      ],
+      "world": [
+        247.7,
+        -214.2
+      ],
+      "sortY": -214.2,
+      "realHeightM": 223,
+      "scaledHeightPx": 62,
+      "sprite": {
+        "day": "assets/iso/landmarks/victory_plaza.png",
+        "normal": "assets/iso/landmarks/victory_plaza_n.png",
+        "emit": "assets/iso/landmarks/victory_plaza_emit.png",
+        "suggestedCanvas": [
+          64,
+          96
+        ],
+        "anchor": [
+          32,
+          78
+        ]
+      },
+      "captionZh": "阶梯方冠与浅灰密格双塔，点亮体育西路北口繁华门户。",
+      "captionEn": "Light-grey grid twin towers with stepped box crowns anchoring Tiyu West.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#D6CCB6"
+    },
+    {
+      "id": "tianhe_sports_center",
+      "nameZh": "天河体育中心",
+      "nameEn": "Tianhe Sports Center",
+      "zone": "sports_green",
+      "owner": "landmark-north",
+      "grid": [
+        35,
+        15
+      ],
+      "osmCenter": [
+        415.0,
+        -205.7
+      ],
+      "world": [
+        415,
+        -162
+      ],
+      "sortY": -206,
+      "footprint": [
+        6,
+        5
+      ],
+      "realHeightM": 34,
+      "scaledHeightPx": 18,
+      "sprite": {
+        "day": "assets/iso/landmarks/tianhe_sports_center.png",
+        "normal": "assets/iso/landmarks/tianhe_sports_center_n.png",
+        "emit": "assets/iso/landmarks/tianhe_sports_center_emit.png",
+        "suggestedCanvas": [
+          192,
+          128
+        ],
+        "anchor": [
+          96,
+          120
+        ]
+      },
+      "captionZh": "绿荫环抱的白色碗形赛场，几代广府人的沸腾记忆。",
+      "captionEn": "White oval bowl cradled by Tianhe's emerald park.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#EFECE4"
+    },
+    {
+      "id": "teemall",
+      "nameZh": "天河城",
+      "nameEn": "Teemall & Teem Tower",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "grid": [
+        31,
+        21
+      ],
+      "osmCenter": [
+        227.5,
+        -162.6
+      ],
+      "world": [
+        228,
+        -139
+      ],
+      "sortY": -163,
+      "footprint": [
+        3,
+        3
+      ],
+      "realHeightM": 195,
+      "scaledHeightPx": 58,
+      "sprite": {
+        "day": "assets/iso/landmarks/teemall.png",
+        "normal": "assets/iso/landmarks/teemall_n.png",
+        "emit": "assets/iso/landmarks/teemall_emit.png",
+        "suggestedCanvas": [
+          112,
+          112
+        ],
+        "anchor": [
+          56,
+          104
+        ]
+      },
+      "captionZh": "天河商圈的常青坐标，岁末灯火永远热闹。",
+      "captionEn": "Tianhe's enduring commercial anchor glowing into the night.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#D6CCB6"
+    },
+    {
+      "id": "banghua_global",
+      "code": "F13",
+      "nameZh": "邦华环球广场",
+      "nameEn": "Banghua Global Plaza",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        -110.7,
+        -137.3
+      ],
+      "world": [
+        -110.7,
+        -137.3
+      ],
+      "sortY": -137.3,
+      "realHeightM": 172,
+      "scaledHeightPx": 50,
+      "sprite": {
+        "day": "assets/iso/landmarks/banghua_global.png",
+        "normal": "assets/iso/landmarks/banghua_global_n.png",
+        "emit": "assets/iso/landmarks/banghua_global_emit.png",
+        "suggestedCanvas": [
+          56,
+          88
+        ],
+        "anchor": [
+          28,
+          66
+        ]
+      },
+      "captionZh": "错位竹节竖框承托三维水晶棱镜顶，守望珠江新城西大门。",
+      "captionEn": "Staggered vertical mullions rising to a faceted 3D glass prism crown at Guangzhou Ave.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#7BC8E6"
+    },
+    {
+      "id": "parc_central",
+      "nameZh": "天环广场",
+      "nameEn": "Parc Central",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "grid": [
+        35,
+        21
+      ],
+      "osmCenter": [
+        271.4,
+        -136.2
+      ],
+      "world": [
+        271,
+        -108
+      ],
+      "sortY": -136,
+      "footprint": [
+        4,
+        3
+      ],
+      "realHeightM": 16,
+      "scaledHeightPx": 10,
+      "sprite": {
+        "day": "assets/iso/landmarks/parc_central.png",
+        "normal": "assets/iso/landmarks/parc_central_n.png",
+        "emit": "assets/iso/landmarks/parc_central_emit.png",
+        "suggestedCanvas": [
+          128,
+          80
+        ],
+        "anchor": [
+          64,
+          72
+        ]
+      },
+      "captionZh": "双鲤戏水的银白穹顶，将繁华商圈化作下沉花园。",
+      "captionEn": "Double-koi curved silver canopies floating over a sunken garden.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#F4EDD9"
+    },
+    {
+      "id": "fortune_plaza",
+      "code": "F03",
+      "nameZh": "财富广场双塔",
+      "nameEn": "Fortune Plaza Twin Towers",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "osmCenter": [
+        464.2,
+        -133.3
+      ],
+      "world": [
+        464.2,
+        -133.3
+      ],
+      "sortY": -133.3,
+      "realHeightM": 112,
+      "scaledHeightPx": 36,
+      "sprite": {
+        "day": "assets/iso/landmarks/fortune_plaza.png",
+        "normal": "assets/iso/landmarks/fortune_plaza_n.png",
+        "emit": "assets/iso/landmarks/fortune_plaza_emit.png",
+        "suggestedCanvas": [
+          72,
+          72
+        ],
+        "anchor": [
+          36,
+          52
+        ]
+      },
+      "captionZh": "高低错落的体育东蓝玻璃双塔，七层空中花园如绿带环腰。",
+      "captionEn": "Stepped blue-glass twin towers linked by a lush 7th-floor sky garden terrace.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "grandview_mall",
+      "nameZh": "正佳广场",
+      "nameEn": "Grandview Mall",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "grid": [
+        39,
+        21
+      ],
+      "osmCenter": [
+        323.8,
+        -108.7
+      ],
+      "world": [
+        324,
+        -81
+      ],
+      "sortY": -109,
+      "footprint": [
+        4,
+        3
+      ],
+      "realHeightM": 189,
+      "scaledHeightPx": 54,
+      "sprite": {
+        "day": "assets/iso/landmarks/grandview_mall.png",
+        "normal": "assets/iso/landmarks/grandview_mall_n.png",
+        "emit": "assets/iso/landmarks/grandview_mall_emit.png",
+        "suggestedCanvas": [
+          128,
+          112
+        ],
+        "anchor": [
+          64,
+          104
+        ]
+      },
+      "captionZh": "天河路东翼不夜城，红灰暖金风帆装满烟火欢笑。",
+      "captionEn": "Lively eastern retail atrium anchoring Tianhe Road.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#DFD2B6"
+    },
+    {
+      "id": "onelink_walk",
+      "code": "F06",
+      "nameZh": "万菱汇·万菱国际中心",
+      "nameEn": "OneLink Walk & Center",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "osmCenter": [
+        385.2,
+        -91.2
+      ],
+      "world": [
+        385.2,
+        -91.2
+      ],
+      "sortY": -91.2,
+      "realHeightM": 218,
+      "scaledHeightPx": 62,
+      "sprite": {
+        "day": "assets/iso/landmarks/onelink_walk.png",
+        "normal": "assets/iso/landmarks/onelink_walk_n.png",
+        "emit": "assets/iso/landmarks/onelink_walk_emit.png",
+        "suggestedCanvas": [
+          64,
+          96
+        ],
+        "anchor": [
+          32,
+          78
+        ]
+      },
+      "captionZh": "层叠弧形流线裙楼如丝带延展，托起天河路东翼蓝灰塔影。",
+      "captionEn": "Flowing cantilevered ribbon podium sweeping beneath the OneLink office tower.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "taikoo_hui",
+      "code": "F05",
+      "nameZh": "太古汇",
+      "nameEn": "Taikoo Hui & Mandarin Oriental",
+      "zone": "tianhe_retail",
+      "owner": "landmark-north",
+      "osmCenter": [
+        498.3,
+        -71.6
+      ],
+      "world": [
+        498.3,
+        -71.6
+      ],
+      "sortY": -71.6,
+      "realHeightM": 212,
+      "scaledHeightPx": 60,
+      "sprite": {
+        "day": "assets/iso/landmarks/taikoo_hui.png",
+        "normal": "assets/iso/landmarks/taikoo_hui_n.png",
+        "emit": "assets/iso/landmarks/taikoo_hui_emit.png",
+        "suggestedCanvas": [
+          104,
+          96
+        ],
+        "anchor": [
+          52,
+          76
+        ]
+      },
+      "captionZh": "折纸石面屋顶与阶梯绿意露台，簇拥天河东三座冷蓝高塔。",
+      "captionEn": "Origami stone podium and terraced roof gardens beneath three cool-blue Tianhe East towers.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#4A8EB8"
+    },
+    {
+      "id": "agile_center",
+      "code": "F14",
+      "nameZh": "雅居乐中心",
+      "nameEn": "Agile Center",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        8.5,
+        -68.2
+      ],
+      "world": [
+        8.5,
+        -68.2
+      ],
+      "sortY": -68.2,
+      "realHeightM": 190,
+      "scaledHeightPx": 52,
+      "sprite": {
+        "day": "assets/iso/landmarks/agile_center.png",
+        "normal": "assets/iso/landmarks/agile_center_n.png",
+        "emit": "assets/iso/landmarks/agile_center_emit.png",
+        "suggestedCanvas": [
+          56,
+          88
+        ],
+        "anchor": [
+          28,
+          68
+        ]
+      },
+      "captionZh": "椭圆曲面玻璃轻缀随机遮阳飞翅，夜幕下流光熠熠。",
+      "captionEn": "Elliptical glass tower accented by irregular cantilevered sun-shading fins.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "the_pinnacle",
+      "code": "F07",
+      "nameZh": "广晟国际大厦",
+      "nameEn": "The Pinnacle",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        63.2,
+        -59.9
+      ],
+      "world": [
+        63.2,
+        -59.9
+      ],
+      "sortY": -59.9,
+      "realHeightM": 360,
+      "scaledHeightPx": 102,
+      "sprite": {
+        "day": "assets/iso/landmarks/the_pinnacle.png",
+        "normal": "assets/iso/landmarks/the_pinnacle_n.png",
+        "emit": "assets/iso/landmarks/the_pinnacle_emit.png",
+        "suggestedCanvas": [
+          56,
+          136
+        ],
+        "anchor": [
+          28,
+          118
+        ]
+      },
+      "captionZh": "花岗岩壁柱层层收分，新古典尖顶直指珠江新城西北苍穹。",
+      "captionEn": "Granite-clad neo-classical supertall stepping into a crisp needle spire.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#C2B79E"
+    },
+    {
+      "id": "pearl_river_tower",
+      "code": "F08",
+      "nameZh": "珠江城大厦",
+      "nameEn": "Pearl River Tower",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        28.9,
+        -54.5
+      ],
+      "world": [
+        28.9,
+        -54.5
+      ],
+      "sortY": -54.5,
+      "realHeightM": 310,
+      "scaledHeightPx": 88,
+      "sprite": {
+        "day": "assets/iso/landmarks/pearl_river_tower.png",
+        "normal": "assets/iso/landmarks/pearl_river_tower_n.png",
+        "emit": "assets/iso/landmarks/pearl_river_tower_emit.png",
+        "suggestedCanvas": [
+          64,
+          120
+        ],
+        "anchor": [
+          32,
+          104
+        ]
+      },
+      "captionZh": "双曲风帆塔身开凿两道风洞，以零碳美学领衔花城西翼。",
+      "captionEn": "Aerodynamic sculpted glass tower pierced by twin horizontal wind-turbine openings.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7BC8E6"
+    },
+    {
+      "id": "kingold_century",
+      "code": "F11",
+      "nameZh": "侨鑫国际金融中心",
+      "nameEn": "Kingold International Financial Center",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        -25.9,
+        -52.0
+      ],
+      "world": [
+        -25.9,
+        -52.0
+      ],
+      "sortY": -52.0,
+      "realHeightM": 228,
+      "scaledHeightPx": 62,
+      "sprite": {
+        "day": "assets/iso/landmarks/kingold_century.png",
+        "normal": "assets/iso/landmarks/kingold_century_n.png",
+        "emit": "assets/iso/landmarks/kingold_century_emit.png",
+        "suggestedCanvas": [
+          56,
+          96
+        ],
+        "anchor": [
+          28,
+          78
+        ]
+      },
+      "captionZh": "层层银白骑楼飘檐如春笋拔节，镂空皇冠花架点亮金穗夜空。",
+      "captionEn": "Spring-bamboo silhouette wrapped in graduated white overhanging eaves and a glowing open crown.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#EAE3D0"
+    },
+    {
+      "id": "rf_yinglong",
+      "code": "F15",
+      "nameZh": "富力盈隆广场",
+      "nameEn": "R&F Yinglong Plaza",
+      "zone": "cbd_east",
+      "owner": "landmark-north",
+      "osmCenter": [
+        172.2,
+        -45.0
+      ],
+      "world": [
+        172.2,
+        -45.0
+      ],
+      "sortY": -45.0,
+      "realHeightM": 173,
+      "scaledHeightPx": 50,
+      "sprite": {
+        "day": "assets/iso/landmarks/rf_yinglong.png",
+        "normal": "assets/iso/landmarks/rf_yinglong_n.png",
+        "emit": "assets/iso/landmarks/rf_yinglong_emit.png",
+        "suggestedCanvas": [
+          56,
+          88
+        ],
+        "anchor": [
+          28,
+          66
+        ]
+      },
+      "captionZh": "暖石立框融合扬帆弧角，挺拔守望黄埔大道北部门户。",
+      "captionEn": "Art-Deco stone corner piers paired with a curved sailing-glass facade at Huangpu Ave.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#C2B79E"
+    },
+    {
+      "id": "leatop_plaza",
+      "code": "F16",
+      "nameZh": "利通广场",
+      "nameEn": "Leatop Plaza",
+      "zone": "cbd_east",
+      "owner": "landmark-south",
+      "osmCenter": [
+        135.5,
+        -43.9
+      ],
+      "world": [
+        135.5,
+        -43.9
+      ],
+      "sortY": -43.9,
+      "realHeightM": 303,
+      "scaledHeightPx": 88,
+      "sprite": {
+        "day": "assets/iso/landmarks/leatop_plaza.png",
+        "normal": "assets/iso/landmarks/leatop_plaza_n.png",
+        "emit": "assets/iso/landmarks/leatop_plaza_emit.png",
+        "suggestedCanvas": [
+          72,
+          128
+        ],
+        "anchor": [
+          38,
+          110
+        ]
+      },
+      "captionZh": "青玉鳞片玻璃与单坡斜切冰晶顶，闪耀花城东北天际。",
+      "captionEn": "Teal-blue shingled glass rising to Helmut Jahn's steep single-slope crystalline crown.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#5CB7B8"
+    },
+    {
+      "id": "yuexiu_financial",
+      "code": "F09",
+      "nameZh": "越秀金融大厦",
+      "nameEn": "Yuexiu Financial Tower",
+      "zone": "cbd_east",
+      "owner": "landmark-north",
+      "osmCenter": [
+        104.3,
+        -13.5
+      ],
+      "world": [
+        104.3,
+        -13.5
+      ],
+      "sortY": -13.5,
+      "realHeightM": 309,
+      "scaledHeightPx": 86,
+      "sprite": {
+        "day": "assets/iso/landmarks/yuexiu_financial.png",
+        "normal": "assets/iso/landmarks/yuexiu_financial_n.png",
+        "emit": "assets/iso/landmarks/yuexiu_financial_emit.png",
+        "suggestedCanvas": [
+          56,
+          120
+        ],
+        "anchor": [
+          28,
+          102
+        ]
+      },
+      "captionZh": "深灰蓝双弧帆面优雅旋升，以折纸斜刃映照珠江东路。",
+      "captionEn": "Deep slate-blue double-curved glass sail rising to an origami-sloped blade crown.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#4A8EB8"
+    },
+    {
+      "id": "poly_center",
+      "code": "F12",
+      "nameZh": "保利中心",
+      "nameEn": "Poly Center",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        -326.1,
+        5.1
+      ],
+      "world": [
+        -326.1,
+        5.1
+      ],
+      "sortY": 5.1,
+      "realHeightM": 140,
+      "scaledHeightPx": 48,
+      "sprite": {
+        "day": "assets/iso/landmarks/poly_center.png",
+        "normal": "assets/iso/landmarks/poly_center_n.png",
+        "emit": "assets/iso/landmarks/poly_center_emit.png",
+        "suggestedCanvas": [
+          64,
+          80
+        ],
+        "anchor": [
+          32,
+          64
+        ]
+      },
+      "captionZh": "东西舒展的临江玻璃薄板，饱览珠江二沙与南岸画卷。",
+      "captionEn": "Wide east-west glass slab overlooking the Pearl River and Ersha Island.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "rf_center",
+      "code": "F10",
+      "nameZh": "富力中心",
+      "nameEn": "R&F Center",
+      "zone": "cbd_west",
+      "owner": "landmark-north",
+      "osmCenter": [
+        -168.1,
+        18.0
+      ],
+      "world": [
+        -168.1,
+        18.0
+      ],
+      "sortY": 18.0,
+      "realHeightM": 243,
+      "scaledHeightPx": 66,
+      "sprite": {
+        "day": "assets/iso/landmarks/rf_center.png",
+        "normal": "assets/iso/landmarks/rf_center_n.png",
+        "emit": "assets/iso/landmarks/rf_center_emit.png",
+        "suggestedCanvas": [
+          56,
+          104
+        ],
+        "anchor": [
+          28,
+          82
+        ]
+      },
+      "captionZh": "钴蓝幕墙缀以错落方洞韵律，削角斜顶矗立华夏路南段。",
+      "captionEn": "Cobalt-blue glass monolith animated by staggered dark recessed cutouts and a chamfered crown.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#567AA6"
+    },
+    {
+      "id": "gz_ifc_west",
+      "nameZh": "广州国际金融中心（西塔）",
+      "nameEn": "Guangzhou IFC (West Tower)",
+      "zone": "cbd_core",
+      "owner": "landmark-north",
+      "grid": [
+        33,
+        41
+      ],
+      "osmCenter": [
+        -124.9,
+        29.3
+      ],
+      "world": [
+        -125,
+        53
+      ],
+      "sortY": 29,
+      "footprint": [
+        3,
+        3
+      ],
+      "realHeightM": 440,
+      "scaledHeightPx": 124,
+      "sprite": {
+        "day": "assets/iso/landmarks/gz_ifc_west.png",
+        "normal": "assets/iso/landmarks/gz_ifc_west_n.png",
+        "emit": "assets/iso/landmarks/gz_ifc_west_emit.png",
+        "suggestedCanvas": [
+          112,
+          176
+        ],
+        "anchor": [
+          56,
+          168
+        ]
+      },
+      "captionZh": "通透水晶斜交网格，暖金环灯辉映冰蓝羽翼。",
+      "captionEn": "Tapered diagrid glass monolith glowing in icy cyan and warm gold rings.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7BC8E6"
+    },
+    {
+      "id": "ifp_twin_sails",
+      "code": "F21",
+      "nameZh": "合景国际金融广场（IFP）",
+      "nameEn": "International Finance Place (IFP)",
+      "zone": "cbd_west",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -185.8,
+        29.2
+      ],
+      "world": [
+        -185.8,
+        29.2
+      ],
+      "sortY": 29.2,
+      "realHeightM": 198,
+      "scaledHeightPx": 58,
+      "sprite": {
+        "day": "assets/iso/landmarks/ifp_twin_sails.png",
+        "normal": "assets/iso/landmarks/ifp_twin_sails_n.png",
+        "emit": "assets/iso/landmarks/ifp_twin_sails_emit.png",
+        "suggestedCanvas": [
+          48,
+          96
+        ],
+        "anchor": [
+          24,
+          74
+        ]
+      },
+      "captionZh": "双帆钢构向江天舒展，清亮海蓝玻璃映照花城南端。",
+      "captionEn": "Twin-sail steel frame lifting bright marine-blue glass above Huaxia Road.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7BC8E6"
+    },
+    {
+      "id": "gt_land_winter",
+      "code": "F18",
+      "nameZh": "高德置地广场·冬",
+      "nameEn": "GT Land Winter Plaza",
+      "zone": "cbd_east",
+      "owner": "landmark-south",
+      "osmCenter": [
+        19.9,
+        42.8
+      ],
+      "world": [
+        19.9,
+        42.8
+      ],
+      "sortY": 42.8,
+      "realHeightM": 250,
+      "scaledHeightPx": 66,
+      "sprite": {
+        "day": "assets/iso/landmarks/gt_land_winter.png",
+        "normal": "assets/iso/landmarks/gt_land_winter_n.png",
+        "emit": "assets/iso/landmarks/gt_land_winter_emit.png",
+        "suggestedCanvas": [
+          88,
+          104
+        ],
+        "anchor": [
+          44,
+          82
+        ]
+      },
+      "captionZh": "双钻高塔与长弧公寓围合六层空中花园，织就花城东翼立体街区。",
+      "captionEn": "Faceted twin towers and curved residence wing linked by an elevated 6th-floor roof garden.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7AA7BF"
+    },
+    {
+      "id": "gz_bridge",
+      "nameZh": "广州大桥",
+      "nameEn": "Guangzhou Bridge",
+      "zone": "river_bridges",
+      "owner": "landmark-south",
+      "grid": [
+        22,
+        54
+      ],
+      "osmCenter": [
+        -514.0,
+        43.3
+      ],
+      "world": [
+        -514.0,
+        43.3
+      ],
+      "sortY": 43,
+      "footprint": [
+        2,
+        6
+      ],
+      "realHeightM": 18,
+      "scaledHeightPx": 8,
+      "sprite": {
+        "day": "assets/iso/landmarks/gz_bridge.png",
+        "normal": "assets/iso/landmarks/gz_bridge_n.png",
+        "emit": "assets/iso/landmarks/gz_bridge_emit.png",
+        "suggestedCanvas": [
+          224,
+          160
+        ],
+        "anchor": [
+          112,
+          76
+        ]
+      },
+      "captionZh": "跨越二沙与珠江的南北通衢，车流织成暖金长链。",
+      "captionEn": "Classic concrete crossing spanning Ersha Island and the western Pearl River.",
+      "reflectInWater": true,
+      "castShadow": false,
+      "sortBias": -4,
+      "fallbackColor": "#C2B79E"
+    },
+    {
+      "id": "childrens_palace",
+      "nameZh": "广州市第二少年宫",
+      "nameEn": "Guangzhou Second Children's Palace",
+      "zone": "cultural_cluster",
+      "owner": "landmark-north",
+      "grid": [
+        33,
+        43
+      ],
+      "osmCenter": [
+        -161.3,
+        44.9
+      ],
+      "world": [
+        -161,
+        65
+      ],
+      "sortY": 45,
+      "footprint": [
+        3,
+        2
+      ],
+      "realHeightM": 45,
+      "scaledHeightPx": 22,
+      "sprite": {
+        "day": "assets/iso/landmarks/childrens_palace.png",
+        "normal": "assets/iso/landmarks/childrens_palace_n.png",
+        "emit": "assets/iso/landmarks/childrens_palace_emit.png",
+        "suggestedCanvas": [
+          96,
+          72
+        ],
+        "anchor": [
+          48,
+          64
+        ]
+      },
+      "captionZh": "洁白几何体块与玻璃圆厅，承载城市童年的光亮。",
+      "captionEn": "Crisp white civic wings around a glowing glass drum.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#EFE9D8"
+    },
+    {
+      "id": "gz_opera_house",
+      "nameZh": "广州大剧院",
+      "nameEn": "Guangzhou Opera House",
+      "zone": "cultural_cluster",
+      "owner": "landmark-south",
+      "grid": [
+        32,
+        45
+      ],
+      "osmCenter": [
+        -204.5,
+        52.7
+      ],
+      "world": [
+        -205,
+        78
+      ],
+      "sortY": 53,
+      "footprint": [
+        4,
+        3
+      ],
+      "realHeightM": 43,
+      "scaledHeightPx": 20,
+      "sprite": {
+        "day": "assets/iso/landmarks/gz_opera_house.png",
+        "normal": "assets/iso/landmarks/gz_opera_house_n.png",
+        "emit": "assets/iso/landmarks/gz_opera_house_emit.png",
+        "suggestedCanvas": [
+          128,
+          88
+        ],
+        "anchor": [
+          64,
+          80
+        ]
+      },
+      "captionZh": "珠江畔黑白双砾，折面玻璃缝间流淌金色乐章。",
+      "captionEn": "Zaha Hadid's twin black and white faceted river pebbles.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#3C424A"
+    },
+    {
+      "id": "ctf_east_tower",
+      "nameZh": "周大福金融中心（东塔）",
+      "nameEn": "CTF Finance Centre (East Tower)",
+      "zone": "cbd_core",
+      "owner": "landmark-north",
+      "grid": [
+        37,
+        41
+      ],
+      "osmCenter": [
+        -59.4,
+        61.0
+      ],
+      "world": [
+        -59,
+        85
+      ],
+      "sortY": 61,
+      "footprint": [
+        3,
+        3
+      ],
+      "realHeightM": 530,
+      "scaledHeightPx": 148,
+      "sprite": {
+        "day": "assets/iso/landmarks/ctf_east_tower.png",
+        "normal": "assets/iso/landmarks/ctf_east_tower_n.png",
+        "emit": "assets/iso/landmarks/ctf_east_tower_emit.png",
+        "suggestedCanvas": [
+          112,
+          200
+        ],
+        "anchor": [
+          56,
+          192
+        ]
+      },
+      "captionZh": "四重退台直入云霄，香槟陶釉立面映照珠江暮色。",
+      "captionEn": "Stepped terracotta-mullion supertall crowned in warm champagne gold.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#D6CCB6"
+    },
+    {
+      "id": "global_city_square",
+      "code": "F17",
+      "nameZh": "环球都会广场",
+      "nameEn": "Global Metropolitan Plaza",
+      "zone": "cbd_east",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -23.4,
+        69.0
+      ],
+      "world": [
+        -23.4,
+        69.0
+      ],
+      "sortY": 69.0,
+      "realHeightM": 318,
+      "scaledHeightPx": 88,
+      "sprite": {
+        "day": "assets/iso/landmarks/global_city_square.png",
+        "normal": "assets/iso/landmarks/global_city_square_n.png",
+        "emit": "assets/iso/landmarks/global_city_square_emit.png",
+        "suggestedCanvas": [
+          56,
+          120
+        ],
+        "anchor": [
+          28,
+          104
+        ]
+      },
+      "captionZh": "旋转菱形钻塔嵌有“黄金眼”椭圆窗洞，与东塔隔街辉映。",
+      "captionEn": "45-degree rotated diamond tower featuring vertical aluminum fins and golden-eye ovals.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#B8C4CF"
+    },
+    {
+      "id": "gz_library",
+      "nameZh": "广州图书馆",
+      "nameEn": "Guangzhou Library",
+      "zone": "cultural_cluster",
+      "owner": "landmark-north",
+      "grid": [
+        37,
+        43
+      ],
+      "osmCenter": [
+        -96.8,
+        77.2
+      ],
+      "world": [
+        -97,
+        97
+      ],
+      "sortY": 77,
+      "footprint": [
+        3,
+        2
+      ],
+      "realHeightM": 50,
+      "scaledHeightPx": 24,
+      "sprite": {
+        "day": "assets/iso/landmarks/gz_library.png",
+        "normal": "assets/iso/landmarks/gz_library_n.png",
+        "emit": "assets/iso/landmarks/gz_library_emit.png",
+        "suggestedCanvas": [
+          96,
+          80
+        ],
+        "anchor": [
+          48,
+          72
+        ]
+      },
+      "captionZh": "如层叠翻开的石质书页，夜色里透出温润书香。",
+      "captionEn": "Staggered stone volumes glowing like open books at dusk.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#C2B79E"
+    },
+    {
+      "id": "haixin_bridge",
+      "nameZh": "海心桥",
+      "nameEn": "Haixin Bridge",
+      "zone": "river_bridges",
+      "owner": "landmark-south",
+      "grid": [
+        28,
+        56
+      ],
+      "osmCenter": [
+        -440.1,
+        101.4
+      ],
+      "world": [
+        -440.1,
+        101.4
+      ],
+      "sortY": 101,
+      "footprint": [
+        5,
+        5
+      ],
+      "realHeightM": 36,
+      "scaledHeightPx": 18,
+      "sprite": {
+        "day": "assets/iso/landmarks/haixin_bridge.png",
+        "normal": "assets/iso/landmarks/haixin_bridge_n.png",
+        "emit": "assets/iso/landmarks/haixin_bridge_emit.png",
+        "suggestedCanvas": [
+          176,
+          112
+        ],
+        "anchor": [
+          80,
+          68
+        ]
+      },
+      "captionZh": "斜拱飞虹轻跃珠江，一曲粤韵连起两岸灯火。",
+      "captionEn": "Graceful curved white pedestrian arch linking Ersha to Canton Tower.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#FCF9EF"
+    },
+    {
+      "id": "gd_museum",
+      "nameZh": "广东省博物馆",
+      "nameEn": "Guangdong Museum",
+      "zone": "cultural_cluster",
+      "owner": "landmark-south",
+      "grid": [
+        38,
+        46
+      ],
+      "osmCenter": [
+        -116.0,
+        105.2
+      ],
+      "world": [
+        -116,
+        130
+      ],
+      "sortY": 105,
+      "footprint": [
+        4,
+        3
+      ],
+      "realHeightM": 45,
+      "scaledHeightPx": 21,
+      "sprite": {
+        "day": "assets/iso/landmarks/gd_museum.png",
+        "normal": "assets/iso/landmarks/gd_museum_n.png",
+        "emit": "assets/iso/landmarks/gd_museum_emit.png",
+        "suggestedCanvas": [
+          128,
+          88
+        ],
+        "anchor": [
+          64,
+          80
+        ]
+      },
+      "captionZh": "玄灰朱红月光宝盒，镂空光影宛若岭南宫灯。",
+      "captionEn": "Cantilevered charcoal-and-vermilion treasure box glowing like a lantern.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#6E352B"
+    },
+    {
+      "id": "haixinsha",
+      "nameZh": "海心沙亚运公园",
+      "nameEn": "Haixinsha Island",
+      "zone": "pearl_river",
+      "owner": "landmark-south",
+      "grid": [
+        36,
+        51
+      ],
+      "osmCenter": [
+        -245.8,
+        127.5
+      ],
+      "world": [
+        -245.8,
+        127.5
+      ],
+      "sortY": 128,
+      "footprint": [
+        8,
+        3
+      ],
+      "realHeightM": 84,
+      "scaledHeightPx": 30,
+      "sprite": {
+        "day": "assets/iso/landmarks/haixinsha.png",
+        "normal": "assets/iso/landmarks/haixinsha_n.png",
+        "emit": "assets/iso/landmarks/haixinsha_emit.png",
+        "suggestedCanvas": [
+          256,
+          160
+        ],
+        "anchor": [
+          116,
+          88
+        ]
+      },
+      "captionZh": "停泊江心的巨轮之岛，四面光帆扬起亚运星河。",
+      "captionEn": "Ship-shaped river island crowned by four luminous LED sail screens.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "animation": "haixinsha_sails",
+      "fallbackColor": "#5CB6CF"
+    },
+    {
+      "id": "media_harbour",
+      "code": "F22",
+      "nameZh": "广州国际媒体港",
+      "nameEn": "Guangzhou International Media Harbour",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -468.6,
+        151.8
+      ],
+      "world": [
+        -468.6,
+        151.8
+      ],
+      "sortY": 151.8,
+      "realHeightM": 98,
+      "scaledHeightPx": 36,
+      "sprite": {
+        "day": "assets/iso/landmarks/media_harbour.png",
+        "normal": "assets/iso/landmarks/media_harbour_n.png",
+        "emit": "assets/iso/landmarks/media_harbour_emit.png",
+        "suggestedCanvas": [
+          88,
+          80
+        ],
+        "anchor": [
+          44,
+          58
+        ]
+      },
+      "captionZh": "GMP 设计的双魔方光栅媒体盒，临江与广州塔同频闪耀。",
+      "captionEn": "GMP's twin cubic media boxes with LED mesh facades syncing with Canton Tower.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#56616E"
+    },
+    {
+      "id": "igc_tianhui",
+      "code": "F19",
+      "nameZh": "天汇广场 igc · 天盈广场",
+      "nameEn": "IGC & Tianhui Plaza",
+      "zone": "cbd_east",
+      "owner": "landmark-south",
+      "osmCenter": [
+        40.5,
+        154.6
+      ],
+      "world": [
+        40.5,
+        154.6
+      ],
+      "sortY": 154.6,
+      "realHeightM": 270,
+      "scaledHeightPx": 70,
+      "sprite": {
+        "day": "assets/iso/landmarks/igc_tianhui.png",
+        "normal": "assets/iso/landmarks/igc_tianhui_n.png",
+        "emit": "assets/iso/landmarks/igc_tianhui_emit.png",
+        "suggestedCanvas": [
+          88,
+          104
+        ],
+        "anchor": [
+          44,
+          86
+        ]
+      },
+      "captionZh": "钻石切面商场上扬如航母，双塔与康莱德共绘猎德江岸门户。",
+      "captionEn": "Diamond-faceted retail roof beneath Tianying twin towers and Conrad Hotel at Liede.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#B8C4CF"
+    },
+    {
+      "id": "canton_tower",
+      "nameZh": "广州塔（小蛮腰）",
+      "nameEn": "Canton Tower",
+      "zone": "south_anchor",
+      "owner": "landmark-south",
+      "grid": [
+        35,
+        59
+      ],
+      "osmCenter": [
+        -377.7,
+        185.2
+      ],
+      "world": [
+        -378,
+        209
+      ],
+      "sortY": 185,
+      "footprint": [
+        3,
+        3
+      ],
+      "realHeightM": 600,
+      "scaledHeightPx": 180,
+      "sprite": {
+        "day": "assets/iso/landmarks/canton_tower.png",
+        "normal": "assets/iso/landmarks/canton_tower_n.png",
+        "emit": "assets/iso/landmarks/canton_tower_emit.png",
+        "suggestedCanvas": [
+          128,
+          240
+        ],
+        "anchor": [
+          64,
+          232
+        ]
+      },
+      "captionZh": "六百米流光纤腰守望花城，岁末霓虹与星河同辉。",
+      "captionEn": "600m twisted steel hyperboloid illuminating Guangzhou's year-end sky.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "animation": "canton_led_bands",
+      "fallbackColor": "#B8C4CF"
+    },
+    {
+      "id": "liede_ancestral_halls",
+      "code": "F20",
+      "nameZh": "猎德宗祠水乡",
+      "nameEn": "Liede Ancestral Halls",
+      "zone": "cbd_east",
+      "owner": "landmark-south",
+      "osmCenter": [
+        60.6,
+        191.1
+      ],
+      "world": [
+        60.6,
+        191.1
+      ],
+      "sortY": 191.1,
+      "realHeightM": 12,
+      "scaledHeightPx": 16,
+      "sprite": {
+        "day": "assets/iso/landmarks/liede_ancestral_halls.png",
+        "normal": "assets/iso/landmarks/liede_ancestral_halls_n.png",
+        "emit": "assets/iso/landmarks/liede_ancestral_halls_emit.png",
+        "suggestedCanvas": [
+          72,
+          48
+        ],
+        "anchor": [
+          36,
+          32
+        ]
+      },
+      "captionZh": "青砖灰瓦、镬耳山墙与绿琉璃剪边，摩天丛林下的岭南水乡根脉。",
+      "captionEn": "Grey-brick wok-ear ancestral halls with green glazed eaves nestled beside Liede Creek.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#6E5A4B"
+    },
+    {
+      "id": "chigang_pagoda",
+      "code": "F23",
+      "nameZh": "赤岗塔",
+      "nameEn": "Chigang Pagoda",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -535.0,
+        222.4
+      ],
+      "world": [
+        -535.0,
+        222.4
+      ],
+      "sortY": 222.4,
+      "realHeightM": 49,
+      "scaledHeightPx": 34,
+      "sprite": {
+        "day": "assets/iso/landmarks/chigang_pagoda.png",
+        "normal": "assets/iso/landmarks/chigang_pagoda_n.png",
+        "emit": "assets/iso/landmarks/chigang_pagoda_emit.png",
+        "suggestedCanvas": [
+          40,
+          72
+        ],
+        "anchor": [
+          20,
+          50
+        ]
+      },
+      "captionZh": "明代八角九级青砖古塔，与不远处的现代广州塔古今同框。",
+      "captionEn": "Ming-dynasty nine-story octagonal brick pagoda standing in timeless dialogue with Canton Tower.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#9E937B"
+    },
+    {
+      "id": "regal_riviera",
+      "code": "F24",
+      "nameZh": "珠江帝景苑",
+      "nameEn": "Regal Riviera",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -346.2,
+        245.1
+      ],
+      "world": [
+        -346.2,
+        245.1
+      ],
+      "sortY": 245.1,
+      "realHeightM": 108,
+      "scaledHeightPx": 38,
+      "sprite": {
+        "day": "assets/iso/landmarks/regal_riviera.png",
+        "normal": "assets/iso/landmarks/regal_riviera_n.png",
+        "emit": "assets/iso/landmarks/regal_riviera_emit.png",
+        "suggestedCanvas": [
+          72,
+          72
+        ],
+        "anchor": [
+          36,
+          54
+        ]
+      },
+      "captionZh": "米白欧陆墙身配深灰坡顶与白色穹顶亭，点染广州塔东南万家灯火。",
+      "captionEn": "Cream European-style residential towers topped with slate mansard roofs and white cupolas.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#EAE3D0"
+    },
+    {
+      "id": "liede_bridge",
+      "nameZh": "猎德大桥",
+      "nameEn": "Liede Bridge",
+      "zone": "river_bridges",
+      "owner": "landmark-south",
+      "grid": [
+        49,
+        54
+      ],
+      "osmCenter": [
+        -84.6,
+        254.2
+      ],
+      "world": [
+        -84.6,
+        254.2
+      ],
+      "sortY": 254,
+      "footprint": [
+        3,
+        7
+      ],
+      "realHeightM": 128,
+      "scaledHeightPx": 46,
+      "sprite": {
+        "day": "assets/iso/landmarks/liede_bridge.png",
+        "normal": "assets/iso/landmarks/liede_bridge_n.png",
+        "emit": "assets/iso/landmarks/liede_bridge_emit.png",
+        "suggestedCanvas": [
+          208,
+          160
+        ],
+        "anchor": [
+          96,
+          108
+        ]
+      },
+      "captionZh": "珠江之贝舒展东湾，银缆悬索倒映一江碎金。",
+      "captionEn": "Iconic clam-shell suspension pylon spanning the eastern river bend.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#FBF7EA"
+    },
+    {
+      "id": "gz_art_museum",
+      "nameZh": "广州艺术博物院新馆",
+      "nameEn": "Guangzhou Museum of Art (New Hall)",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "grid": [
+        38,
+        67
+      ],
+      "osmCenter": [
+        -471.7,
+        268.5
+      ],
+      "world": [
+        -472,
+        293
+      ],
+      "sortY": 269,
+      "footprint": [
+        4,
+        3
+      ],
+      "realHeightM": 40,
+      "scaledHeightPx": 20,
+      "sprite": {
+        "day": "assets/iso/landmarks/gz_art_museum.png",
+        "normal": "assets/iso/landmarks/gz_art_museum_n.png",
+        "emit": "assets/iso/landmarks/gz_art_museum_emit.png",
+        "suggestedCanvas": [
+          128,
+          88
+        ],
+        "anchor": [
+          64,
+          80
+        ]
+      },
+      "captionZh": "水中盛放的英雄木棉，以澄澈花瓣收束南端中轴。",
+      "captionEn": "Blooming kapok-petal art museum floating in its reflecting pool.",
+      "reflectInWater": false,
+      "castShadow": true,
+      "fallbackColor": "#EFE9D8"
+    },
+    {
+      "id": "huabang_skybridge",
+      "code": "F25",
+      "nameZh": "华邦-凯旋（琶洲客厅）",
+      "nameEn": "Huabang Triumph Skybridge",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "osmCenter": [
+        -103.1,
+        352.4
+      ],
+      "world": [
+        -103.1,
+        352.4
+      ],
+      "sortY": 352.4,
+      "realHeightM": 173,
+      "scaledHeightPx": 50,
+      "sprite": {
+        "day": "assets/iso/landmarks/huabang_skybridge.png",
+        "normal": "assets/iso/landmarks/huabang_skybridge_n.png",
+        "emit": "assets/iso/landmarks/huabang_skybridge_emit.png",
+        "suggestedCanvas": [
+          72,
+          88
+        ],
+        "anchor": [
+          36,
+          66
+        ]
+      },
+      "captionZh": "百米高空“琶洲客厅”连廊横跨双塔，宛若珠江东翼金色门架。",
+      "captionEn": "Twin waterfront towers linked 134m up by the glowing 'Pazhou Living Room' skybridge.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#7BC8E6"
+    },
+    {
+      "id": "party_pier",
+      "nameZh": "珠江琶醍 · 有轨电车段",
+      "nameEn": "Party Pier & Haizhu Tramway",
+      "zone": "south_waterfront",
+      "owner": "landmark-south",
+      "grid": [
+        58,
+        59
+      ],
+      "osmCenter": [
+        -3.4,
+        363.4
+      ],
+      "world": [
+        -3,
+        390
+      ],
+      "sortY": 363,
+      "footprint": [
+        5,
+        2
+      ],
+      "realHeightM": 22,
+      "scaledHeightPx": 16,
+      "sprite": {
+        "day": "assets/iso/landmarks/party_pier.png",
+        "normal": "assets/iso/landmarks/party_pier_n.png",
+        "emit": "assets/iso/landmarks/party_pier_emit.png",
+        "suggestedCanvas": [
+          144,
+          88
+        ],
+        "anchor": [
+          72,
+          78
+        ]
+      },
+      "captionZh": "红砖麦芽仓与临江微醺灯串，伴海珠电车缓缓穿行。",
+      "captionEn": "Red-brick riverside brewery lofts glowing beside the Haizhu Tram.",
+      "reflectInWater": true,
+      "castShadow": true,
+      "fallbackColor": "#A95439"
+    }
+  ],
+  "nightLamps": [
+    {
+      "id": "lamp_citic",
+      "world": [
+        516,
+        -257
+      ],
+      "radius": 120,
+      "intensity": 0.95,
+      "color": "#78E8FF"
+    },
+    {
+      "id": "lamp_tianhe_sports",
+      "world": [
+        415,
+        -206
+      ],
+      "radius": 110,
+      "intensity": 0.85,
+      "color": "#FFE49C"
+    },
+    {
+      "id": "lamp_tianhe_retail",
+      "world": [
+        275,
+        -135
+      ],
+      "radius": 140,
+      "intensity": 1.0,
+      "color": "#FFD078"
+    },
+    {
+      "id": "lamp_cbd_west_flank",
+      "world": [
+        -195,
+        -95
+      ],
+      "radius": 135,
+      "intensity": 0.85,
+      "color": "#FFC878"
+    },
+    {
+      "id": "lamp_cbd_east_flank",
+      "world": [
+        195,
+        75
+      ],
+      "radius": 140,
+      "intensity": 0.85,
+      "color": "#FFD082"
+    },
+    {
+      "id": "lamp_ifc_ctf",
+      "world": [
+        -92,
+        45
+      ],
+      "radius": 160,
+      "intensity": 1.2,
+      "color": "#FFD888"
+    },
+    {
+      "id": "lamp_cultural",
+      "world": [
+        -160,
+        78
+      ],
+      "radius": 130,
+      "intensity": 1.05,
+      "color": "#FFB85C"
+    },
+    {
+      "id": "lamp_haixinsha",
+      "world": [
+        -246,
+        128
+      ],
+      "radius": 140,
+      "intensity": 1.15,
+      "color": "#66E2F5"
+    },
+    {
+      "id": "lamp_haixin_bridge",
+      "world": [
+        -440,
+        101
+      ],
+      "radius": 110,
+      "intensity": 0.95,
+      "color": "#B8F4FF"
+    },
+    {
+      "id": "lamp_liede",
+      "world": [
+        -85,
+        254
+      ],
+      "radius": 135,
+      "intensity": 1.1,
+      "color": "#FF9868"
+    },
+    {
+      "id": "lamp_canton",
+      "world": [
+        -378,
+        185
+      ],
+      "radius": 170,
+      "intensity": 1.3,
+      "color": "#FF80C0"
+    },
+    {
+      "id": "lamp_art_museum",
+      "world": [
+        -472,
+        269
+      ],
+      "radius": 105,
+      "intensity": 0.9,
+      "color": "#FFE8A8"
+    },
+    {
+      "id": "lamp_haizhu_blocks",
+      "world": [
+        -310,
+        290
+      ],
+      "radius": 125,
+      "intensity": 0.8,
+      "color": "#FFC674"
+    },
+    {
+      "id": "lamp_party_pier",
+      "world": [
+        -3,
+        363
+      ],
+      "radius": 120,
+      "intensity": 1.0,
+      "color": "#FFB85C"
+    },
+    {
+      "id": "lamp_taikoo_hui",
+      "world": [
+        498,
+        -72
+      ],
+      "radius": 125,
+      "intensity": 0.95,
+      "color": "#FFD892"
+    },
+    {
+      "id": "lamp_chigang_huabang",
+      "world": [
+        -198,
+        305
+      ],
+      "radius": 125,
+      "intensity": 0.95,
+      "color": "#FFC878"
+    }
+  ],
+  "waterShimmerAnchors": [
+    {
+      "id": "shimmer_haixin",
+      "world": [
+        -425,
+        118
+      ],
+      "sigma": 22,
+      "intensity": 0.95
+    },
+    {
+      "id": "shimmer_haixinsha",
+      "world": [
+        -255,
+        175
+      ],
+      "sigma": 30,
+      "intensity": 1.2
+    },
+    {
+      "id": "shimmer_cbd",
+      "world": [
+        -165,
+        210
+      ],
+      "sigma": 28,
+      "intensity": 1.0
+    },
+    {
+      "id": "shimmer_liede",
+      "world": [
+        -65,
+        285
+      ],
+      "sigma": 28,
+      "intensity": 1.15
+    }
+  ],
+  "animations": {
+    "cruisePaths": [
+      {
+        "id": "pearl_cruise_eastbound",
+        "speedPxPerSec": 14.0,
+        "waypointsWorld": [
+          [
+            -590,
+            56
+          ],
+          [
+            -470,
+            102
+          ],
+          [
+            -340,
+            148
+          ],
+          [
+            -220,
+            198
+          ],
+          [
+            -95,
+            260
+          ],
+          [
+            50,
+            336
+          ]
+        ],
+        "bodyColor": "#FBF7EA",
+        "glowColor": "#FFD066"
+      },
+      {
+        "id": "pearl_cruise_westbound",
+        "speedPxPerSec": 11.5,
+        "waypointsWorld": [
+          [
+            40,
+            355
+          ],
+          [
+            -105,
+            280
+          ],
+          [
+            -235,
+            218
+          ],
+          [
+            -365,
+            162
+          ],
+          [
+            -495,
+            110
+          ],
+          [
+            -610,
+            62
+          ]
+        ],
+        "bodyColor": "#EFE9D8",
+        "glowColor": "#66E2F5"
+      }
+    ],
+    "tramTrack": {
+      "id": "haizhu_tram_thz1",
+      "speedPxPerSec": 16.0,
+      "waypointsWorld": [
+        [
+          -345,
+          206
+        ],
+        [
+          -255,
+          246
+        ],
+        [
+          -170,
+          290
+        ],
+        [
+          -75,
+          334
+        ],
+        [
+          25,
+          378
+        ]
+      ],
+      "carColor": "#4CA3B0",
+      "glowColor": "#FFF2B2"
+    }
+  }
+}

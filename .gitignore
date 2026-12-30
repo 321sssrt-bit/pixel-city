@@ -1,0 +1,12 @@
+.godot/
+*.import
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+node_modules/
+*.planes
+*.meta.json
+/.sound-originals/
+/dist/
+/release/

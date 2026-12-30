@@ -1,0 +1,1134 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30T02:56:18Z",
+  "palette": "aseprite/palettes/gz_paper.gpl",
+  "sprites": {
+    "canton_tower": {
+      "anchor": [
+        64,
+        232
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/canton_tower.png",
+        "emit": "assets/iso/landmarks/canton_tower_emit.png",
+        "master": "aseprite/iso/landmarks/canton_tower.aseprite",
+        "normal": "assets/iso/landmarks/canton_tower_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "grid": [
+        22,
+        41
+      ],
+      "height": 240,
+      "id": "canton_tower",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "cbd_east_cluster": {
+      "anchor": [
+        64,
+        128
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/cbd_east_cluster.png",
+        "emit": "assets/iso/landmarks/cbd_east_cluster_emit.png",
+        "master": "aseprite/iso/landmarks/cbd_east_cluster.aseprite",
+        "normal": "assets/iso/landmarks/cbd_east_cluster_n.png"
+      },
+      "footprint": [
+        3,
+        4
+      ],
+      "grid": [
+        30,
+        23
+      ],
+      "height": 136,
+      "id": "cbd_east_cluster",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "cbd_west_cluster": {
+      "anchor": [
+        64,
+        128
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/cbd_west_cluster.png",
+        "emit": "assets/iso/landmarks/cbd_west_cluster_emit.png",
+        "master": "aseprite/iso/landmarks/cbd_west_cluster.aseprite",
+        "normal": "assets/iso/landmarks/cbd_west_cluster_n.png"
+      },
+      "footprint": [
+        3,
+        4
+      ],
+      "grid": [
+        14,
+        23
+      ],
+      "height": 136,
+      "id": "cbd_west_cluster",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "childrens_palace": {
+      "anchor": [
+        48,
+        64
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/childrens_palace.png",
+        "emit": "assets/iso/landmarks/childrens_palace_emit.png",
+        "master": "aseprite/iso/landmarks/childrens_palace.aseprite",
+        "normal": "assets/iso/landmarks/childrens_palace_n.png"
+      },
+      "footprint": [
+        3,
+        2
+      ],
+      "grid": [
+        17,
+        27
+      ],
+      "height": 72,
+      "id": "childrens_palace",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 96
+    },
+    "citic_plaza": {
+      "anchor": [
+        72,
+        152
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/citic_plaza.png",
+        "emit": "assets/iso/landmarks/citic_plaza_emit.png",
+        "master": "aseprite/iso/landmarks/citic_plaza.aseprite",
+        "normal": "assets/iso/landmarks/citic_plaza_n.png"
+      },
+      "footprint": [
+        5,
+        2
+      ],
+      "grid": [
+        22,
+        5
+      ],
+      "height": 160,
+      "id": "citic_plaza",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 144
+    },
+    "ctf_east_tower": {
+      "anchor": [
+        56,
+        192
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/ctf_east_tower.png",
+        "emit": "assets/iso/landmarks/ctf_east_tower_emit.png",
+        "master": "aseprite/iso/landmarks/ctf_east_tower.aseprite",
+        "normal": "assets/iso/landmarks/ctf_east_tower_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "grid": [
+        25,
+        23
+      ],
+      "height": 200,
+      "id": "ctf_east_tower",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 112
+    },
+    "east_station_waterfall": {
+      "anchor": [
+        56,
+        56
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/east_station_waterfall.png",
+        "emit": "assets/iso/landmarks/east_station_waterfall_emit.png",
+        "master": "aseprite/iso/landmarks/east_station_waterfall.aseprite",
+        "normal": "assets/iso/landmarks/east_station_waterfall_n.png"
+      },
+      "footprint": [
+        4,
+        1
+      ],
+      "grid": [
+        22,
+        2
+      ],
+      "height": 64,
+      "id": "east_station_waterfall",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 112
+    },
+    "gd_museum": {
+      "anchor": [
+        64,
+        80
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gd_museum.png",
+        "emit": "assets/iso/landmarks/gd_museum_emit.png",
+        "master": "aseprite/iso/landmarks/gd_museum.aseprite",
+        "normal": "assets/iso/landmarks/gd_museum_n.png"
+      },
+      "footprint": [
+        4,
+        3
+      ],
+      "grid": [
+        26,
+        29
+      ],
+      "height": 88,
+      "id": "gd_museum",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "grandview_mall": {
+      "anchor": [
+        64,
+        104
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/grandview_mall.png",
+        "emit": "assets/iso/landmarks/grandview_mall_emit.png",
+        "master": "aseprite/iso/landmarks/grandview_mall.aseprite",
+        "normal": "assets/iso/landmarks/grandview_mall_n.png"
+      },
+      "footprint": [
+        4,
+        3
+      ],
+      "grid": [
+        29,
+        15
+      ],
+      "height": 112,
+      "id": "grandview_mall",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "gz_art_museum": {
+      "anchor": [
+        64,
+        80
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gz_art_museum.png",
+        "emit": "assets/iso/landmarks/gz_art_museum_emit.png",
+        "master": "aseprite/iso/landmarks/gz_art_museum.aseprite",
+        "normal": "assets/iso/landmarks/gz_art_museum_n.png"
+      },
+      "footprint": [
+        4,
+        3
+      ],
+      "grid": [
+        23,
+        45
+      ],
+      "height": 88,
+      "id": "gz_art_museum",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "gz_bridge": {
+      "anchor": [
+        112,
+        76
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gz_bridge.png",
+        "emit": "assets/iso/landmarks/gz_bridge_emit.png",
+        "master": "aseprite/iso/landmarks/gz_bridge.aseprite",
+        "normal": "assets/iso/landmarks/gz_bridge_n.png"
+      },
+      "footprint": [
+        2,
+        6
+      ],
+      "grid": [
+        6,
+        35
+      ],
+      "height": 160,
+      "id": "gz_bridge",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 224
+    },
+    "gz_ifc_west": {
+      "anchor": [
+        56,
+        168
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gz_ifc_west.png",
+        "emit": "assets/iso/landmarks/gz_ifc_west_emit.png",
+        "master": "aseprite/iso/landmarks/gz_ifc_west.aseprite",
+        "normal": "assets/iso/landmarks/gz_ifc_west_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "grid": [
+        19,
+        23
+      ],
+      "height": 176,
+      "id": "gz_ifc_west",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 112
+    },
+    "gz_library": {
+      "anchor": [
+        48,
+        72
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gz_library.png",
+        "emit": "assets/iso/landmarks/gz_library_emit.png",
+        "master": "aseprite/iso/landmarks/gz_library.aseprite",
+        "normal": "assets/iso/landmarks/gz_library_n.png"
+      },
+      "footprint": [
+        3,
+        2
+      ],
+      "grid": [
+        26,
+        27
+      ],
+      "height": 80,
+      "id": "gz_library",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 96
+    },
+    "gz_opera_house": {
+      "anchor": [
+        64,
+        80
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gz_opera_house.png",
+        "emit": "assets/iso/landmarks/gz_opera_house_emit.png",
+        "master": "aseprite/iso/landmarks/gz_opera_house.aseprite",
+        "normal": "assets/iso/landmarks/gz_opera_house_n.png"
+      },
+      "footprint": [
+        4,
+        3
+      ],
+      "grid": [
+        18,
+        29
+      ],
+      "height": 88,
+      "id": "gz_opera_house",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "haixin_bridge": {
+      "anchor": [
+        80,
+        68
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/haixin_bridge.png",
+        "emit": "assets/iso/landmarks/haixin_bridge_emit.png",
+        "master": "aseprite/iso/landmarks/haixin_bridge.aseprite",
+        "normal": "assets/iso/landmarks/haixin_bridge_n.png"
+      },
+      "footprint": [
+        5,
+        5
+      ],
+      "grid": [
+        16,
+        36
+      ],
+      "height": 112,
+      "id": "haixin_bridge",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 176
+    },
+    "haixinsha": {
+      "anchor": [
+        116,
+        88
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/haixinsha.png",
+        "emit": "assets/iso/landmarks/haixinsha_emit.png",
+        "master": "aseprite/iso/landmarks/haixinsha.aseprite",
+        "normal": "assets/iso/landmarks/haixinsha_n.png"
+      },
+      "footprint": [
+        8,
+        3
+      ],
+      "grid": [
+        22,
+        33
+      ],
+      "height": 160,
+      "id": "haixinsha",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 256
+    },
+    "liede_bridge": {
+      "anchor": [
+        96,
+        108
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/liede_bridge.png",
+        "emit": "assets/iso/landmarks/liede_bridge_emit.png",
+        "master": "aseprite/iso/landmarks/liede_bridge.aseprite",
+        "normal": "assets/iso/landmarks/liede_bridge_n.png"
+      },
+      "footprint": [
+        3,
+        7
+      ],
+      "grid": [
+        34,
+        34
+      ],
+      "height": 160,
+      "id": "liede_bridge",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 208
+    },
+    "parc_central": {
+      "anchor": [
+        64,
+        72
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/parc_central.png",
+        "emit": "assets/iso/landmarks/parc_central_emit.png",
+        "master": "aseprite/iso/landmarks/parc_central.aseprite",
+        "normal": "assets/iso/landmarks/parc_central_n.png"
+      },
+      "footprint": [
+        4,
+        3
+      ],
+      "grid": [
+        22,
+        15
+      ],
+      "height": 80,
+      "id": "parc_central",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 128
+    },
+    "party_pier": {
+      "anchor": [
+        72,
+        78
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/party_pier.png",
+        "emit": "assets/iso/landmarks/party_pier_emit.png",
+        "master": "aseprite/iso/landmarks/party_pier.aseprite",
+        "normal": "assets/iso/landmarks/party_pier_n.png"
+      },
+      "footprint": [
+        5,
+        2
+      ],
+      "grid": [
+        40,
+        38
+      ],
+      "height": 88,
+      "id": "party_pier",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 144
+    },
+    "teemall": {
+      "anchor": [
+        56,
+        104
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/teemall.png",
+        "emit": "assets/iso/landmarks/teemall_emit.png",
+        "master": "aseprite/iso/landmarks/teemall.aseprite",
+        "normal": "assets/iso/landmarks/teemall_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "grid": [
+        15,
+        15
+      ],
+      "height": 112,
+      "id": "teemall",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 112
+    },
+    "tianhe_sports_center": {
+      "anchor": [
+        96,
+        120
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/tianhe_sports_center.png",
+        "emit": "assets/iso/landmarks/tianhe_sports_center_emit.png",
+        "master": "aseprite/iso/landmarks/tianhe_sports_center.aseprite",
+        "normal": "assets/iso/landmarks/tianhe_sports_center_n.png"
+      },
+      "footprint": [
+        6,
+        5
+      ],
+      "grid": [
+        22,
+        10
+      ],
+      "height": 128,
+      "id": "tianhe_sports_center",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 192
+    },
+    "chigang_pagoda": {
+      "anchor": [
+        20,
+        50
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/chigang_pagoda.png",
+        "emit": "assets/iso/landmarks/chigang_pagoda_emit.png",
+        "master": "aseprite/iso/landmarks/chigang_pagoda.aseprite",
+        "normal": "assets/iso/landmarks/chigang_pagoda_n.png"
+      },
+      "footprint": [
+        1,
+        1
+      ],
+      "height": 72,
+      "id": "chigang_pagoda",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 40
+    },
+    "global_city_square": {
+      "anchor": [
+        28,
+        104
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/global_city_square.png",
+        "emit": "assets/iso/landmarks/global_city_square_emit.png",
+        "master": "aseprite/iso/landmarks/global_city_square.aseprite",
+        "normal": "assets/iso/landmarks/global_city_square_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 120,
+      "id": "global_city_square",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "gt_land_winter": {
+      "anchor": [
+        44,
+        82
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/gt_land_winter.png",
+        "emit": "assets/iso/landmarks/gt_land_winter_emit.png",
+        "master": "aseprite/iso/landmarks/gt_land_winter.aseprite",
+        "normal": "assets/iso/landmarks/gt_land_winter_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "height": 104,
+      "id": "gt_land_winter",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 88
+    },
+    "huabang_skybridge": {
+      "anchor": [
+        36,
+        66
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/huabang_skybridge.png",
+        "emit": "assets/iso/landmarks/huabang_skybridge_emit.png",
+        "master": "aseprite/iso/landmarks/huabang_skybridge.aseprite",
+        "normal": "assets/iso/landmarks/huabang_skybridge_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 88,
+      "id": "huabang_skybridge",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "ifp_twin_sails": {
+      "anchor": [
+        24,
+        74
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/ifp_twin_sails.png",
+        "emit": "assets/iso/landmarks/ifp_twin_sails_emit.png",
+        "master": "aseprite/iso/landmarks/ifp_twin_sails.aseprite",
+        "normal": "assets/iso/landmarks/ifp_twin_sails_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 96,
+      "id": "ifp_twin_sails",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 48
+    },
+    "igc_tianhui": {
+      "anchor": [
+        44,
+        86
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/igc_tianhui.png",
+        "emit": "assets/iso/landmarks/igc_tianhui_emit.png",
+        "master": "aseprite/iso/landmarks/igc_tianhui.aseprite",
+        "normal": "assets/iso/landmarks/igc_tianhui_n.png"
+      },
+      "footprint": [
+        3,
+        3
+      ],
+      "height": 104,
+      "id": "igc_tianhui",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 88
+    },
+    "leatop_plaza": {
+      "anchor": [
+        38,
+        110
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/leatop_plaza.png",
+        "emit": "assets/iso/landmarks/leatop_plaza_emit.png",
+        "master": "aseprite/iso/landmarks/leatop_plaza.aseprite",
+        "normal": "assets/iso/landmarks/leatop_plaza_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 128,
+      "id": "leatop_plaza",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "liede_ancestral_halls": {
+      "anchor": [
+        36,
+        32
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/liede_ancestral_halls.png",
+        "emit": "assets/iso/landmarks/liede_ancestral_halls_emit.png",
+        "master": "aseprite/iso/landmarks/liede_ancestral_halls.aseprite",
+        "normal": "assets/iso/landmarks/liede_ancestral_halls_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 48,
+      "id": "liede_ancestral_halls",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "media_harbour": {
+      "anchor": [
+        44,
+        58
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/media_harbour.png",
+        "emit": "assets/iso/landmarks/media_harbour_emit.png",
+        "master": "aseprite/iso/landmarks/media_harbour.aseprite",
+        "normal": "assets/iso/landmarks/media_harbour_n.png"
+      },
+      "footprint": [
+        3,
+        2
+      ],
+      "height": 80,
+      "id": "media_harbour",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 88
+    },
+    "regal_riviera": {
+      "anchor": [
+        36,
+        54
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/regal_riviera.png",
+        "emit": "assets/iso/landmarks/regal_riviera_emit.png",
+        "master": "aseprite/iso/landmarks/regal_riviera.aseprite",
+        "normal": "assets/iso/landmarks/regal_riviera_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "height": 72,
+      "id": "regal_riviera",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "agile_center": {
+      "anchor": [
+        28,
+        68
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/agile_center.png",
+        "emit": "assets/iso/landmarks/agile_center_emit.png",
+        "master": "aseprite/iso/landmarks/agile_center.aseprite",
+        "normal": "assets/iso/landmarks/agile_center_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        17,
+        22
+      ],
+      "height": 88,
+      "id": "agile_center",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "banghua_global": {
+      "anchor": [
+        28,
+        66
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/banghua_global.png",
+        "emit": "assets/iso/landmarks/banghua_global_emit.png",
+        "master": "aseprite/iso/landmarks/banghua_global.aseprite",
+        "normal": "assets/iso/landmarks/banghua_global_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        13,
+        21
+      ],
+      "height": 88,
+      "id": "banghua_global",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "fortune_plaza": {
+      "anchor": [
+        36,
+        52
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/fortune_plaza.png",
+        "emit": "assets/iso/landmarks/fortune_plaza_emit.png",
+        "master": "aseprite/iso/landmarks/fortune_plaza.aseprite",
+        "normal": "assets/iso/landmarks/fortune_plaza_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        22,
+        10
+      ],
+      "height": 72,
+      "id": "fortune_plaza",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "kingold_century": {
+      "anchor": [
+        28,
+        78
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/kingold_century.png",
+        "emit": "assets/iso/landmarks/kingold_century_emit.png",
+        "master": "aseprite/iso/landmarks/kingold_century.aseprite",
+        "normal": "assets/iso/landmarks/kingold_century_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        17,
+        23
+      ],
+      "height": 96,
+      "id": "kingold_century",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "metro_mayors_plaza": {
+      "anchor": [
+        36,
+        76
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/metro_mayors_plaza.png",
+        "emit": "assets/iso/landmarks/metro_mayors_plaza_emit.png",
+        "master": "aseprite/iso/landmarks/metro_mayors_plaza.aseprite",
+        "normal": "assets/iso/landmarks/metro_mayors_plaza_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        22,
+        5
+      ],
+      "height": 96,
+      "id": "metro_mayors_plaza",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 72
+    },
+    "onelink_walk": {
+      "anchor": [
+        32,
+        78
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/onelink_walk.png",
+        "emit": "assets/iso/landmarks/onelink_walk_emit.png",
+        "master": "aseprite/iso/landmarks/onelink_walk.aseprite",
+        "normal": "assets/iso/landmarks/onelink_walk_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        27,
+        15
+      ],
+      "height": 96,
+      "id": "onelink_walk",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 64
+    },
+    "pearl_river_tower": {
+      "anchor": [
+        32,
+        104
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/pearl_river_tower.png",
+        "emit": "assets/iso/landmarks/pearl_river_tower_emit.png",
+        "master": "aseprite/iso/landmarks/pearl_river_tower.aseprite",
+        "normal": "assets/iso/landmarks/pearl_river_tower_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        16,
+        22
+      ],
+      "height": 120,
+      "id": "pearl_river_tower",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 64
+    },
+    "poly_center": {
+      "anchor": [
+        32,
+        64
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/poly_center.png",
+        "emit": "assets/iso/landmarks/poly_center_emit.png",
+        "master": "aseprite/iso/landmarks/poly_center.aseprite",
+        "normal": "assets/iso/landmarks/poly_center_n.png"
+      },
+      "footprint": [
+        2,
+        1
+      ],
+      "grid": [
+        12,
+        27
+      ],
+      "height": 80,
+      "id": "poly_center",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 64
+    },
+    "rf_center": {
+      "anchor": [
+        28,
+        82
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/rf_center.png",
+        "emit": "assets/iso/landmarks/rf_center_emit.png",
+        "master": "aseprite/iso/landmarks/rf_center.aseprite",
+        "normal": "assets/iso/landmarks/rf_center_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        16,
+        26
+      ],
+      "height": 104,
+      "id": "rf_center",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "rf_yinglong": {
+      "anchor": [
+        28,
+        66
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/rf_yinglong.png",
+        "emit": "assets/iso/landmarks/rf_yinglong_emit.png",
+        "master": "aseprite/iso/landmarks/rf_yinglong.aseprite",
+        "normal": "assets/iso/landmarks/rf_yinglong_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        26,
+        20
+      ],
+      "height": 88,
+      "id": "rf_yinglong",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "sinopec_tower": {
+      "anchor": [
+        28,
+        72
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/sinopec_tower.png",
+        "emit": "assets/iso/landmarks/sinopec_tower_emit.png",
+        "master": "aseprite/iso/landmarks/sinopec_tower.aseprite",
+        "normal": "assets/iso/landmarks/sinopec_tower_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        22,
+        5
+      ],
+      "height": 88,
+      "id": "sinopec_tower",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "taikoo_hui": {
+      "anchor": [
+        52,
+        76
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/taikoo_hui.png",
+        "emit": "assets/iso/landmarks/taikoo_hui_emit.png",
+        "master": "aseprite/iso/landmarks/taikoo_hui.aseprite",
+        "normal": "assets/iso/landmarks/taikoo_hui_n.png"
+      },
+      "footprint": [
+        3,
+        2
+      ],
+      "grid": [
+        29,
+        13
+      ],
+      "height": 96,
+      "id": "taikoo_hui",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 104
+    },
+    "the_pinnacle": {
+      "anchor": [
+        28,
+        118
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/the_pinnacle.png",
+        "emit": "assets/iso/landmarks/the_pinnacle_emit.png",
+        "master": "aseprite/iso/landmarks/the_pinnacle.aseprite",
+        "normal": "assets/iso/landmarks/the_pinnacle_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        19,
+        20
+      ],
+      "height": 136,
+      "id": "the_pinnacle",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    },
+    "victory_plaza": {
+      "anchor": [
+        32,
+        78
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/victory_plaza.png",
+        "emit": "assets/iso/landmarks/victory_plaza_emit.png",
+        "master": "aseprite/iso/landmarks/victory_plaza.aseprite",
+        "normal": "assets/iso/landmarks/victory_plaza_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        19,
+        12
+      ],
+      "height": 96,
+      "id": "victory_plaza",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 64
+    },
+    "yuexiu_financial": {
+      "anchor": [
+        28,
+        102
+      ],
+      "files": {
+        "day": "assets/iso/landmarks/yuexiu_financial.png",
+        "emit": "assets/iso/landmarks/yuexiu_financial_emit.png",
+        "master": "aseprite/iso/landmarks/yuexiu_financial.aseprite",
+        "normal": "assets/iso/landmarks/yuexiu_financial_n.png"
+      },
+      "footprint": [
+        2,
+        2
+      ],
+      "grid": [
+        25,
+        21
+      ],
+      "height": 120,
+      "id": "yuexiu_financial",
+      "kind": "sprite",
+      "subdir": "landmarks",
+      "width": 56
+    }
+  },
+  "plates": {
+    "diorama_canvas": {
+      "kind": "plate",
+      "id": "diorama_canvas",
+      "width": 1792,
+      "height": 1152,
+      "files": {
+        "master": "aseprite/iso/diorama_canvas.aseprite",
+        "ground_day": "assets/iso/tiles/diorama_ground_day.png",
+        "ground_normal": "assets/iso/tiles/diorama_ground_n.png",
+        "river_bed": "assets/iso/tiles/diorama_river_bed.png",
+        "river_mask": "assets/iso/tiles/diorama_river_mask.png",
+        "island_clip": "assets/iso/tiles/diorama_island_clip.png"
+      }
+    }
+  },
+  "fabricManifest": "assets/iso/fabric/manifest.json"
+}

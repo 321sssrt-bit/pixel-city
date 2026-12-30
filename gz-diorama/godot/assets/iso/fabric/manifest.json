@@ -1,0 +1,954 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30T02:56:16Z",
+  "source": "data/osm_projected.json",
+  "palette": "aseprite/palettes/gz_paper.gpl",
+  "canvas": {
+    "width": 1792,
+    "height": 1152,
+    "origin": [
+      -896,
+      -544
+    ]
+  },
+  "totalBuildings": 736,
+  "bandCount": 39,
+  "bands": [
+    {
+      "id": "band_00",
+      "day": "assets/iso/fabric/band_00.png",
+      "normal": "assets/iso/fabric/band_00_n.png",
+      "emit": "assets/iso/fabric/band_00_emit.png",
+      "worldX": 523,
+      "worldY": -418,
+      "world": [
+        556,
+        -374
+      ],
+      "anchor": [
+        33,
+        44
+      ],
+      "width": 67,
+      "height": 59,
+      "sortY": -374.5,
+      "minSortY": -382.4,
+      "maxSortY": -368.9,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 4
+    },
+    {
+      "id": "band_01",
+      "day": "assets/iso/fabric/band_01.png",
+      "normal": "assets/iso/fabric/band_01_n.png",
+      "emit": "assets/iso/fabric/band_01_emit.png",
+      "worldX": 393,
+      "worldY": -401,
+      "world": [
+        522,
+        -344
+      ],
+      "anchor": [
+        129,
+        57
+      ],
+      "width": 259,
+      "height": 70,
+      "sortY": -343.8,
+      "minSortY": -355.6,
+      "maxSortY": -338.3,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 7
+    },
+    {
+      "id": "band_02",
+      "day": "assets/iso/fabric/band_02.png",
+      "normal": "assets/iso/fabric/band_02_n.png",
+      "emit": "assets/iso/fabric/band_02_emit.png",
+      "worldX": 277,
+      "worldY": -378,
+      "world": [
+        478,
+        -331
+      ],
+      "anchor": [
+        201,
+        47
+      ],
+      "width": 403,
+      "height": 69,
+      "sortY": -331.1,
+      "minSortY": -337.4,
+      "maxSortY": -320.7,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 13
+    },
+    {
+      "id": "band_03",
+      "day": "assets/iso/fabric/band_03.png",
+      "normal": "assets/iso/fabric/band_03_n.png",
+      "emit": "assets/iso/fabric/band_03_emit.png",
+      "worldX": 247,
+      "worldY": -366,
+      "world": [
+        484,
+        -305
+      ],
+      "anchor": [
+        237,
+        61
+      ],
+      "width": 474,
+      "height": 78,
+      "sortY": -305.4,
+      "minSortY": -314.8,
+      "maxSortY": -296.6,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 14
+    },
+    {
+      "id": "band_04",
+      "day": "assets/iso/fabric/band_04.png",
+      "normal": "assets/iso/fabric/band_04_n.png",
+      "emit": "assets/iso/fabric/band_04_emit.png",
+      "worldX": 156,
+      "worldY": -335,
+      "world": [
+        434,
+        -286
+      ],
+      "anchor": [
+        278,
+        49
+      ],
+      "width": 556,
+      "height": 64,
+      "sortY": -286.0,
+      "minSortY": -292.9,
+      "maxSortY": -277.8,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 13
+    },
+    {
+      "id": "band_05",
+      "day": "assets/iso/fabric/band_05.png",
+      "normal": "assets/iso/fabric/band_05_n.png",
+      "emit": "assets/iso/fabric/band_05_emit.png",
+      "worldX": 138,
+      "worldY": -319,
+      "world": [
+        472,
+        -266
+      ],
+      "anchor": [
+        334,
+        53
+      ],
+      "width": 669,
+      "height": 69,
+      "sortY": -266.4,
+      "minSortY": -276.3,
+      "maxSortY": -257.4,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 16
+    },
+    {
+      "id": "band_06",
+      "day": "assets/iso/fabric/band_06.png",
+      "normal": "assets/iso/fabric/band_06_n.png",
+      "emit": "assets/iso/fabric/band_06_emit.png",
+      "worldX": 143,
+      "worldY": -305,
+      "world": [
+        425,
+        -247
+      ],
+      "anchor": [
+        282,
+        58
+      ],
+      "width": 564,
+      "height": 72,
+      "sortY": -247.5,
+      "minSortY": -257.1,
+      "maxSortY": -240.6,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 15
+    },
+    {
+      "id": "band_07",
+      "day": "assets/iso/fabric/band_07.png",
+      "normal": "assets/iso/fabric/band_07_n.png",
+      "emit": "assets/iso/fabric/band_07_emit.png",
+      "worldX": 114,
+      "worldY": -286,
+      "world": [
+        410,
+        -232
+      ],
+      "anchor": [
+        296,
+        54
+      ],
+      "width": 592,
+      "height": 69,
+      "sortY": -232.4,
+      "minSortY": -239.0,
+      "maxSortY": -223.7,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 14
+    },
+    {
+      "id": "band_08",
+      "day": "assets/iso/fabric/band_08.png",
+      "normal": "assets/iso/fabric/band_08_n.png",
+      "emit": "assets/iso/fabric/band_08_emit.png",
+      "worldX": 99,
+      "worldY": -274,
+      "world": [
+        433,
+        -216
+      ],
+      "anchor": [
+        334,
+        58
+      ],
+      "width": 668,
+      "height": 75,
+      "sortY": -215.5,
+      "minSortY": -222.4,
+      "maxSortY": -205.8,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 19
+    },
+    {
+      "id": "band_09",
+      "day": "assets/iso/fabric/band_09.png",
+      "normal": "assets/iso/fabric/band_09_n.png",
+      "emit": "assets/iso/fabric/band_09_emit.png",
+      "worldX": 125,
+      "worldY": -245,
+      "world": [
+        457,
+        -196
+      ],
+      "anchor": [
+        332,
+        49
+      ],
+      "width": 664,
+      "height": 66,
+      "sortY": -196.1,
+      "minSortY": -205.7,
+      "maxSortY": -187.1,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 23
+    },
+    {
+      "id": "band_10",
+      "day": "assets/iso/fabric/band_10.png",
+      "normal": "assets/iso/fabric/band_10_n.png",
+      "emit": "assets/iso/fabric/band_10_emit.png",
+      "worldX": -155,
+      "worldY": -223,
+      "world": [
+        272,
+        -173
+      ],
+      "anchor": [
+        427,
+        50
+      ],
+      "width": 854,
+      "height": 67,
+      "sortY": -172.8,
+      "minSortY": -182.3,
+      "maxSortY": -163.0,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 31
+    },
+    {
+      "id": "band_11",
+      "day": "assets/iso/fabric/band_11.png",
+      "normal": "assets/iso/fabric/band_11_n.png",
+      "emit": "assets/iso/fabric/band_11_emit.png",
+      "worldX": -212,
+      "worldY": -214,
+      "world": [
+        245,
+        -150
+      ],
+      "anchor": [
+        457,
+        64
+      ],
+      "width": 915,
+      "height": 89,
+      "sortY": -149.9,
+      "minSortY": -162.1,
+      "maxSortY": -136.4,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 45
+    },
+    {
+      "id": "band_12",
+      "day": "assets/iso/fabric/band_12.png",
+      "normal": "assets/iso/fabric/band_12_n.png",
+      "emit": "assets/iso/fabric/band_12_emit.png",
+      "worldX": -283,
+      "worldY": -186,
+      "world": [
+        199,
+        -120
+      ],
+      "anchor": [
+        482,
+        66
+      ],
+      "width": 964,
+      "height": 84,
+      "sortY": -120.4,
+      "minSortY": -135.4,
+      "maxSortY": -109.4,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 66
+    },
+    {
+      "id": "band_13",
+      "day": "assets/iso/fabric/band_13.png",
+      "normal": "assets/iso/fabric/band_13_n.png",
+      "emit": "assets/iso/fabric/band_13_emit.png",
+      "worldX": -325,
+      "worldY": -161,
+      "world": [
+        165,
+        -98
+      ],
+      "anchor": [
+        490,
+        63
+      ],
+      "width": 981,
+      "height": 83,
+      "sortY": -98.2,
+      "minSortY": -108.3,
+      "maxSortY": -85.8,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 48
+    },
+    {
+      "id": "band_14",
+      "day": "assets/iso/fabric/band_14.png",
+      "normal": "assets/iso/fabric/band_14_n.png",
+      "emit": "assets/iso/fabric/band_14_emit.png",
+      "worldX": -397,
+      "worldY": -155,
+      "world": [
+        82,
+        -74
+      ],
+      "anchor": [
+        479,
+        81
+      ],
+      "width": 959,
+      "height": 100,
+      "sortY": -74.4,
+      "minSortY": -85.4,
+      "maxSortY": -63.3,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 38
+    },
+    {
+      "id": "band_15",
+      "day": "assets/iso/fabric/band_15.png",
+      "normal": "assets/iso/fabric/band_15_n.png",
+      "emit": "assets/iso/fabric/band_15_emit.png",
+      "worldX": -583,
+      "worldY": -114,
+      "world": [
+        -5,
+        -50
+      ],
+      "anchor": [
+        578,
+        64
+      ],
+      "width": 1157,
+      "height": 82,
+      "sortY": -49.6,
+      "minSortY": -62.1,
+      "maxSortY": -39.3,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 55
+    },
+    {
+      "id": "band_16",
+      "day": "assets/iso/fabric/band_16.png",
+      "normal": "assets/iso/fabric/band_16_n.png",
+      "emit": "assets/iso/fabric/band_16_emit.png",
+      "worldX": -623,
+      "worldY": -92,
+      "world": [
+        -33,
+        -30
+      ],
+      "anchor": [
+        590,
+        62
+      ],
+      "width": 1180,
+      "height": 84,
+      "sortY": -30.0,
+      "minSortY": -39.0,
+      "maxSortY": -20.9,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 42
+    },
+    {
+      "id": "band_17",
+      "day": "assets/iso/fabric/band_17.png",
+      "normal": "assets/iso/fabric/band_17_n.png",
+      "emit": "assets/iso/fabric/band_17_emit.png",
+      "worldX": -616,
+      "worldY": -79,
+      "world": [
+        -51,
+        -13
+      ],
+      "anchor": [
+        565,
+        66
+      ],
+      "width": 1130,
+      "height": 85,
+      "sortY": -12.7,
+      "minSortY": -20.8,
+      "maxSortY": -2.7,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 27
+    },
+    {
+      "id": "band_18",
+      "day": "assets/iso/fabric/band_18.png",
+      "normal": "assets/iso/fabric/band_18_n.png",
+      "emit": "assets/iso/fabric/band_18_emit.png",
+      "worldX": -485,
+      "worldY": -74,
+      "world": [
+        8,
+        9
+      ],
+      "anchor": [
+        493,
+        83
+      ],
+      "width": 987,
+      "height": 97,
+      "sortY": 9.1,
+      "minSortY": -0.4,
+      "maxSortY": 15.7,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 28
+    },
+    {
+      "id": "band_19",
+      "day": "assets/iso/fabric/band_19.png",
+      "normal": "assets/iso/fabric/band_19_n.png",
+      "emit": "assets/iso/fabric/band_19_emit.png",
+      "worldX": -444,
+      "worldY": -35,
+      "world": [
+        -14,
+        24
+      ],
+      "anchor": [
+        430,
+        59
+      ],
+      "width": 861,
+      "height": 69,
+      "sortY": 24.4,
+      "minSortY": 16.0,
+      "maxSortY": 26.9,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 8
+    },
+    {
+      "id": "band_20",
+      "day": "assets/iso/fabric/band_20.png",
+      "normal": "assets/iso/fabric/band_20_n.png",
+      "emit": "assets/iso/fabric/band_20_emit.png",
+      "worldX": -273,
+      "worldY": -30,
+      "world": [
+        77,
+        36
+      ],
+      "anchor": [
+        350,
+        66
+      ],
+      "width": 700,
+      "height": 80,
+      "sortY": 35.9,
+      "minSortY": 30.9,
+      "maxSortY": 41.9,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 13
+    },
+    {
+      "id": "band_21",
+      "day": "assets/iso/fabric/band_21.png",
+      "normal": "assets/iso/fabric/band_21_n.png",
+      "emit": "assets/iso/fabric/band_21_emit.png",
+      "worldX": -404,
+      "worldY": -23,
+      "world": [
+        7,
+        50
+      ],
+      "anchor": [
+        411,
+        73
+      ],
+      "width": 822,
+      "height": 84,
+      "sortY": 50.3,
+      "minSortY": 43.3,
+      "maxSortY": 51.8,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 8
+    },
+    {
+      "id": "band_22",
+      "day": "assets/iso/fabric/band_22.png",
+      "normal": "assets/iso/fabric/band_22_n.png",
+      "emit": "assets/iso/fabric/band_22_emit.png",
+      "worldX": 46,
+      "worldY": -6,
+      "world": [
+        242,
+        58
+      ],
+      "anchor": [
+        196,
+        64
+      ],
+      "width": 393,
+      "height": 77,
+      "sortY": 58.4,
+      "minSortY": 55.1,
+      "maxSortY": 60.4,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 8
+    },
+    {
+      "id": "band_23",
+      "day": "assets/iso/fabric/band_23.png",
+      "normal": "assets/iso/fabric/band_23_n.png",
+      "emit": "assets/iso/fabric/band_23_emit.png",
+      "worldX": 27,
+      "worldY": 6,
+      "world": [
+        233,
+        68
+      ],
+      "anchor": [
+        206,
+        62
+      ],
+      "width": 412,
+      "height": 79,
+      "sortY": 68.2,
+      "minSortY": 65.7,
+      "maxSortY": 77.1,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 7
+    },
+    {
+      "id": "band_24",
+      "day": "assets/iso/fabric/band_24.png",
+      "normal": "assets/iso/fabric/band_24_n.png",
+      "emit": "assets/iso/fabric/band_24_emit.png",
+      "worldX": -663,
+      "worldY": 23,
+      "world": [
+        -118,
+        89
+      ],
+      "anchor": [
+        545,
+        66
+      ],
+      "width": 1090,
+      "height": 84,
+      "sortY": 88.5,
+      "minSortY": 77.8,
+      "maxSortY": 99.5,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 15
+    },
+    {
+      "id": "band_25",
+      "day": "assets/iso/fabric/band_25.png",
+      "normal": "assets/iso/fabric/band_25_n.png",
+      "emit": "assets/iso/fabric/band_25_emit.png",
+      "worldX": -662,
+      "worldY": 52,
+      "world": [
+        -133,
+        116
+      ],
+      "anchor": [
+        529,
+        64
+      ],
+      "width": 1058,
+      "height": 84,
+      "sortY": 115.5,
+      "minSortY": 101.7,
+      "maxSortY": 127.3,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 26
+    },
+    {
+      "id": "band_26",
+      "day": "assets/iso/fabric/band_26.png",
+      "normal": "assets/iso/fabric/band_26_n.png",
+      "emit": "assets/iso/fabric/band_26_emit.png",
+      "worldX": -646,
+      "worldY": 60,
+      "world": [
+        -127,
+        138
+      ],
+      "anchor": [
+        519,
+        78
+      ],
+      "width": 1039,
+      "height": 92,
+      "sortY": 137.8,
+      "minSortY": 128.8,
+      "maxSortY": 144.4,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 18
+    },
+    {
+      "id": "band_27",
+      "day": "assets/iso/fabric/band_27.png",
+      "normal": "assets/iso/fabric/band_27_n.png",
+      "emit": "assets/iso/fabric/band_27_emit.png",
+      "worldX": -578,
+      "worldY": 93,
+      "world": [
+        -103,
+        152
+      ],
+      "anchor": [
+        475,
+        59
+      ],
+      "width": 951,
+      "height": 83,
+      "sortY": 151.7,
+      "minSortY": 147.0,
+      "maxSortY": 164.8,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 6
+    },
+    {
+      "id": "band_28",
+      "day": "assets/iso/fabric/band_28.png",
+      "normal": "assets/iso/fabric/band_28_n.png",
+      "emit": "assets/iso/fabric/band_28_emit.png",
+      "worldX": -642,
+      "worldY": 103,
+      "world": [
+        -240,
+        179
+      ],
+      "anchor": [
+        402,
+        76
+      ],
+      "width": 805,
+      "height": 91,
+      "sortY": 178.6,
+      "minSortY": 168.6,
+      "maxSortY": 184.8,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 8
+    },
+    {
+      "id": "band_29",
+      "day": "assets/iso/fabric/band_29.png",
+      "normal": "assets/iso/fabric/band_29_n.png",
+      "emit": "assets/iso/fabric/band_29_emit.png",
+      "worldX": -663,
+      "worldY": 133,
+      "world": [
+        -222,
+        196
+      ],
+      "anchor": [
+        441,
+        63
+      ],
+      "width": 883,
+      "height": 81,
+      "sortY": 196.4,
+      "minSortY": 186.5,
+      "maxSortY": 206.2,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 15
+    },
+    {
+      "id": "band_30",
+      "day": "assets/iso/fabric/band_30.png",
+      "normal": "assets/iso/fabric/band_30_n.png",
+      "emit": "assets/iso/fabric/band_30_emit.png",
+      "worldX": -373,
+      "worldY": 160,
+      "world": [
+        -63,
+        220
+      ],
+      "anchor": [
+        310,
+        60
+      ],
+      "width": 621,
+      "height": 76,
+      "sortY": 219.8,
+      "minSortY": 210.5,
+      "maxSortY": 227.9,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 11
+    },
+    {
+      "id": "band_31",
+      "day": "assets/iso/fabric/band_31.png",
+      "normal": "assets/iso/fabric/band_31_n.png",
+      "emit": "assets/iso/fabric/band_31_emit.png",
+      "worldX": -630,
+      "worldY": 186,
+      "world": [
+        -217,
+        239
+      ],
+      "anchor": [
+        413,
+        53
+      ],
+      "width": 826,
+      "height": 76,
+      "sortY": 239.4,
+      "minSortY": 233.1,
+      "maxSortY": 252.9,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 17
+    },
+    {
+      "id": "band_32",
+      "day": "assets/iso/fabric/band_32.png",
+      "normal": "assets/iso/fabric/band_32_n.png",
+      "emit": "assets/iso/fabric/band_32_emit.png",
+      "worldX": -584,
+      "worldY": 206,
+      "world": [
+        -223,
+        262
+      ],
+      "anchor": [
+        361,
+        56
+      ],
+      "width": 723,
+      "height": 69,
+      "sortY": 261.9,
+      "minSortY": 256.9,
+      "maxSortY": 268.2,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 10
+    },
+    {
+      "id": "band_33",
+      "day": "assets/iso/fabric/band_33.png",
+      "normal": "assets/iso/fabric/band_33_n.png",
+      "emit": "assets/iso/fabric/band_33_emit.png",
+      "worldX": -594,
+      "worldY": 226,
+      "world": [
+        -228,
+        279
+      ],
+      "anchor": [
+        366,
+        53
+      ],
+      "width": 733,
+      "height": 73,
+      "sortY": 278.9,
+      "minSortY": 269.0,
+      "maxSortY": 291.6,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 17
+    },
+    {
+      "id": "band_34",
+      "day": "assets/iso/fabric/band_34.png",
+      "normal": "assets/iso/fabric/band_34_n.png",
+      "emit": "assets/iso/fabric/band_34_emit.png",
+      "worldX": -564,
+      "worldY": 251,
+      "world": [
+        -384,
+        305
+      ],
+      "anchor": [
+        180,
+        54
+      ],
+      "width": 360,
+      "height": 70,
+      "sortY": 305.2,
+      "minSortY": 293.6,
+      "maxSortY": 314.5,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 13
+    },
+    {
+      "id": "band_35",
+      "day": "assets/iso/fabric/band_35.png",
+      "normal": "assets/iso/fabric/band_35_n.png",
+      "emit": "assets/iso/fabric/band_35_emit.png",
+      "worldX": -490,
+      "worldY": 277,
+      "world": [
+        -319,
+        321
+      ],
+      "anchor": [
+        171,
+        44
+      ],
+      "width": 342,
+      "height": 68,
+      "sortY": 321.5,
+      "minSortY": 320.7,
+      "maxSortY": 337.0,
+      "reflectInWater": true,
+      "castShadow": true,
+      "buildingCount": 7
+    },
+    {
+      "id": "band_36",
+      "day": "assets/iso/fabric/band_36.png",
+      "normal": "assets/iso/fabric/band_36_n.png",
+      "emit": "assets/iso/fabric/band_36_emit.png",
+      "worldX": -227,
+      "worldY": 307,
+      "world": [
+        -198,
+        350
+      ],
+      "anchor": [
+        29,
+        43
+      ],
+      "width": 58,
+      "height": 60,
+      "sortY": 350.4,
+      "minSortY": 343.8,
+      "maxSortY": 359.2,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 3
+    },
+    {
+      "id": "band_37",
+      "day": "assets/iso/fabric/band_37.png",
+      "normal": "assets/iso/fabric/band_37_n.png",
+      "emit": "assets/iso/fabric/band_37_emit.png",
+      "worldX": -170,
+      "worldY": 336,
+      "world": [
+        -109,
+        375
+      ],
+      "anchor": [
+        61,
+        39
+      ],
+      "width": 122,
+      "height": 54,
+      "sortY": 375.1,
+      "minSortY": 373.2,
+      "maxSortY": 377.2,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 3
+    },
+    {
+      "id": "band_38",
+      "day": "assets/iso/fabric/band_38.png",
+      "normal": "assets/iso/fabric/band_38_n.png",
+      "emit": "assets/iso/fabric/band_38_emit.png",
+      "worldX": -104,
+      "worldY": 353,
+      "world": [
+        -26,
+        403
+      ],
+      "anchor": [
+        78,
+        50
+      ],
+      "width": 156,
+      "height": 64,
+      "sortY": 402.7,
+      "minSortY": 391.8,
+      "maxSortY": 410.3,
+      "reflectInWater": false,
+      "castShadow": true,
+      "buildingCount": 5
+    }
+  ]
+}
