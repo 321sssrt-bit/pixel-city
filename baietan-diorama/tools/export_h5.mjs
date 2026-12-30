@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Export the Baietan H5 viewer as one self-contained offline HTML file.
+ * Export the Xiguan H5 viewer as one self-contained offline HTML file.
  * Embeds all plates, landmark triplets, fabric band triplets, JS importmap
  * modules, and the template's 48-second MP3 into a single `index.html`.
  *
@@ -52,7 +52,7 @@ const html = readText('web/index.html')
   .replace('<link rel="stylesheet" href="/web/style.css" />', () =>
     '<style>\n' + readText('web/style.css') + '\n</style>')
   .replace('<script type="module" src="/web/js/main.js"></script>', () => [
-    '<!-- Guangzhou Baietan Pixel City · Map data © OpenStreetMap contributors (ODbL).',
+    '<!-- Guangzhou Xiguan Pixel City · Map data © OpenStreetMap contributors (ODbL).',
     'Paper art adapted from Afterbloom Paper Diorama (CC BY 4.0). -->',
     '<script type="application/json" id="city-data">' + data + '</script>',
     '<script type="importmap">' + JSON.stringify({ imports }) + '</script>',

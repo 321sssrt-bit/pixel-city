@@ -1,6 +1,6 @@
-# 白鹅潭街区穿模复查
+# 西关街区穿模复查
 
-打开[白鹅潭 H5](https://pixel-guangzhou.monouma.com/#baietan)查看两处近景。需要逐帧对照时，按下方步骤在本地导出 30 秒短片。视频仅供本地复查和社交平台发布。
+打开[西关 H5](https://pixel-guangzhou.monouma.com/#xiguan)查看两处近景。需要逐帧对照时，按下方步骤在本地导出 30 秒短片。视频仅供本地复查和社交平台发布。
 
 | 短片 | 沙盘时间 | 复查点 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ python3 -B tools/build_osm_terrain.py
 python3 -B tools/package_h5.py
 ```
 
-只做白鹅潭回归检查时运行 `python3 -B tools/package_h5.py --check`，网页和 ZIP 均在临时目录生成。更新[双场景托管包](../../docs/h5.md)时回到仓库根目录运行 `npm run package`。
+只做西关回归检查时运行 `python3 -B tools/package_h5.py --check`，网页和 ZIP 均在临时目录生成。更新[双场景在线版和离线包](../../docs/h5.md)时回到仓库根目录运行 `npm run package`。
 
 如需本地短片，在 `baietan-diorama/` 另行运行 `node tools/render_timelapse.mjs`，需要本机 Chrome、WebGL 2 和 FFmpeg。配乐和切场检查见[《西关叹茶》](music_brief.md)。
 

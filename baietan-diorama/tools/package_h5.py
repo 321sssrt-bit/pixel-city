@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate both Guangzhou scenes and package the project site or local Baietan previews."""
 import argparse
-from base64 import b64decode
+from base64 import b64decode, b64encode
+from hashlib import sha256
 from pathlib import Path
 import re
 import subprocess
@@ -15,6 +16,9 @@ ROOT = DIORAMA.parent
 AXIS = ROOT / "gz-diorama"
 SKILL = ROOT / ".agents/skills/pixel-city"
 CHECKER = SKILL / "scripts/check.py"
+TRACKS = (AXIS / "assets/music/pearl-river-48s.mp3", DIORAMA / "audio/xiguan-tea-48s.mp3")
+MAPS = ("gz.json", "xiguan.json")
+HOSTED_FILES = {"index.html", "offline.html", *MAPS, *(track.name for track in TRACKS)}
 
 
 def run(*cmd):
@@ -60,8 +64,7 @@ def check_players(axis_page, page, dual_page):
         raise ValueError("双场景地图与新中轴、白鹅潭独立导出不一致")
 
     # A structurally valid MP3 could be a previous arrangement or the short film edit.
-    baietan = (DIORAMA / "audio/xiguan-tea-48s.mp3").read_bytes()
-    axis = (AXIS / "assets/music/pearl-river-48s.mp3").read_bytes()
+    axis, baietan = (track.read_bytes() for track in TRACKS)
     depth = (DIORAMA / "assets/fabric/facade_depth.png").read_bytes()
     for name, html, tracks in [("白鹅潭", page, [baietan]), ("双场景", dual_page, [axis, baietan])]:
         embedded = re.findall(rb'data-track="data:audio/mpeg;base64,([^"]+)"', html)
@@ -70,6 +73,38 @@ def check_players(axis_page, page, dual_page):
         masks = re.findall(rb'"facadeDepth":"data:image/png;base64,([^"]+)"', html)
         if len(masks) != 1 or b64decode(masks[0], validate=True) != depth:
             raise ValueError(f"{name}页面的建筑遮挡图缺失或与白鹅潭源文件不一致")
+    return expected, (axis, baietan)
+
+
+def hosted_files(offline, scenes, tracks):
+    """Extract the four large payloads from the already verified offline player."""
+    files = {"offline.html": offline}
+    shell = offline
+
+    def asset(name, data):
+        files[name] = data
+        return f"./{name}?v={sha256(data).hexdigest()[:12]}".encode()
+
+    for name, (scene_id, data) in zip(MAPS, scenes, strict=True):
+        tag = b' id="' + scene_id + b'"'
+        embedded = tag + b'>' + data + b'</script>'
+        external = tag + b' data-src="' + asset(name, data) + b'"></script>'
+        if shell.count(embedded) != 1:
+            raise ValueError(f"找不到唯一的地图 {name}")
+        shell = shell.replace(embedded, external, 1)
+
+    for path, data in zip(TRACKS, tracks, strict=True):
+        embedded = b'data-track="data:audio/mpeg;base64,' + b64encode(data) + b'"'
+        if shell.count(embedded) != 1:
+            raise ValueError(f"找不到唯一的配乐 {path.name}")
+        shell = shell.replace(embedded, b'data-track="' + asset(path.name, data) + b'"', 1)
+
+    if b"data:image/png;base64," in shell or b"data:audio/" in shell:
+        raise ValueError("托管入口仍含地图或音频数据")
+    files["index.html"] = shell  # Publish the entry point last, after its dependencies.
+    if set(files) != HOSTED_FILES:
+        raise ValueError("托管版文件清单不完整")
+    return files
 
 
 def package_skill(stage, standalone_zip):
@@ -88,12 +123,12 @@ def main():
     parser.add_argument("--project", action="store_true", help="Publish the dual player at the repository root")
     flags = parser.add_mutually_exclusive_group()
     flags.add_argument("--check", action="store_true", help="Check in a temporary directory only")
-    flags.add_argument("--site-only", action="store_true", help="Update HTML without publishing ZIPs")
+    flags.add_argument("--site-only", action="store_true", help="Update the site without publishing ZIPs")
     args = parser.parse_args()
 
     base = ROOT if args.project else DIORAMA
     site, release = base / "dist", base / "release"
-    allowed = {"index.html"} if args.project else {"index.html", "guangzhou-dual.html"}
+    allowed = HOSTED_FILES if args.project else {"index.html", "guangzhou-dual.html"}
     if not args.check:
         if site.is_symlink():
             raise ValueError(f"dist 不可为符号链接 {site}")
@@ -121,10 +156,11 @@ def main():
         run(sys.executable, "-B", CHECKER, axis, index, dual, dual_zip)
 
         page, dual_page = index.read_bytes(), dual.read_bytes()
-        check_players(axis.read_bytes(), page, dual_page)
-        outputs = {site / "index.html": dual_page if args.project else page}
-        if not args.project:
-            outputs[site / dual.name] = dual_page
+        scenes, tracks = check_players(axis.read_bytes(), page, dual_page)
+        if args.project:
+            outputs = {site / name: data for name, data in hosted_files(dual_page, scenes, tracks).items()}
+        else:
+            outputs = {site / "index.html": page, site / dual.name: dual_page}
         if not args.site_only:
             site_zip = stage / "baietan-h5.zip"
             archive(site_zip, {"index.html": page})

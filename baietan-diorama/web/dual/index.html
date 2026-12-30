@@ -6,9 +6,9 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#fbf7ea" />
-  <meta name="description" content="在像素广州沿新中轴从中信广场走到广州塔，或漫游白鹅潭、沙面、黄沙与永庆坊。48 秒看一昼夜。" />
-  <meta property="og:title" content="广州 · 新中轴 ⇄ 白鹅潭" />
-  <meta property="og:description" content="一座可以漫游的像素广州，在新中轴与白鹅潭之间无缝切换。" />
+  <meta name="description" content="在像素广州沿新中轴从中信广场走到广州塔，或切到西关，漫游白鹅潭、沙面、黄沙与永庆坊。48 秒看一昼夜。" />
+  <meta property="og:title" content="广州 · 新中轴 ⇄ 西关" />
+  <meta property="og:description" content="一座可以漫游的像素广州，在新中轴与西关之间无缝切换。" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23161d2e'/%3E%3Cpath fill='%23f3c469' d='M7 1h2v3h2v2h-1v2H9v2h1v2h1v2H5v-2h1v-2h1V8H6V6H5V4h2z'/%3E%3C/svg%3E" />
   <title>广州 · 新中轴</title>
@@ -23,8 +23,9 @@
     <button type="button" id="scene-tab-gz" class="scene-tab is-active" role="tab"
       data-scene="gz" aria-selected="true" title="广州 · 新中轴 (C)">广州 · 新中轴</button>
     <button type="button" id="scene-tab-baietan" class="scene-tab" role="tab"
-      data-scene="baietan" aria-selected="false" title="广州 · 白鹅潭 (C)">白鹅潭</button>
+      data-scene="baietan" aria-selected="false" title="广州 · 西关 (C)">西关</button>
   </header>
+  <p id="scene-status" role="status" hidden></p>
 
   <!-- Minimalist pure HH:MM clock (always visible in loop & manual modes) -->
   <div id="timelapse-clock" class="timelapse-clock" aria-live="off">06:00</div>
@@ -32,7 +33,7 @@
   <!-- Whisper-light planned district labels projected in screen space (gz scene) -->
   <div id="district-markers" class="district-markers" aria-hidden="true"></div>
 
-  <!-- Embedded offline audio tracks (validated individually by check.py) -->
+  <!-- Track URLs in the hosted version, data URIs in the offline version. -->
   <span id="track-gz" data-scene-track="gz" data-title="珠江跳格" data-track="/gz-assets/music/pearl-river-48s.mp3" hidden></span>
   <span id="track-baietan" data-scene-track="baietan" data-title="西关叹茶" data-track="/audio/xiguan-tea-48s.mp3" hidden></span>
 
@@ -81,8 +82,8 @@
         </svg>
       </button>
       <div class="music-control">
-        <button type="button" id="btn-music" class="pill-btn pill-icon" aria-label="配乐《珠江跳格》"
-          title="开启配乐《珠江跳格》(M)" aria-pressed="false" aria-keyshortcuts="M">
+        <button type="button" id="btn-music" class="pill-btn pill-icon is-active" aria-label="配乐《珠江跳格》"
+          title="关闭配乐《珠江跳格》(M)" aria-pressed="true" aria-keyshortcuts="M">
           <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
             <path d="M5 3H9V2H14V12H13V13H10V12H9V10H10V9H12V5H9V6H7V13H6V14H3V13H2V11H3V10H5Z"/>
           </svg>
@@ -103,10 +104,10 @@
     <details class="credits">
       <summary>署名</summary>
       <article>
-        <h2 id="credits-title">广州 · 新中轴 ⇄ 白鹅潭</h2>
+        <h2 id="credits-title">广州 · 新中轴 ⇄ 西关</h2>
         <p>地图数据 © OpenStreetMap 贡献者，采用 <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>。车流、航线、人流与日照为艺术模拟。</p>
         <p>纸模美术参考 <a href="https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/tree/v1.2.0" target="_blank" rel="noopener noreferrer">Afterbloom Paper Diorama</a>。指定素材 © 2026 Banana / Afterbloom Project，采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>。</p>
-        <p>新中轴《珠江跳格》和白鹅潭《西关叹茶》均为原创配乐，由 Sound 合成，每 48 秒循环一次。</p>
+        <p>新中轴《珠江跳格》和西关《西关叹茶》均为原创配乐，由 Sound 合成，每 48 秒循环一次。</p>
         <details>
           <summary>上游代码许可 · MIT</summary>
           <pre lang="en">

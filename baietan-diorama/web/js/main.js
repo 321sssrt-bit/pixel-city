@@ -416,6 +416,7 @@ async function boot() {
       isReady = true;
       document.getElementById('viewer-status').hidden = true;
       readyResolve?.();
+      requestAnimationFrame(music.start);
     }
     requestAnimationFrame(frame);
   }
@@ -549,6 +550,7 @@ async function boot() {
         timeSec: renderer.timeSec,
         paused,
         musicEnabled: music.isEnabled(),
+        audioState: music.getAudioState(),
         camera: { x: camera.x, y: camera.y, zoom: camera.zoom },
         selectedLandmark: selectedLandmark?.id || null,
         activeStationIndex,

@@ -1,4 +1,4 @@
-// Dual-scene Web Audio crossfade engine for Guangzhou New Central Axis & Baietan.
+// Web Audio player for both the hosted and offline Guangzhou maps.
 // Architecture:
 //   masterGain (volume slider + mute/pause)
 //     <- slot['gz'].gain      <- looping AudioBufferSourceNode (48s)
@@ -19,7 +19,9 @@ const PAUSE_FADE_SEC = 0.04;
 export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') {
   const sceneIds = Object.keys(trackMap);
   let activeSceneId = sceneIds.includes(initialSceneId) ? initialSceneId : sceneIds[0];
-  let enabled = false;
+  let enabled = true;
+  let started = false;
+  let waitingForGesture = false;
   let paused = false;
   let context = null;
   let masterGain = null;
@@ -45,7 +47,7 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
     };
   }
 
-  const audible = () => enabled && !paused && !document.hidden;
+  const shouldPlay = () => enabled && !paused && !document.hidden;
   const volume = () => (Number(level.value) / 100) ** 1.5;
 
   function activeTrackMeta() {
@@ -54,10 +56,11 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
 
   function reflectButton(errorTitle = null) {
     const title = activeTrackMeta().title;
-    button.classList.toggle('is-active', enabled);
-    button.setAttribute('aria-pressed', String(enabled));
+    const active = enabled && !waitingForGesture;
+    button.classList.toggle('is-active', active);
+    button.setAttribute('aria-pressed', String(active));
     button.setAttribute('aria-label', `配乐《${title}》`);
-    button.title = errorTitle || `${enabled ? '关闭' : '开启'}配乐《${title}》(M)`;
+    button.title = errorTitle || `${active ? '关闭' : '开启'}配乐《${title}》(M)`;
   }
 
   function ensureGraph() {
@@ -91,7 +94,7 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
   }
 
   function suspendIfIdle() {
-    if (!audible() && !endingSources && !sceneIds.some(id => slots[id].source)) {
+    if (!shouldPlay() && !endingSources && !sceneIds.some(id => slots[id].source)) {
       void context.suspend();
     }
   }
@@ -124,7 +127,7 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
       return Promise.reject(new Error(`Missing audio track URI for ${sceneId}`));
     }
     const promise = (async () => {
-      const response = await fetch(meta.uri);
+      const response = await fetch(meta.uri, { priority: 'low' });
       if (!response.ok) throw new Error(`Music load failed (${sceneId})`);
       const arrayBuf = await response.arrayBuffer();
       const audioBuf = await context.decodeAudioData(arrayBuf);
@@ -183,19 +186,31 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
 
   async function sync(reason = 'sync') {
     const req = ++revision;
-    if (!audible()) {
+    if (!shouldPlay()) {
       fadeOutAllAndSuspend();
       lastTransitionKind = 'muted_or_paused';
       return;
     }
+    if (!started && reason !== 'gesture') return;
 
     const targetId = activeSceneId;
     try {
       ensureGraph();
-      const resumePromise = context.resume();
-      const bufferPromise = loadTrackBuffer(targetId);
+      // A blocked resume() may stay pending indefinitely. Retry synchronously
+      // inside a real gesture, even if the map or the first request is pending.
+      const resumePromise = context.resume().then(() => {
+        // The user may have muted or left the page while resume() was pending.
+        if (!shouldPlay()) return suspendIfIdle();
+        if (req !== revision) return;
+        waitingForGesture = context.state !== 'running';
+        reflectButton();
+      });
+      waitingForGesture = context.state !== 'running';
+      reflectButton();
+      // Unlock early taps, but never compete with the initial map download.
+      const bufferPromise = started ? loadTrackBuffer(targetId) : null;
       const [, buffer] = await Promise.all([resumePromise, bufferPromise]);
-      if (req !== revision || !audible() || activeSceneId !== targetId) return;
+      if (!buffer || waitingForGesture || req !== revision || !shouldPlay() || activeSceneId !== targetId) return;
 
       const now = context.currentTime;
       const inSlot = slots[targetId];
@@ -221,8 +236,14 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
       } else {
         lastTransitionKind = 'fade_in';
       }
-    } catch {
+    } catch (error) {
       if (req !== revision) return;
+      if (error.name === 'NotAllowedError') {
+        waitingForGesture = true;
+        reflectButton();
+        return;
+      }
+      waitingForGesture = false;
       enabled = false;
       reflectButton('配乐暂时无法播放，点击重试');
       fadeOutAllAndSuspend();
@@ -231,8 +252,9 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
 
   function setEnabled(next) {
     const want = !!next;
-    if (enabled === want) return enabled;
+    if (enabled === want && !(want && waitingForGesture)) return enabled;
     enabled = want;
+    waitingForGesture = false;
     reflectButton();
     void sync(want ? 'unmute' : 'mute');
     return enabled;
@@ -242,7 +264,7 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
     if (!trackMap[nextSceneId] || nextSceneId === activeSceneId) return;
     activeSceneId = nextSceneId;
     reflectButton();
-    if (!audible()) {
+    if (!shouldPlay()) {
       // Muted/paused: silently update selected track without creating AudioContext or playing
       lastTransitionKind = 'silent_switch';
       return;
@@ -258,9 +280,18 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
     }
   }
 
-  button.addEventListener('click', () => {
-    setEnabled(!enabled);
-  });
+  button.addEventListener('click', () => setEnabled(waitingForGesture || !enabled));
+
+  function unlock(event) {
+    if (!shouldPlay() || context?.state === 'running') return;
+    // The note and M have their own toggle. A first tap there should play once.
+    if (event.code === 'KeyM' || (event.target !== window && button.contains(event.target))) return;
+    if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
+    void sync('gesture');
+  }
+  for (const type of ['pointerup', 'touchend', 'click', 'keydown']) {
+    window.addEventListener(type, unlock, { capture: true, passive: true });
+  }
 
   level.addEventListener('input', () => {
     if (masterGain && context) {
@@ -281,6 +312,11 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
   reflectButton();
 
   return {
+    start() {
+      if (started) return;
+      started = true;
+      void sync('autoplay');
+    },
     switchScene,
     setEnabled,
     setVolumePercent,
@@ -308,7 +344,8 @@ export function attachDualMusic(button, level, trackMap, initialSceneId = 'gz') 
       return {
         enabled,
         paused,
-        audible: audible(),
+        waitingForGesture,
+        audible: shouldPlay() && context?.state === 'running' && activeSources > 0 && volume() > 0,
         activeSceneId,
         activeTrack: activeSceneId,
         activeTrackTitle: activeTrackMeta().title,

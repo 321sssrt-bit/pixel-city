@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Export the combined dual-scene Guangzhou offline single-file H5:
- *   `广州 · 新中轴` (default `#city-data`) ⇄ `广州 · 白鹅潭` (`#city-data-baietan`)
+ *   `广州 · 新中轴` (default `#city-data`) ⇄ `广州 · 西关` (`#city-data-baietan`)
  *
  * Read-only inputs:
  *   - `gz-diorama/` (NEVER modified!)
@@ -133,7 +133,7 @@ const html = readText(baietanRoot, 'web/dual/index.html')
   .replace(
     '<script type="module" src="/web/dual/main.js"></script>',
     () => [
-      '<!-- Guangzhou Dual Pixel City (New Central Axis + Baietan) · Map data © OpenStreetMap contributors (ODbL).',
+      '<!-- Guangzhou Dual Pixel City (New Central Axis + Xiguan) · Map data © OpenStreetMap contributors (ODbL).',
       'Paper art adapted from Afterbloom Paper Diorama (CC BY 4.0). -->',
       `<script type="application/json" id="city-data">${gzScene.json}</script>`,
       `<script type="application/json" id="city-data-baietan">${baietanScene.json}</script>`,

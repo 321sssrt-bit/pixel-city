@@ -578,7 +578,7 @@ export async function loadWorldData(readJson = fetchJsonSafe) {
   };
 
   return {
-    title: { zh: '广州 · 白鹅潭' },
+    title: { zh: '广州 · 西关' },
     projection: projectedJson?.meta?.projection || PROJECTION,
     canvas,
     plates,

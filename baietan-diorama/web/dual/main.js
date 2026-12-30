@@ -1,6 +1,6 @@
 /**
  * Dual-Scene Guangzhou Paper Diorama Orchestrator
- * (`广州 · 新中轴` ⇄ `广州 · 白鹅潭` in-page hot switch with smooth visual & audio crossfade).
+ * (`广州 · 新中轴` ⇄ `广州 · 西关` in-page hot switch with smooth visual & audio crossfade).
  */
 
 import { DioramaCamera } from '../js/camera.js';
@@ -18,7 +18,7 @@ import {
   generateWaterBusSprite as baietanWaterBusSprite,
   generateCruiseBoatSprite as baietanCruiseBoatSprite,
 } from '../js/fallback_art.js';
-import { attachDualMusic } from './music.js';
+import { attachDualMusic } from '../js/scene_music.js';
 
 const TIME_MODES = ['day', 'dusk', 'night'];
 const TIMELAPSE_HOURS_PER_SEC = 24 / 48; // Exact 0.5 hr/s = 48s per 24h day
@@ -50,8 +50,8 @@ const SCENE_CONFIG = {
     id: 'baietan',
     dataScriptId: 'city-data-baietan',
     trackElementId: 'track-baietan',
-    pageTitle: '广州 · 白鹅潭',
-    canvasAriaLabel: '广州白鹅潭微缩像素地图',
+    pageTitle: '广州 · 西关',
+    canvasAriaLabel: '广州西关微缩像素地图',
     RendererClass: BaietanDioramaRenderer,
     hasDistrictMarkers: false,
     useTallPopoverSide: false,
@@ -80,11 +80,14 @@ function loadImageOptional(url) {
   });
 }
 
-function readEmbeddedScene(scriptId) {
+async function readScene(scriptId) {
   const el = document.getElementById(scriptId);
-  if (!el || !el.textContent) {
-    throw new Error(`Missing embedded scene JSON #${scriptId}`);
+  if (el?.dataset.src) {
+    const response = await fetch(el.dataset.src, { priority: 'high' });
+    if (!response.ok) throw new Error(`Map request failed (${response.status})`);
+    return response.json();
   }
+  if (!el?.textContent) throw new Error(`Missing scene JSON #${scriptId}`);
   return JSON.parse(el.textContent);
 }
 
@@ -93,6 +96,11 @@ function waitMs(ms) {
 }
 
 async function boot() {
+  // Double-clicking the whole hosted folder should also work without a server.
+  if (location.protocol === 'file:' && document.getElementById('city-data')?.dataset.src) {
+    location.replace('./offline.html' + location.search + location.hash);
+    return;
+  }
   const canvas = document.getElementById('diorama-canvas');
   const credits = document.querySelector('.credits');
   document.addEventListener('pointerdown', (event) => {
@@ -106,6 +114,7 @@ async function boot() {
   });
 
   const switcherEl = document.querySelector('.scene-switcher');
+  const sceneStatus = document.getElementById('scene-status');
   const sceneTabBtns = [...document.querySelectorAll('.scene-tab[data-scene]')];
   const districtMarkersEl = document.getElementById('district-markers');
   const popoverEl = document.getElementById('landmark-popover');
@@ -124,7 +133,7 @@ async function boot() {
   const iconPlay = document.getElementById('icon-play');
   const controlPillEl = document.querySelector('.control-pill');
 
-  // Build dual track map from embedded data-track elements
+  // The same player accepts local URLs and offline data URIs.
   const trackMap = {};
   for (const cfg of Object.values(SCENE_CONFIG)) {
     const trackEl = document.getElementById(cfg.trackElementId);
@@ -135,8 +144,15 @@ async function boot() {
   }
 
   // A shared link opens the requested district without first decoding the other map.
-  const linkedScene = () => location.hash === '#baietan' ? 'baietan' : 'gz';
+  const linkedScene = () => ['#xiguan', '#baietan'].includes(location.hash) ? 'baietan' : 'gz';
   let activeSceneId = linkedScene();
+  let requestedSceneId = activeSceneId;
+  function syncHash() {
+    if (linkedScene() === activeSceneId || !/^https?:$/.test(location.protocol)) return;
+    const url = new URL(location.href);
+    url.hash = activeSceneId === 'baietan' ? 'xiguan' : '';
+    history.replaceState(history.state, '', url);
+  }
   const music = attachDualMusic(
     document.getElementById('btn-music'),
     document.getElementById('music-level'),
@@ -179,7 +195,7 @@ async function boot() {
     if (!cfg) throw new Error(`Unknown scene id: ${sceneId}`);
 
     const task = (async () => {
-      const world = readEmbeddedScene(cfg.dataScriptId);
+      const world = await readScene(cfg.dataScriptId);
       const renderer = new cfg.RendererClass(canvas);
       renderer.setWorld(world);
       cfg.installDynamicSprites(renderer);
@@ -294,10 +310,16 @@ async function boot() {
     })();
 
     sessionPromises.set(sceneId, task);
-    return task;
+    try {
+      return await task;
+    } finally {
+      // Only completed sessions are cached. A failed request must be retryable.
+      sessionPromises.delete(sceneId);
+    }
   }
 
   syncSwitcherUI(activeSceneId);
+  document.getElementById('viewer-status').textContent = `正在载入${SCENE_CONFIG[activeSceneId].pageTitle}…`;
   activeSession = await ensureSession(activeSceneId);
 
   function updateDistrictMarkers() {
@@ -585,18 +607,18 @@ async function boot() {
   });
 
   async function switchScene(targetId, opts = {}) {
-    if (!SCENE_CONFIG[targetId]) {
+    if (targetId === 'xiguan') targetId = 'baietan';
+    if (!Object.hasOwn(SCENE_CONFIG, targetId)) {
       throw new Error(`Unknown scene id: ${targetId}`);
     }
     const instant = !!opts.instant;
     const req = ++switchRevision;
 
-    // Update pill selection & trigger audio crossfade immediately for snappy feel
-    syncSwitcherUI(targetId);
-    music.switchScene(targetId);
-
+    requestedSceneId = targetId;
+    sceneStatus.hidden = true;
+    canvas.classList.remove('is-switching');
     if (targetId === activeSceneId && activeSession) {
-      canvas.classList.remove('is-switching');
+      syncHash();
       return {
         activeScene: activeSceneId,
         title: activeSession.cfg.pageTitle,
@@ -605,7 +627,29 @@ async function boot() {
       };
     }
 
-    // Close any open landmark popover immediately before visual fade
+    // Leave the current map, controls and soundtrack live while the other map loads.
+    const superseded = () => ({ activeScene: activeSceneId, superseded: true, audioState: music.getAudioState() });
+    const loading = setTimeout(() => {
+      if (req !== switchRevision) return;
+      sceneStatus.textContent = `正在载入${SCENE_CONFIG[targetId].pageTitle}…`;
+      sceneStatus.hidden = false;
+    }, 250);
+    let nextSession;
+    try {
+      nextSession = await ensureSession(targetId);
+    } catch (error) {
+      if (req !== switchRevision) return superseded();
+      requestedSceneId = activeSceneId;
+      syncHash();
+      sceneStatus.textContent = '片区载入失败，请再点一次重试';
+      sceneStatus.hidden = false;
+      console.warn('Scene switch failed', error);
+      return { activeScene: activeSceneId, failed: true };
+    } finally {
+      clearTimeout(loading);
+    }
+    if (req !== switchRevision) return superseded();
+    sceneStatus.hidden = true;
     openPopover(null);
     if (activeSession) {
       activeSession.renderer.hoveredId = null;
@@ -614,34 +658,17 @@ async function boot() {
     }
     canvas.classList.remove('is-hovering');
 
-    // Run gentle 125ms fade-out in parallel with lazy session warm-up
-    const sessionTask = ensureSession(targetId);
     if (!instant) {
       canvas.classList.add('is-switching');
-      await Promise.all([sessionTask, waitMs(VISUAL_FADE_HALF_MS)]);
-    } else {
-      await sessionTask;
+      await waitMs(VISUAL_FADE_HALF_MS);
+      if (req !== switchRevision) return superseded();
     }
 
-    // Guard against rapid A -> B -> A race conditions
-    if (req !== switchRevision) {
-      return {
-        activeScene: activeSceneId,
-        superseded: true,
-        audioState: music.getAudioState(),
-      };
-    }
-
-    const nextSession = await sessionTask;
     activeSceneId = targetId;
     activeSession = nextSession;
-
-    // Keep copied URLs in sync without adding a history entry on every switch.
-    if (linkedScene() !== targetId && /^https?:$/.test(location.protocol)) {
-      const url = new URL(location.href);
-      url.hash = targetId === 'baietan' ? 'baietan' : '';
-      history.replaceState(history.state, '', url);
-    }
+    syncSwitcherUI(targetId);
+    syncHash();
+    music.switchScene(targetId);
 
     // Sync lighting, clock, station dots, district labels, and camera overview
     applyLightingToSession(activeSession, true);
@@ -678,14 +705,15 @@ async function boot() {
   window.addEventListener('hashchange', () => {
     void switchScene(linkedScene());
   });
+  if (linkedScene() !== activeSceneId) void switchScene(linkedScene());
 
-  // Keyboard shortcut `C` toggles between Guangzhou New Central Axis and Baietan
+  // Keyboard shortcut `C` toggles between Guangzhou New Central Axis and Xiguan.
   window.addEventListener('keydown', (e) => {
     if (e.code !== 'KeyC' || e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
     if (e.target.closest?.('.map-credit')) return;
     if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
     e.preventDefault();
-    const nextId = activeSceneId === 'gz' ? 'baietan' : 'gz';
+    const nextId = requestedSceneId === 'gz' ? 'baietan' : 'gz';
     void switchScene(nextId);
   });
 
@@ -757,6 +785,8 @@ async function boot() {
       isReady = true;
       document.getElementById('viewer-status').hidden = true;
       readyResolve?.();
+      // Let the map paint before starting the audio graph or downloading the track.
+      requestAnimationFrame(music.start);
     }
     requestAnimationFrame(frame);
   }
@@ -960,8 +990,17 @@ async function boot() {
 
 boot().catch((err) => {
   const status = document.getElementById('viewer-status');
-  status.textContent = err.message.includes('WebGL2')
-    ? '当前浏览器无法使用 WebGL 2。请开启图形加速或换用支持 WebGL 2 的浏览器。'
-    : '地图载入失败，请刷新页面或重新下载完整的展示文件。';
+  if (err.message.includes('WebGL2')) {
+    status.textContent = '当前浏览器无法使用 WebGL 2。请开启图形加速或换用支持 WebGL 2 的浏览器。';
+  } else if (document.getElementById('city-data')?.dataset.src) {
+    status.textContent = '地图载入失败。';
+    const retry = document.createElement('button');
+    retry.className = 'pill-btn is-active';
+    retry.textContent = '重新载入';
+    retry.addEventListener('click', () => location.reload());
+    status.append(retry);
+  } else {
+    status.textContent = '地图载入失败，请重新下载完整的展示文件。';
+  }
   console.error('[Dual Diorama] Boot failed:', err);
 });

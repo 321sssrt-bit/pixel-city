@@ -121,9 +121,22 @@ body {
   text-align: center;
 }
 
-#viewer-status:not([hidden]) ~ :is(.control-pill, .timelapse-clock, .district-markers),
+#viewer-status:not([hidden]) ~ :is(.scene-switcher, .control-pill, .timelapse-clock, .district-markers),
 .control-pill[hidden] ~ .map-credit {
   display: none;
+}
+
+#scene-status {
+  position: fixed;
+  top: calc(62px + env(safe-area-inset-top, 0px));
+  left: calc(16px + env(safe-area-inset-left, 0px));
+  z-index: 22;
+  padding: 6px 10px;
+  background: var(--paper-bg);
+  color: var(--ink);
+  border-radius: 6px;
+  font-size: 12px;
+  pointer-events: none;
 }
 
 /* Compact archival-paper segmented pill switcher (top-left) */
