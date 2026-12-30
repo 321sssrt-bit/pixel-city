@@ -1,0 +1,2643 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-30T08:52:21Z",
+  "coordinateSource": "osm_projected.json",
+  "palette": ".agents/skills/afterbloom-paper-art/assets/afterbloom_iso_paper.gpl",
+  "projection": {
+    "type": "iso_2to1_uniform_metric",
+    "lat0": 23.11,
+    "lon0": 113.2355,
+    "isoUnitsPerMeter": 0.45
+  },
+  "landmarkCount": 23,
+  "landmarks": [
+    {
+      "id": "gz_railway_museum",
+      "nameZh": "广州铁路博物馆",
+      "nameEn": "Guangzhou Railway Museum",
+      "district": "黄沙 · 旧黄沙南站",
+      "zone": "huangsha",
+      "captionZh": "百年粤汉铁路红砖旧站房与室外蒸汽机车、绿皮列车",
+      "lat": 23.11418,
+      "lon": 113.22652,
+      "realHeightM": 18,
+      "osmCenter": [
+        -212.1,
+        -311.9
+      ],
+      "world": [
+        -205.4,
+        -311.0
+      ],
+      "worldX": -205.4,
+      "worldY": -311.0,
+      "sortY": -309.0,
+      "width": 116,
+      "height": 86,
+      "anchor": [
+        57,
+        54
+      ],
+      "anchorX": 57,
+      "anchorY": 54,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/gz_railway_museum_day.png",
+        "normal": "assets/landmarks/gz_railway_museum_normal.png",
+        "emit": "assets/landmarks/gz_railway_museum_emit.png"
+      },
+      "adjustReason": "Anchored on historic Yellow-trim Canton-Hankou station hall & vintage locomotive tracks",
+      "groundFootprints": [
+        [
+          [
+            -224.4,
+            -337.0
+          ],
+          [
+            -152.4,
+            -301.0
+          ],
+          [
+            -186.4,
+            -284.0
+          ],
+          [
+            -258.4,
+            -320.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bruce_lee_house",
+      "nameZh": "李小龙祖居",
+      "nameEn": "Bruce Lee Ancestral Home",
+      "district": "永庆坊 · 恩宁老街",
+      "zone": "yongqingfang",
+      "captionZh": "青砖黛瓦、锅耳山墙与木质趟栊门保存完好的西关大屋",
+      "lat": 23.11794,
+      "lon": 113.23175,
+      "realHeightM": 12,
+      "osmCenter": [
+        223.4,
+        -284.0
+      ],
+      "world": [
+        240.0,
+        -288.0
+      ],
+      "worldX": 240.0,
+      "worldY": -288.0,
+      "sortY": -286.0,
+      "width": 58,
+      "height": 56,
+      "anchor": [
+        28,
+        38
+      ],
+      "anchorX": 28,
+      "anchorY": 38,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/bruce_lee_house_day.png",
+        "normal": "assets/landmarks/bruce_lee_house_normal.png",
+        "emit": "assets/landmarks/bruce_lee_house_emit.png"
+      },
+      "adjustReason": "Keep the full-scale arcade walk clear of the enlarged ancestral house",
+      "groundFootprints": [
+        [
+          [
+            238.0,
+            -300.0
+          ],
+          [
+            264.0,
+            -287.0
+          ],
+          [
+            242.0,
+            -276.0
+          ],
+          [
+            216.0,
+            -289.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "moon_bridge",
+      "nameZh": "叠月桥（月亮桥）",
+      "nameEn": "Moon Bridge (Dieyue Bridge)",
+      "district": "永庆坊 · 荔枝湾涌",
+      "zone": "yongqingfang",
+      "captionZh": "跨荔枝湾涌高拱石桥，晚间拱圈灯光与水影合为满月",
+      "lat": 23.11869,
+      "lon": 113.23304,
+      "realHeightM": 9,
+      "osmCenter": [
+        319.7,
+        -273.2
+      ],
+      "world": [
+        319.7,
+        -273.2
+      ],
+      "worldX": 319.7,
+      "worldY": -273.2,
+      "sortY": -271.2,
+      "width": 50,
+      "height": 38,
+      "anchor": [
+        20,
+        28
+      ],
+      "anchorX": 20,
+      "anchorY": 28,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": "moon_bridge_glow",
+      "files": {
+        "day": "assets/landmarks/moon_bridge_day.png",
+        "normal": "assets/landmarks/moon_bridge_normal.png",
+        "emit": "assets/landmarks/moon_bridge_emit.png"
+      },
+      "adjustReason": "Exact OSM high-arch footbridge spanning Lizhiwan Canal for 19:00 golden full-moon reflection"
+    },
+    {
+      "id": "cantonese_opera_museum",
+      "nameZh": "粤剧艺术博物馆",
+      "nameEn": "Cantonese Opera Art Museum",
+      "district": "恩宁路 · 荔枝湾涌",
+      "zone": "yongqingfang",
+      "captionZh": "灰瓦飞檐岭南园林院落与夜间金碧辉煌的临水广福台",
+      "lat": 23.11816,
+      "lon": 113.23277,
+      "realHeightM": 16,
+      "osmCenter": [
+        288.3,
+        -269.0
+      ],
+      "world": [
+        282.5,
+        -268.4
+      ],
+      "worldX": 282.5,
+      "worldY": -268.4,
+      "sortY": -266.4,
+      "width": 80,
+      "height": 64,
+      "anchor": [
+        43,
+        42
+      ],
+      "anchorX": 43,
+      "anchorY": 42,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/cantonese_opera_museum_day.png",
+        "normal": "assets/landmarks/cantonese_opera_museum_normal.png",
+        "emit": "assets/landmarks/cantonese_opera_museum_emit.png"
+      },
+      "adjustReason": "Centered on Lingnan garden pavilions & Guangfutai waterside stage beside pond way/1282349114",
+      "groundFootprints": [
+        [
+          [
+            273.5,
+            -286.4
+          ],
+          [
+            313.5,
+            -266.4
+          ],
+          [
+            283.5,
+            -251.4
+          ],
+          [
+            243.5,
+            -271.4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "yongqingfang_core",
+      "nameZh": "永庆坊核心",
+      "nameEn": "Yongqingfang Core",
+      "district": "恩宁路 · 永庆坊",
+      "zone": "yongqingfang",
+      "captionZh": "岭南骑楼门廊、西关青砖屋群、钟书阁木格栅与满洲窗灯影",
+      "lat": 23.11751,
+      "lon": 113.23353,
+      "realHeightM": 15,
+      "osmCenter": [
+        292.3,
+        -216.2
+      ],
+      "world": [
+        246.0,
+        -236.0
+      ],
+      "worldX": 246.0,
+      "worldY": -236.0,
+      "sortY": -234.0,
+      "width": 60,
+      "height": 52,
+      "anchor": [
+        29,
+        33
+      ],
+      "anchorX": 29,
+      "anchorY": 33,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/yongqingfang_core_day.png",
+        "normal": "assets/landmarks/yongqingfang_core_normal.png",
+        "emit": "assets/landmarks/yongqingfang_core_emit.png"
+      },
+      "adjustReason": "Set the arcade back from Enning Road on the dry side of the canal",
+      "groundFootprints": [
+        [
+          [
+            241.0,
+            -248.0
+          ],
+          [
+            271.0,
+            -233.0
+          ],
+          [
+            251.0,
+            -223.0
+          ],
+          [
+            221.0,
+            -238.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bahe_huiguan",
+      "nameZh": "八和会馆",
+      "nameEn": "Bahe Huiguan Cantonese Opera Guild",
+      "district": "恩宁路 · 骑楼街",
+      "zone": "yongqingfang",
+      "captionZh": "恩宁路骑楼街内的粤剧艺人行会古建与岭南山花门楼",
+      "lat": 23.11677,
+      "lon": 113.23409,
+      "realHeightM": 14,
+      "osmCenter": [
+        272.5,
+        -201.7
+      ],
+      "world": [
+        285.0,
+        -200.0
+      ],
+      "worldX": 285.0,
+      "worldY": -200.0,
+      "sortY": -198.0,
+      "width": 56,
+      "height": 56,
+      "anchor": [
+        27,
+        40
+      ],
+      "anchorX": 27,
+      "anchorY": 40,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/bahe_huiguan_day.png",
+        "normal": "assets/landmarks/bahe_huiguan_normal.png",
+        "emit": "assets/landmarks/bahe_huiguan_emit.png"
+      },
+      "adjustReason": "Leave the Enning Road pavement in front of the guildhall steps",
+      "groundFootprints": [
+        [
+          [
+            282.0,
+            -212.0
+          ],
+          [
+            308.0,
+            -199.0
+          ],
+          [
+            288.0,
+            -189.0
+          ],
+          [
+            262.0,
+            -202.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "link_plaza_huangsha",
+      "nameZh": "广州荔湾领展广场",
+      "nameEn": "Link Plaza Guangzhou (Huangsha)",
+      "district": "黄沙 · 地铁枢纽",
+      "zone": "huangsha",
+      "captionZh": "黄沙地铁上盖多体量现代商业综合体与屋顶花园",
+      "lat": 23.1132,
+      "lon": 113.23483,
+      "realHeightM": 34,
+      "osmCenter": [
+        114.5,
+        -85.8
+      ],
+      "world": [
+        124.5,
+        -92.2
+      ],
+      "worldX": 124.5,
+      "worldY": -92.2,
+      "sortY": -90.2,
+      "width": 104,
+      "height": 86,
+      "anchor": [
+        51,
+        57
+      ],
+      "anchorX": 51,
+      "anchorY": 57,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/link_plaza_huangsha_day.png",
+        "normal": "assets/landmarks/link_plaza_huangsha_normal.png",
+        "emit": "assets/landmarks/link_plaza_huangsha_emit.png"
+      },
+      "adjustReason": "Centered on Huangsha Metro transit mall podium between Liuersan Rd & Huangsha Ave",
+      "groundFootprints": [
+        [
+          [
+            115.5,
+            -116.2
+          ],
+          [
+            171.5,
+            -88.2
+          ],
+          [
+            133.5,
+            -69.2
+          ],
+          [
+            77.5,
+            -97.2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "huangsha_tunnel_portal",
+      "nameZh": "珠江隧道北口",
+      "nameEn": "Zhujiang Tunnel North Portal",
+      "district": "黄沙 · 六二三路",
+      "zone": "huangsha",
+      "captionZh": "紧邻六二三路高架的珠江隧道黄沙下沉入口",
+      "lat": 23.11202,
+      "lon": 113.2336,
+      "realHeightM": 12,
+      "osmCenter": [
+        17.9,
+        -87.3
+      ],
+      "world": [
+        16.4,
+        -86.5
+      ],
+      "worldX": 16.4,
+      "worldY": -86.5,
+      "sortY": -84.5,
+      "width": 58,
+      "height": 50,
+      "anchor": [
+        28,
+        33
+      ],
+      "anchorX": 28,
+      "anchorY": 33,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/huangsha_tunnel_portal_day.png",
+        "normal": "assets/landmarks/huangsha_tunnel_portal_normal.png",
+        "emit": "assets/landmarks/huangsha_tunnel_portal_emit.png"
+      },
+      "adjustReason": "Aligned on sunken tunnel portal mouth beside Liuersan Rd viaduct"
+    },
+    {
+      "id": "baietan_mixc",
+      "nameZh": "白鹅潭万象城",
+      "nameEn": "Baietan MixC",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "珠江之贝流线壳顶与临江退台商业综合体",
+      "lat": 23.10552,
+      "lon": 113.23027,
+      "realHeightM": 48,
+      "osmCenter": [
+        -461.6,
+        -6.0
+      ],
+      "world": [
+        -464.2,
+        -8.8
+      ],
+      "worldX": -464.2,
+      "worldY": -8.8,
+      "sortY": -2.8,
+      "width": 120,
+      "height": 100,
+      "anchor": [
+        59,
+        68
+      ],
+      "anchorX": 59,
+      "anchorY": 68,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/baietan_mixc_day.png",
+        "normal": "assets/landmarks/baietan_mixc_normal.png",
+        "emit": "assets/landmarks/baietan_mixc_emit.png"
+      },
+      "adjustReason": "Anchored on KPF Pearl-of-the-Pearl-River waterfront shell crown (9m NW of way centroid)",
+      "groundFootprints": [
+        [
+          [
+            -477.2,
+            -36.8
+          ],
+          [
+            -409.2,
+            -2.8
+          ],
+          [
+            -451.2,
+            18.2
+          ],
+          [
+            -519.2,
+            -15.8
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "etanfang",
+      "nameZh": "鹅潭坊",
+      "nameEn": "Etanfang Heritage Quarter",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "百年培英书院红砖青砖岭南合院活化街区",
+      "lat": 23.10442,
+      "lon": 113.22935,
+      "realHeightM": 16,
+      "osmCenter": [
+        -562.0,
+        -7.4
+      ],
+      "world": [
+        -561.5,
+        -2.6
+      ],
+      "worldX": -561.5,
+      "worldY": -2.6,
+      "sortY": -0.6,
+      "width": 74,
+      "height": 64,
+      "anchor": [
+        36,
+        43
+      ],
+      "anchorX": 36,
+      "anchorY": 43,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/etanfang_day.png",
+        "normal": "assets/landmarks/etanfang_normal.png",
+        "emit": "assets/landmarks/etanfang_emit.png"
+      },
+      "adjustReason": "Centered on historic Pui Ying red-brick courtyard arcade",
+      "groundFootprints": [
+        [
+          [
+            -565.5,
+            -18.6
+          ],
+          [
+            -529.5,
+            -0.6
+          ],
+          [
+            -557.5,
+            13.4
+          ],
+          [
+            -593.5,
+            -4.6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "huangsha_pier",
+      "nameZh": "黄沙码头",
+      "nameEn": "Huangsha Ferry Pier",
+      "district": "黄沙 · 珠江渡口",
+      "zone": "huangsha",
+      "captionZh": "连接白鹅潭南岸的水上巴士S06传统珠江轮渡码头",
+      "lat": 23.10919,
+      "lon": 113.23489,
+      "realHeightM": 11,
+      "osmCenter": [
+        -68.5,
+        6.1
+      ],
+      "world": [
+        -68.5,
+        5.5
+      ],
+      "worldX": -68.5,
+      "worldY": 5.5,
+      "sortY": 7.5,
+      "width": 58,
+      "height": 54,
+      "anchor": [
+        28,
+        32
+      ],
+      "anchorX": 28,
+      "anchorY": 32,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/huangsha_pier_day.png",
+        "normal": "assets/landmarks/huangsha_pier_normal.png",
+        "emit": "assets/landmarks/huangsha_pier_emit.png"
+      },
+      "adjustReason": "Anchored firmly on Huangsha granite quay apron with grounded waterfront pilings",
+      "groundFootprints": [
+        [
+          [
+            -75.5,
+            -6.5
+          ],
+          [
+            -43.5,
+            9.5
+          ],
+          [
+            -52.5,
+            13.5
+          ],
+          [
+            -84.5,
+            -2.5
+          ]
+        ],
+        [
+          [
+            -83.5,
+            -2.5
+          ],
+          [
+            -51.5,
+            13.5
+          ],
+          [
+            -60.5,
+            17.5
+          ],
+          [
+            -92.5,
+            1.5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shamian_church",
+      "nameZh": "基督教沙面堂",
+      "nameEn": "Our Lady of Shamian / Shamian Christ Church",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "1865年始建的米白粉墙红瓦券廊式近代教堂",
+      "lat": 23.10964,
+      "lon": 113.23632,
+      "realHeightM": 18,
+      "osmCenter": [
+        18.4,
+        28.1
+      ],
+      "world": [
+        19.0,
+        30.0
+      ],
+      "worldX": 19.0,
+      "worldY": 30.0,
+      "sortY": 32.0,
+      "width": 56,
+      "height": 66,
+      "anchor": [
+        27,
+        49
+      ],
+      "anchorX": 27,
+      "anchorY": 49,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/shamian_church_day.png",
+        "normal": "assets/landmarks/shamian_church_normal.png",
+        "emit": "assets/landmarks/shamian_church_emit.png"
+      },
+      "adjustReason": "Keep the church steps beside the avenue",
+      "groundFootprints": [
+        [
+          [
+            16.0,
+            18.0
+          ],
+          [
+            42.0,
+            31.0
+          ],
+          [
+            22.0,
+            41.0
+          ],
+          [
+            -4.0,
+            28.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hsbc_shamian",
+      "nameZh": "汇丰银行旧址",
+      "nameEn": "Former HSBC Building Shamian",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "四层新古典主义转角洋楼与标志性八角穹顶塔楼",
+      "lat": 23.1102,
+      "lon": 113.23822,
+      "realHeightM": 26,
+      "osmCenter": [
+        135.7,
+        58.4
+      ],
+      "world": [
+        138.0,
+        51.0
+      ],
+      "worldX": 138.0,
+      "worldY": 51.0,
+      "sortY": 53.0,
+      "width": 72,
+      "height": 78,
+      "anchor": [
+        35,
+        58
+      ],
+      "anchorX": 35,
+      "anchorY": 58,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/hsbc_shamian_day.png",
+        "normal": "assets/landmarks/hsbc_shamian_normal.png",
+        "emit": "assets/landmarks/hsbc_shamian_emit.png"
+      },
+      "adjustReason": "Set the colonnade on the north side of the avenue",
+      "groundFootprints": [
+        [
+          [
+            135.0,
+            35.0
+          ],
+          [
+            169.0,
+            52.0
+          ],
+          [
+            141.0,
+            66.0
+          ],
+          [
+            107.0,
+            49.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shamian_exhibition",
+      "nameZh": "沙面展览馆",
+      "nameEn": "Shamian Exhibition Hall",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "红砖米白线脚券廊洋房配铜绿角楼与古榕树影",
+      "lat": 23.10966,
+      "lon": 113.23752,
+      "realHeightM": 20,
+      "osmCenter": [
+        78.5,
+        55.2
+      ],
+      "world": [
+        73.0,
+        60.0
+      ],
+      "worldX": 73.0,
+      "worldY": 60.0,
+      "sortY": 62.0,
+      "width": 62,
+      "height": 58,
+      "anchor": [
+        30,
+        40
+      ],
+      "anchorX": 30,
+      "anchorY": 40,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/shamian_exhibition_day.png",
+        "normal": "assets/landmarks/shamian_exhibition_normal.png",
+        "emit": "assets/landmarks/shamian_exhibition_emit.png"
+      },
+      "adjustReason": "Set the verandah behind the southern edge of Shamian Avenue",
+      "groundFootprints": [
+        [
+          [
+            71.0,
+            47.0
+          ],
+          [
+            99.0,
+            61.0
+          ],
+          [
+            75.0,
+            73.0
+          ],
+          [
+            47.0,
+            59.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fangcun_tunnel_portal",
+      "nameZh": "珠江隧道南口",
+      "nameEn": "Zhujiang Tunnel South Portal",
+      "district": "芳村 · 珠江隧道",
+      "zone": "baietan_south",
+      "captionZh": "中国首条大型水下沉管公路隧道芳村出入口",
+      "lat": 23.10331,
+      "lon": 113.23114,
+      "realHeightM": 12,
+      "osmCenter": [
+        -537.4,
+        63.7
+      ],
+      "world": [
+        -534.3,
+        66.3
+      ],
+      "worldX": -534.3,
+      "worldY": 66.3,
+      "sortY": 68.3,
+      "width": 58,
+      "height": 50,
+      "anchor": [
+        28,
+        32
+      ],
+      "anchorX": 28,
+      "anchorY": 32,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/fangcun_tunnel_portal_day.png",
+        "normal": "assets/landmarks/fangcun_tunnel_portal_normal.png",
+        "emit": "assets/landmarks/fangcun_tunnel_portal_emit.png"
+      },
+      "adjustReason": "Aligned on Fangcun toll plaza & tunnel ramp mouth"
+    },
+    {
+      "id": "white_swan_hotel",
+      "nameZh": "白天鹅宾馆",
+      "nameEn": "White Swan Hotel",
+      "district": "沙面岛 · 白鹅潭",
+      "zone": "shamian",
+      "captionZh": "1983年落成的纯白阶梯式现代江景地标与弧形高架入口",
+      "lat": 23.10849,
+      "lon": 113.23737,
+      "realHeightM": 100,
+      "osmCenter": [
+        19.4,
+        76.5
+      ],
+      "world": [
+        18.5,
+        75.5
+      ],
+      "worldX": 18.5,
+      "worldY": 75.5,
+      "sortY": 81.5,
+      "width": 88,
+      "height": 100,
+      "anchor": [
+        40,
+        72
+      ],
+      "anchorX": 40,
+      "anchorY": 72,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/white_swan_hotel_day.png",
+        "normal": "assets/landmarks/white_swan_hotel_normal.png",
+        "emit": "assets/landmarks/white_swan_hotel_emit.png"
+      },
+      "adjustReason": "Returned to true OSM center inland on Shamian bank with crisp seawall & grounded viaduct",
+      "groundFootprints": [
+        [
+          [
+            12.5,
+            58.5
+          ],
+          [
+            60.5,
+            82.5
+          ],
+          [
+            30.5,
+            97.5
+          ],
+          [
+            -17.5,
+            73.5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "our_lady_lourdes",
+      "nameZh": "露德圣母堂",
+      "nameEn": "Our Lady of Lourdes Chapel",
+      "district": "沙面岛 · 沙面大街",
+      "zone": "shamian",
+      "captionZh": "1890年建成的法式哥特鹅黄教堂与高耸尖塔蓝窗",
+      "lat": 23.11006,
+      "lon": 113.24238,
+      "realHeightM": 34,
+      "osmCenter": [
+        318.5,
+        157.3
+      ],
+      "world": [
+        322.0,
+        152.0
+      ],
+      "worldX": 322.0,
+      "worldY": 152.0,
+      "sortY": 154.0,
+      "width": 58,
+      "height": 100,
+      "anchor": [
+        28,
+        82
+      ],
+      "anchorX": 28,
+      "anchorY": 82,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/our_lady_lourdes_day.png",
+        "normal": "assets/landmarks/our_lady_lourdes_normal.png",
+        "emit": "assets/landmarks/our_lady_lourdes_emit.png"
+      },
+      "adjustReason": "Clear the walking route at the east end of Shamian Avenue",
+      "groundFootprints": [
+        [
+          [
+            318.0,
+            140.0
+          ],
+          [
+            346.0,
+            154.0
+          ],
+          [
+            326.0,
+            164.0
+          ],
+          [
+            298.0,
+            150.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "gba_art_center",
+      "nameZh": "白鹅潭大湾区艺术中心",
+      "nameEn": "GBA Art Center",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "何镜堂主持设计、长约360米的纯白陶瓷“文化巨轮”",
+      "lat": 23.1034,
+      "lon": 113.23513,
+      "realHeightM": 38,
+      "osmCenter": [
+        -355.5,
+        155.2
+      ],
+      "world": [
+        -358.0,
+        161.0
+      ],
+      "worldX": -358.0,
+      "worldY": 161.0,
+      "sortY": 167.0,
+      "width": 134,
+      "height": 96,
+      "anchor": [
+        78,
+        63
+      ],
+      "anchorX": 78,
+      "anchorY": 63,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/gba_art_center_day.png",
+        "normal": "assets/landmarks/gba_art_center_normal.png",
+        "emit": "assets/landmarks/gba_art_center_emit.png"
+      },
+      "adjustReason": "Allow a continuous waterfront walk along the east end above the road tunnel",
+      "groundFootprints": [
+        [
+          [
+            -404.0,
+            130.0
+          ],
+          [
+            -308.0,
+            178.0
+          ],
+          [
+            -336.0,
+            192.0
+          ],
+          [
+            -432.0,
+            144.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "canton_customs",
+      "nameZh": "粤海关旧址（大钟楼）",
+      "nameEn": "Canton Custom House",
+      "district": "沿江西路 · 西堤",
+      "zone": "east_edge",
+      "captionZh": "1916年落成的新古典花岗岩立面与圆顶大钟楼",
+      "lat": 23.11,
+      "lon": 113.24574,
+      "realHeightM": 32,
+      "osmCenter": [
+        469.5,
+        234.7
+      ],
+      "world": [
+        471.0,
+        223.0
+      ],
+      "worldX": 471.0,
+      "worldY": 223.0,
+      "sortY": 225.0,
+      "width": 80,
+      "height": 102,
+      "anchor": [
+        39,
+        80
+      ],
+      "anchorX": 39,
+      "anchorY": 80,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/canton_customs_day.png",
+        "normal": "assets/landmarks/canton_customs_normal.png",
+        "emit": "assets/landmarks/canton_customs_emit.png"
+      },
+      "adjustReason": "Place the clock tower plinth on the landward side of Yanjiang West Road",
+      "groundFootprints": [
+        [
+          [
+            464.0,
+            205.0
+          ],
+          [
+            506.0,
+            226.0
+          ],
+          [
+            478.0,
+            240.0
+          ],
+          [
+            436.0,
+            219.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "renmin_bridge",
+      "nameZh": "人民桥",
+      "nameEn": "Renmin Bridge",
+      "district": "西堤 · 珠江航道",
+      "zone": "east_edge",
+      "captionZh": "横跨白鹅潭东口的多孔石拱欧陆风情过江大桥",
+      "lat": 23.1095,
+      "lon": 113.2446,
+      "realHeightM": 18,
+      "osmCenter": [
+        363.9,
+        250.2
+      ],
+      "world": [
+        367.1,
+        245.9
+      ],
+      "worldX": 367.1,
+      "worldY": 245.9,
+      "sortY": 247.9,
+      "width": 152,
+      "height": 180,
+      "anchor": [
+        65,
+        90
+      ],
+      "anchorX": 65,
+      "anchorY": 90,
+      "reflectInWater": true,
+      "castShadow": false,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/renmin_bridge_day.png",
+        "normal": "assets/landmarks/renmin_bridge_normal.png",
+        "emit": "assets/landmarks/renmin_bridge_emit.png"
+      },
+      "adjustReason": "Centered on main Pearl River bridge span (north abutment at 23.10950,113.24460) for crisp span alignment"
+    },
+    {
+      "id": "nanfang_building",
+      "nameZh": "南方大厦",
+      "nameEn": "Nanfang Building",
+      "district": "沿江西路 · 西堤",
+      "zone": "east_edge",
+      "captionZh": "1922年建成的十二层早期现代主义转角商业地标",
+      "lat": 23.11079,
+      "lon": 113.24752,
+      "realHeightM": 50,
+      "osmCenter": [
+        592.6,
+        257.9
+      ],
+      "world": [
+        593.0,
+        248.0
+      ],
+      "worldX": 593.0,
+      "worldY": 248.0,
+      "sortY": 250.0,
+      "width": 78,
+      "height": 98,
+      "anchor": [
+        38,
+        76
+      ],
+      "anchorX": 38,
+      "anchorY": 76,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/nanfang_building_day.png",
+        "normal": "assets/landmarks/nanfang_building_normal.png",
+        "emit": "assets/landmarks/nanfang_building_emit.png"
+      },
+      "adjustReason": "Keep the colonnade behind the Yanjiang West Road kerb",
+      "groundFootprints": [
+        [
+          [
+            591.0,
+            231.0
+          ],
+          [
+            627.0,
+            249.0
+          ],
+          [
+            595.0,
+            265.0
+          ],
+          [
+            559.0,
+            247.0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "art_center_pier",
+      "nameZh": "白鹅潭艺术中心码头",
+      "nameEn": "Baietan Art Center Pier",
+      "district": "芳村 · 珠江渡口",
+      "zone": "baietan_south",
+      "captionZh": "水上巴士S06航线南岸流线型现代浮码头",
+      "lat": 23.10191,
+      "lon": 113.23801,
+      "realHeightM": 10,
+      "osmCenter": [
+        -287.5,
+        259.4
+      ],
+      "world": [
+        -295.0,
+        257.5
+      ],
+      "worldX": -295.0,
+      "worldY": 257.5,
+      "sortY": 259.5,
+      "width": 62,
+      "height": 48,
+      "anchor": [
+        32,
+        26
+      ],
+      "anchorX": 32,
+      "anchorY": 26,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/art_center_pier_day.png",
+        "normal": "assets/landmarks/art_center_pier_normal.png",
+        "emit": "assets/landmarks/art_center_pier_emit.png"
+      },
+      "adjustReason": "Anchored firmly on Fangcun granite ferry quay apron with gangway & pilings",
+      "groundFootprints": [
+        [
+          [
+            -307.0,
+            243.5
+          ],
+          [
+            -291.0,
+            251.5
+          ],
+          [
+            -307.0,
+            259.5
+          ],
+          [
+            -323.0,
+            251.5
+          ]
+        ],
+        [
+          [
+            -294.0,
+            251.5
+          ],
+          [
+            -270.0,
+            263.5
+          ],
+          [
+            -284.0,
+            270.5
+          ],
+          [
+            -308.0,
+            258.5
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "xinyi_club",
+      "nameZh": "信义会馆",
+      "nameEn": "Xinyi International Club",
+      "district": "芳村 · 下市直街",
+      "zone": "baietan_south",
+      "captionZh": "百年红砖旧厂房坡顶仓库与临江古榕院落",
+      "lat": 23.10043,
+      "lon": 113.23734,
+      "realHeightM": 16,
+      "osmCenter": [
+        -400.0,
+        277.4
+      ],
+      "world": [
+        -392.2,
+        280.9
+      ],
+      "worldX": -392.2,
+      "worldY": 280.9,
+      "sortY": 282.9,
+      "width": 88,
+      "height": 70,
+      "anchor": [
+        43,
+        45
+      ],
+      "anchorX": 43,
+      "anchorY": 45,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/xinyi_club_day.png",
+        "normal": "assets/landmarks/xinyi_club_normal.png",
+        "emit": "assets/landmarks/xinyi_club_emit.png"
+      },
+      "adjustReason": "Centered on historic red-brick riverfront warehouse courtyard",
+      "groundFootprints": [
+        [
+          [
+            -401.2,
+            260.9
+          ],
+          [
+            -353.2,
+            284.9
+          ],
+          [
+            -383.2,
+            299.9
+          ],
+          [
+            -431.2,
+            275.9
+          ]
+        ]
+      ]
+    }
+  ],
+  "sprites": {
+    "baietan_mixc": {
+      "id": "baietan_mixc",
+      "nameZh": "白鹅潭万象城",
+      "nameEn": "Baietan MixC",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "珠江之贝流线壳顶与临江退台商业综合体",
+      "lat": 23.10552,
+      "lon": 113.23027,
+      "realHeightM": 48,
+      "osmCenter": [
+        -461.6,
+        -6.0
+      ],
+      "world": [
+        -464.2,
+        -8.8
+      ],
+      "worldX": -464.2,
+      "worldY": -8.8,
+      "sortY": -2.8,
+      "width": 120,
+      "height": 100,
+      "anchor": [
+        59,
+        68
+      ],
+      "anchorX": 59,
+      "anchorY": 68,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/baietan_mixc_day.png",
+        "normal": "assets/landmarks/baietan_mixc_normal.png",
+        "emit": "assets/landmarks/baietan_mixc_emit.png"
+      },
+      "adjustReason": "Anchored on KPF Pearl-of-the-Pearl-River waterfront shell crown (9m NW of way centroid)",
+      "groundFootprints": [
+        [
+          [
+            -477.2,
+            -36.8
+          ],
+          [
+            -409.2,
+            -2.8
+          ],
+          [
+            -451.2,
+            18.2
+          ],
+          [
+            -519.2,
+            -15.8
+          ]
+        ]
+      ]
+    },
+    "etanfang": {
+      "id": "etanfang",
+      "nameZh": "鹅潭坊",
+      "nameEn": "Etanfang Heritage Quarter",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "百年培英书院红砖青砖岭南合院活化街区",
+      "lat": 23.10442,
+      "lon": 113.22935,
+      "realHeightM": 16,
+      "osmCenter": [
+        -562.0,
+        -7.4
+      ],
+      "world": [
+        -561.5,
+        -2.6
+      ],
+      "worldX": -561.5,
+      "worldY": -2.6,
+      "sortY": -0.6,
+      "width": 74,
+      "height": 64,
+      "anchor": [
+        36,
+        43
+      ],
+      "anchorX": 36,
+      "anchorY": 43,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/etanfang_day.png",
+        "normal": "assets/landmarks/etanfang_normal.png",
+        "emit": "assets/landmarks/etanfang_emit.png"
+      },
+      "adjustReason": "Centered on historic Pui Ying red-brick courtyard arcade",
+      "groundFootprints": [
+        [
+          [
+            -565.5,
+            -18.6
+          ],
+          [
+            -529.5,
+            -0.6
+          ],
+          [
+            -557.5,
+            13.4
+          ],
+          [
+            -593.5,
+            -4.6
+          ]
+        ]
+      ]
+    },
+    "gba_art_center": {
+      "id": "gba_art_center",
+      "nameZh": "白鹅潭大湾区艺术中心",
+      "nameEn": "GBA Art Center",
+      "district": "芳村 · 白鹅潭",
+      "zone": "baietan_south",
+      "captionZh": "何镜堂主持设计、长约360米的纯白陶瓷“文化巨轮”",
+      "lat": 23.1034,
+      "lon": 113.23513,
+      "realHeightM": 38,
+      "osmCenter": [
+        -355.5,
+        155.2
+      ],
+      "world": [
+        -358.0,
+        161.0
+      ],
+      "worldX": -358.0,
+      "worldY": 161.0,
+      "sortY": 167.0,
+      "width": 134,
+      "height": 96,
+      "anchor": [
+        78,
+        63
+      ],
+      "anchorX": 78,
+      "anchorY": 63,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/gba_art_center_day.png",
+        "normal": "assets/landmarks/gba_art_center_normal.png",
+        "emit": "assets/landmarks/gba_art_center_emit.png"
+      },
+      "adjustReason": "Allow a continuous waterfront walk along the east end above the road tunnel",
+      "groundFootprints": [
+        [
+          [
+            -404.0,
+            130.0
+          ],
+          [
+            -308.0,
+            178.0
+          ],
+          [
+            -336.0,
+            192.0
+          ],
+          [
+            -432.0,
+            144.0
+          ]
+        ]
+      ]
+    },
+    "art_center_pier": {
+      "id": "art_center_pier",
+      "nameZh": "白鹅潭艺术中心码头",
+      "nameEn": "Baietan Art Center Pier",
+      "district": "芳村 · 珠江渡口",
+      "zone": "baietan_south",
+      "captionZh": "水上巴士S06航线南岸流线型现代浮码头",
+      "lat": 23.10191,
+      "lon": 113.23801,
+      "realHeightM": 10,
+      "osmCenter": [
+        -287.5,
+        259.4
+      ],
+      "world": [
+        -295.0,
+        257.5
+      ],
+      "worldX": -295.0,
+      "worldY": 257.5,
+      "sortY": 259.5,
+      "width": 62,
+      "height": 48,
+      "anchor": [
+        32,
+        26
+      ],
+      "anchorX": 32,
+      "anchorY": 26,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/art_center_pier_day.png",
+        "normal": "assets/landmarks/art_center_pier_normal.png",
+        "emit": "assets/landmarks/art_center_pier_emit.png"
+      },
+      "adjustReason": "Anchored firmly on Fangcun granite ferry quay apron with gangway & pilings",
+      "groundFootprints": [
+        [
+          [
+            -307.0,
+            243.5
+          ],
+          [
+            -291.0,
+            251.5
+          ],
+          [
+            -307.0,
+            259.5
+          ],
+          [
+            -323.0,
+            251.5
+          ]
+        ],
+        [
+          [
+            -294.0,
+            251.5
+          ],
+          [
+            -270.0,
+            263.5
+          ],
+          [
+            -284.0,
+            270.5
+          ],
+          [
+            -308.0,
+            258.5
+          ]
+        ]
+      ]
+    },
+    "fangcun_tunnel_portal": {
+      "id": "fangcun_tunnel_portal",
+      "nameZh": "珠江隧道南口",
+      "nameEn": "Zhujiang Tunnel South Portal",
+      "district": "芳村 · 珠江隧道",
+      "zone": "baietan_south",
+      "captionZh": "中国首条大型水下沉管公路隧道芳村出入口",
+      "lat": 23.10331,
+      "lon": 113.23114,
+      "realHeightM": 12,
+      "osmCenter": [
+        -537.4,
+        63.7
+      ],
+      "world": [
+        -534.3,
+        66.3
+      ],
+      "worldX": -534.3,
+      "worldY": 66.3,
+      "sortY": 68.3,
+      "width": 58,
+      "height": 50,
+      "anchor": [
+        28,
+        32
+      ],
+      "anchorX": 28,
+      "anchorY": 32,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/fangcun_tunnel_portal_day.png",
+        "normal": "assets/landmarks/fangcun_tunnel_portal_normal.png",
+        "emit": "assets/landmarks/fangcun_tunnel_portal_emit.png"
+      },
+      "adjustReason": "Aligned on Fangcun toll plaza & tunnel ramp mouth"
+    },
+    "xinyi_club": {
+      "id": "xinyi_club",
+      "nameZh": "信义会馆",
+      "nameEn": "Xinyi International Club",
+      "district": "芳村 · 下市直街",
+      "zone": "baietan_south",
+      "captionZh": "百年红砖旧厂房坡顶仓库与临江古榕院落",
+      "lat": 23.10043,
+      "lon": 113.23734,
+      "realHeightM": 16,
+      "osmCenter": [
+        -400.0,
+        277.4
+      ],
+      "world": [
+        -392.2,
+        280.9
+      ],
+      "worldX": -392.2,
+      "worldY": 280.9,
+      "sortY": 282.9,
+      "width": 88,
+      "height": 70,
+      "anchor": [
+        43,
+        45
+      ],
+      "anchorX": 43,
+      "anchorY": 45,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/xinyi_club_day.png",
+        "normal": "assets/landmarks/xinyi_club_normal.png",
+        "emit": "assets/landmarks/xinyi_club_emit.png"
+      },
+      "adjustReason": "Centered on historic red-brick riverfront warehouse courtyard",
+      "groundFootprints": [
+        [
+          [
+            -401.2,
+            260.9
+          ],
+          [
+            -353.2,
+            284.9
+          ],
+          [
+            -383.2,
+            299.9
+          ],
+          [
+            -431.2,
+            275.9
+          ]
+        ]
+      ]
+    },
+    "white_swan_hotel": {
+      "id": "white_swan_hotel",
+      "nameZh": "白天鹅宾馆",
+      "nameEn": "White Swan Hotel",
+      "district": "沙面岛 · 白鹅潭",
+      "zone": "shamian",
+      "captionZh": "1983年落成的纯白阶梯式现代江景地标与弧形高架入口",
+      "lat": 23.10849,
+      "lon": 113.23737,
+      "realHeightM": 100,
+      "osmCenter": [
+        19.4,
+        76.5
+      ],
+      "world": [
+        18.5,
+        75.5
+      ],
+      "worldX": 18.5,
+      "worldY": 75.5,
+      "sortY": 81.5,
+      "width": 88,
+      "height": 100,
+      "anchor": [
+        40,
+        72
+      ],
+      "anchorX": 40,
+      "anchorY": 72,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/white_swan_hotel_day.png",
+        "normal": "assets/landmarks/white_swan_hotel_normal.png",
+        "emit": "assets/landmarks/white_swan_hotel_emit.png"
+      },
+      "adjustReason": "Returned to true OSM center inland on Shamian bank with crisp seawall & grounded viaduct",
+      "groundFootprints": [
+        [
+          [
+            12.5,
+            58.5
+          ],
+          [
+            60.5,
+            82.5
+          ],
+          [
+            30.5,
+            97.5
+          ],
+          [
+            -17.5,
+            73.5
+          ]
+        ]
+      ]
+    },
+    "shamian_church": {
+      "id": "shamian_church",
+      "nameZh": "基督教沙面堂",
+      "nameEn": "Our Lady of Shamian / Shamian Christ Church",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "1865年始建的米白粉墙红瓦券廊式近代教堂",
+      "lat": 23.10964,
+      "lon": 113.23632,
+      "realHeightM": 18,
+      "osmCenter": [
+        18.4,
+        28.1
+      ],
+      "world": [
+        19.0,
+        30.0
+      ],
+      "worldX": 19.0,
+      "worldY": 30.0,
+      "sortY": 32.0,
+      "width": 56,
+      "height": 66,
+      "anchor": [
+        27,
+        49
+      ],
+      "anchorX": 27,
+      "anchorY": 49,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/shamian_church_day.png",
+        "normal": "assets/landmarks/shamian_church_normal.png",
+        "emit": "assets/landmarks/shamian_church_emit.png"
+      },
+      "adjustReason": "Keep the church steps beside the avenue",
+      "groundFootprints": [
+        [
+          [
+            16.0,
+            18.0
+          ],
+          [
+            42.0,
+            31.0
+          ],
+          [
+            22.0,
+            41.0
+          ],
+          [
+            -4.0,
+            28.0
+          ]
+        ]
+      ]
+    },
+    "hsbc_shamian": {
+      "id": "hsbc_shamian",
+      "nameZh": "汇丰银行旧址",
+      "nameEn": "Former HSBC Building Shamian",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "四层新古典主义转角洋楼与标志性八角穹顶塔楼",
+      "lat": 23.1102,
+      "lon": 113.23822,
+      "realHeightM": 26,
+      "osmCenter": [
+        135.7,
+        58.4
+      ],
+      "world": [
+        138.0,
+        51.0
+      ],
+      "worldX": 138.0,
+      "worldY": 51.0,
+      "sortY": 53.0,
+      "width": 72,
+      "height": 78,
+      "anchor": [
+        35,
+        58
+      ],
+      "anchorX": 35,
+      "anchorY": 58,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/hsbc_shamian_day.png",
+        "normal": "assets/landmarks/hsbc_shamian_normal.png",
+        "emit": "assets/landmarks/hsbc_shamian_emit.png"
+      },
+      "adjustReason": "Set the colonnade on the north side of the avenue",
+      "groundFootprints": [
+        [
+          [
+            135.0,
+            35.0
+          ],
+          [
+            169.0,
+            52.0
+          ],
+          [
+            141.0,
+            66.0
+          ],
+          [
+            107.0,
+            49.0
+          ]
+        ]
+      ]
+    },
+    "shamian_exhibition": {
+      "id": "shamian_exhibition",
+      "nameZh": "沙面展览馆",
+      "nameEn": "Shamian Exhibition Hall",
+      "district": "沙面岛 · 欧陆建筑群",
+      "zone": "shamian",
+      "captionZh": "红砖米白线脚券廊洋房配铜绿角楼与古榕树影",
+      "lat": 23.10966,
+      "lon": 113.23752,
+      "realHeightM": 20,
+      "osmCenter": [
+        78.5,
+        55.2
+      ],
+      "world": [
+        73.0,
+        60.0
+      ],
+      "worldX": 73.0,
+      "worldY": 60.0,
+      "sortY": 62.0,
+      "width": 62,
+      "height": 58,
+      "anchor": [
+        30,
+        40
+      ],
+      "anchorX": 30,
+      "anchorY": 40,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/shamian_exhibition_day.png",
+        "normal": "assets/landmarks/shamian_exhibition_normal.png",
+        "emit": "assets/landmarks/shamian_exhibition_emit.png"
+      },
+      "adjustReason": "Set the verandah behind the southern edge of Shamian Avenue",
+      "groundFootprints": [
+        [
+          [
+            71.0,
+            47.0
+          ],
+          [
+            99.0,
+            61.0
+          ],
+          [
+            75.0,
+            73.0
+          ],
+          [
+            47.0,
+            59.0
+          ]
+        ]
+      ]
+    },
+    "our_lady_lourdes": {
+      "id": "our_lady_lourdes",
+      "nameZh": "露德圣母堂",
+      "nameEn": "Our Lady of Lourdes Chapel",
+      "district": "沙面岛 · 沙面大街",
+      "zone": "shamian",
+      "captionZh": "1890年建成的法式哥特鹅黄教堂与高耸尖塔蓝窗",
+      "lat": 23.11006,
+      "lon": 113.24238,
+      "realHeightM": 34,
+      "osmCenter": [
+        318.5,
+        157.3
+      ],
+      "world": [
+        322.0,
+        152.0
+      ],
+      "worldX": 322.0,
+      "worldY": 152.0,
+      "sortY": 154.0,
+      "width": 58,
+      "height": 100,
+      "anchor": [
+        28,
+        82
+      ],
+      "anchorX": 28,
+      "anchorY": 82,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/our_lady_lourdes_day.png",
+        "normal": "assets/landmarks/our_lady_lourdes_normal.png",
+        "emit": "assets/landmarks/our_lady_lourdes_emit.png"
+      },
+      "adjustReason": "Clear the walking route at the east end of Shamian Avenue",
+      "groundFootprints": [
+        [
+          [
+            318.0,
+            140.0
+          ],
+          [
+            346.0,
+            154.0
+          ],
+          [
+            326.0,
+            164.0
+          ],
+          [
+            298.0,
+            150.0
+          ]
+        ]
+      ]
+    },
+    "renmin_bridge": {
+      "id": "renmin_bridge",
+      "nameZh": "人民桥",
+      "nameEn": "Renmin Bridge",
+      "district": "西堤 · 珠江航道",
+      "zone": "east_edge",
+      "captionZh": "横跨白鹅潭东口的多孔石拱欧陆风情过江大桥",
+      "lat": 23.1095,
+      "lon": 113.2446,
+      "realHeightM": 18,
+      "osmCenter": [
+        363.9,
+        250.2
+      ],
+      "world": [
+        367.1,
+        245.9
+      ],
+      "worldX": 367.1,
+      "worldY": 245.9,
+      "sortY": 247.9,
+      "width": 152,
+      "height": 180,
+      "anchor": [
+        65,
+        90
+      ],
+      "anchorX": 65,
+      "anchorY": 90,
+      "reflectInWater": true,
+      "castShadow": false,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/renmin_bridge_day.png",
+        "normal": "assets/landmarks/renmin_bridge_normal.png",
+        "emit": "assets/landmarks/renmin_bridge_emit.png"
+      },
+      "adjustReason": "Centered on main Pearl River bridge span (north abutment at 23.10950,113.24460) for crisp span alignment"
+    },
+    "canton_customs": {
+      "id": "canton_customs",
+      "nameZh": "粤海关旧址（大钟楼）",
+      "nameEn": "Canton Custom House",
+      "district": "沿江西路 · 西堤",
+      "zone": "east_edge",
+      "captionZh": "1916年落成的新古典花岗岩立面与圆顶大钟楼",
+      "lat": 23.11,
+      "lon": 113.24574,
+      "realHeightM": 32,
+      "osmCenter": [
+        469.5,
+        234.7
+      ],
+      "world": [
+        471.0,
+        223.0
+      ],
+      "worldX": 471.0,
+      "worldY": 223.0,
+      "sortY": 225.0,
+      "width": 80,
+      "height": 102,
+      "anchor": [
+        39,
+        80
+      ],
+      "anchorX": 39,
+      "anchorY": 80,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/canton_customs_day.png",
+        "normal": "assets/landmarks/canton_customs_normal.png",
+        "emit": "assets/landmarks/canton_customs_emit.png"
+      },
+      "adjustReason": "Place the clock tower plinth on the landward side of Yanjiang West Road",
+      "groundFootprints": [
+        [
+          [
+            464.0,
+            205.0
+          ],
+          [
+            506.0,
+            226.0
+          ],
+          [
+            478.0,
+            240.0
+          ],
+          [
+            436.0,
+            219.0
+          ]
+        ]
+      ]
+    },
+    "nanfang_building": {
+      "id": "nanfang_building",
+      "nameZh": "南方大厦",
+      "nameEn": "Nanfang Building",
+      "district": "沿江西路 · 西堤",
+      "zone": "east_edge",
+      "captionZh": "1922年建成的十二层早期现代主义转角商业地标",
+      "lat": 23.11079,
+      "lon": 113.24752,
+      "realHeightM": 50,
+      "osmCenter": [
+        592.6,
+        257.9
+      ],
+      "world": [
+        593.0,
+        248.0
+      ],
+      "worldX": 593.0,
+      "worldY": 248.0,
+      "sortY": 250.0,
+      "width": 78,
+      "height": 98,
+      "anchor": [
+        38,
+        76
+      ],
+      "anchorX": 38,
+      "anchorY": 76,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/nanfang_building_day.png",
+        "normal": "assets/landmarks/nanfang_building_normal.png",
+        "emit": "assets/landmarks/nanfang_building_emit.png"
+      },
+      "adjustReason": "Keep the colonnade behind the Yanjiang West Road kerb",
+      "groundFootprints": [
+        [
+          [
+            591.0,
+            231.0
+          ],
+          [
+            627.0,
+            249.0
+          ],
+          [
+            595.0,
+            265.0
+          ],
+          [
+            559.0,
+            247.0
+          ]
+        ]
+      ]
+    },
+    "link_plaza_huangsha": {
+      "id": "link_plaza_huangsha",
+      "nameZh": "广州荔湾领展广场",
+      "nameEn": "Link Plaza Guangzhou (Huangsha)",
+      "district": "黄沙 · 地铁枢纽",
+      "zone": "huangsha",
+      "captionZh": "黄沙地铁上盖多体量现代商业综合体与屋顶花园",
+      "lat": 23.1132,
+      "lon": 113.23483,
+      "realHeightM": 34,
+      "osmCenter": [
+        114.5,
+        -85.8
+      ],
+      "world": [
+        124.5,
+        -92.2
+      ],
+      "worldX": 124.5,
+      "worldY": -92.2,
+      "sortY": -90.2,
+      "width": 104,
+      "height": 86,
+      "anchor": [
+        51,
+        57
+      ],
+      "anchorX": 51,
+      "anchorY": 57,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/link_plaza_huangsha_day.png",
+        "normal": "assets/landmarks/link_plaza_huangsha_normal.png",
+        "emit": "assets/landmarks/link_plaza_huangsha_emit.png"
+      },
+      "adjustReason": "Centered on Huangsha Metro transit mall podium between Liuersan Rd & Huangsha Ave",
+      "groundFootprints": [
+        [
+          [
+            115.5,
+            -116.2
+          ],
+          [
+            171.5,
+            -88.2
+          ],
+          [
+            133.5,
+            -69.2
+          ],
+          [
+            77.5,
+            -97.2
+          ]
+        ]
+      ]
+    },
+    "huangsha_pier": {
+      "id": "huangsha_pier",
+      "nameZh": "黄沙码头",
+      "nameEn": "Huangsha Ferry Pier",
+      "district": "黄沙 · 珠江渡口",
+      "zone": "huangsha",
+      "captionZh": "连接白鹅潭南岸的水上巴士S06传统珠江轮渡码头",
+      "lat": 23.10919,
+      "lon": 113.23489,
+      "realHeightM": 11,
+      "osmCenter": [
+        -68.5,
+        6.1
+      ],
+      "world": [
+        -68.5,
+        5.5
+      ],
+      "worldX": -68.5,
+      "worldY": 5.5,
+      "sortY": 7.5,
+      "width": 58,
+      "height": 54,
+      "anchor": [
+        28,
+        32
+      ],
+      "anchorX": 28,
+      "anchorY": 32,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/huangsha_pier_day.png",
+        "normal": "assets/landmarks/huangsha_pier_normal.png",
+        "emit": "assets/landmarks/huangsha_pier_emit.png"
+      },
+      "adjustReason": "Anchored firmly on Huangsha granite quay apron with grounded waterfront pilings",
+      "groundFootprints": [
+        [
+          [
+            -75.5,
+            -6.5
+          ],
+          [
+            -43.5,
+            9.5
+          ],
+          [
+            -52.5,
+            13.5
+          ],
+          [
+            -84.5,
+            -2.5
+          ]
+        ],
+        [
+          [
+            -83.5,
+            -2.5
+          ],
+          [
+            -51.5,
+            13.5
+          ],
+          [
+            -60.5,
+            17.5
+          ],
+          [
+            -92.5,
+            1.5
+          ]
+        ]
+      ]
+    },
+    "huangsha_tunnel_portal": {
+      "id": "huangsha_tunnel_portal",
+      "nameZh": "珠江隧道北口",
+      "nameEn": "Zhujiang Tunnel North Portal",
+      "district": "黄沙 · 六二三路",
+      "zone": "huangsha",
+      "captionZh": "紧邻六二三路高架的珠江隧道黄沙下沉入口",
+      "lat": 23.11202,
+      "lon": 113.2336,
+      "realHeightM": 12,
+      "osmCenter": [
+        17.9,
+        -87.3
+      ],
+      "world": [
+        16.4,
+        -86.5
+      ],
+      "worldX": 16.4,
+      "worldY": -86.5,
+      "sortY": -84.5,
+      "width": 58,
+      "height": 50,
+      "anchor": [
+        28,
+        33
+      ],
+      "anchorX": 28,
+      "anchorY": 33,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/huangsha_tunnel_portal_day.png",
+        "normal": "assets/landmarks/huangsha_tunnel_portal_normal.png",
+        "emit": "assets/landmarks/huangsha_tunnel_portal_emit.png"
+      },
+      "adjustReason": "Aligned on sunken tunnel portal mouth beside Liuersan Rd viaduct"
+    },
+    "gz_railway_museum": {
+      "id": "gz_railway_museum",
+      "nameZh": "广州铁路博物馆",
+      "nameEn": "Guangzhou Railway Museum",
+      "district": "黄沙 · 旧黄沙南站",
+      "zone": "huangsha",
+      "captionZh": "百年粤汉铁路红砖旧站房与室外蒸汽机车、绿皮列车",
+      "lat": 23.11418,
+      "lon": 113.22652,
+      "realHeightM": 18,
+      "osmCenter": [
+        -212.1,
+        -311.9
+      ],
+      "world": [
+        -205.4,
+        -311.0
+      ],
+      "worldX": -205.4,
+      "worldY": -311.0,
+      "sortY": -309.0,
+      "width": 116,
+      "height": 86,
+      "anchor": [
+        57,
+        54
+      ],
+      "anchorX": 57,
+      "anchorY": 54,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/gz_railway_museum_day.png",
+        "normal": "assets/landmarks/gz_railway_museum_normal.png",
+        "emit": "assets/landmarks/gz_railway_museum_emit.png"
+      },
+      "adjustReason": "Anchored on historic Yellow-trim Canton-Hankou station hall & vintage locomotive tracks",
+      "groundFootprints": [
+        [
+          [
+            -224.4,
+            -337.0
+          ],
+          [
+            -152.4,
+            -301.0
+          ],
+          [
+            -186.4,
+            -284.0
+          ],
+          [
+            -258.4,
+            -320.0
+          ]
+        ]
+      ]
+    },
+    "bahe_huiguan": {
+      "id": "bahe_huiguan",
+      "nameZh": "八和会馆",
+      "nameEn": "Bahe Huiguan Cantonese Opera Guild",
+      "district": "恩宁路 · 骑楼街",
+      "zone": "yongqingfang",
+      "captionZh": "恩宁路骑楼街内的粤剧艺人行会古建与岭南山花门楼",
+      "lat": 23.11677,
+      "lon": 113.23409,
+      "realHeightM": 14,
+      "osmCenter": [
+        272.5,
+        -201.7
+      ],
+      "world": [
+        285.0,
+        -200.0
+      ],
+      "worldX": 285.0,
+      "worldY": -200.0,
+      "sortY": -198.0,
+      "width": 56,
+      "height": 56,
+      "anchor": [
+        27,
+        40
+      ],
+      "anchorX": 27,
+      "anchorY": 40,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/bahe_huiguan_day.png",
+        "normal": "assets/landmarks/bahe_huiguan_normal.png",
+        "emit": "assets/landmarks/bahe_huiguan_emit.png"
+      },
+      "adjustReason": "Leave the Enning Road pavement in front of the guildhall steps",
+      "groundFootprints": [
+        [
+          [
+            282.0,
+            -212.0
+          ],
+          [
+            308.0,
+            -199.0
+          ],
+          [
+            288.0,
+            -189.0
+          ],
+          [
+            262.0,
+            -202.0
+          ]
+        ]
+      ]
+    },
+    "yongqingfang_core": {
+      "id": "yongqingfang_core",
+      "nameZh": "永庆坊核心",
+      "nameEn": "Yongqingfang Core",
+      "district": "恩宁路 · 永庆坊",
+      "zone": "yongqingfang",
+      "captionZh": "岭南骑楼门廊、西关青砖屋群、钟书阁木格栅与满洲窗灯影",
+      "lat": 23.11751,
+      "lon": 113.23353,
+      "realHeightM": 15,
+      "osmCenter": [
+        292.3,
+        -216.2
+      ],
+      "world": [
+        246.0,
+        -236.0
+      ],
+      "worldX": 246.0,
+      "worldY": -236.0,
+      "sortY": -234.0,
+      "width": 60,
+      "height": 52,
+      "anchor": [
+        29,
+        33
+      ],
+      "anchorX": 29,
+      "anchorY": 33,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/yongqingfang_core_day.png",
+        "normal": "assets/landmarks/yongqingfang_core_normal.png",
+        "emit": "assets/landmarks/yongqingfang_core_emit.png"
+      },
+      "adjustReason": "Set the arcade back from Enning Road on the dry side of the canal",
+      "groundFootprints": [
+        [
+          [
+            241.0,
+            -248.0
+          ],
+          [
+            271.0,
+            -233.0
+          ],
+          [
+            251.0,
+            -223.0
+          ],
+          [
+            221.0,
+            -238.0
+          ]
+        ]
+      ]
+    },
+    "bruce_lee_house": {
+      "id": "bruce_lee_house",
+      "nameZh": "李小龙祖居",
+      "nameEn": "Bruce Lee Ancestral Home",
+      "district": "永庆坊 · 恩宁老街",
+      "zone": "yongqingfang",
+      "captionZh": "青砖黛瓦、锅耳山墙与木质趟栊门保存完好的西关大屋",
+      "lat": 23.11794,
+      "lon": 113.23175,
+      "realHeightM": 12,
+      "osmCenter": [
+        223.4,
+        -284.0
+      ],
+      "world": [
+        240.0,
+        -288.0
+      ],
+      "worldX": 240.0,
+      "worldY": -288.0,
+      "sortY": -286.0,
+      "width": 58,
+      "height": 56,
+      "anchor": [
+        28,
+        38
+      ],
+      "anchorX": 28,
+      "anchorY": 38,
+      "reflectInWater": false,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/bruce_lee_house_day.png",
+        "normal": "assets/landmarks/bruce_lee_house_normal.png",
+        "emit": "assets/landmarks/bruce_lee_house_emit.png"
+      },
+      "adjustReason": "Keep the full-scale arcade walk clear of the enlarged ancestral house",
+      "groundFootprints": [
+        [
+          [
+            238.0,
+            -300.0
+          ],
+          [
+            264.0,
+            -287.0
+          ],
+          [
+            242.0,
+            -276.0
+          ],
+          [
+            216.0,
+            -289.0
+          ]
+        ]
+      ]
+    },
+    "cantonese_opera_museum": {
+      "id": "cantonese_opera_museum",
+      "nameZh": "粤剧艺术博物馆",
+      "nameEn": "Cantonese Opera Art Museum",
+      "district": "恩宁路 · 荔枝湾涌",
+      "zone": "yongqingfang",
+      "captionZh": "灰瓦飞檐岭南园林院落与夜间金碧辉煌的临水广福台",
+      "lat": 23.11816,
+      "lon": 113.23277,
+      "realHeightM": 16,
+      "osmCenter": [
+        288.3,
+        -269.0
+      ],
+      "world": [
+        282.5,
+        -268.4
+      ],
+      "worldX": 282.5,
+      "worldY": -268.4,
+      "sortY": -266.4,
+      "width": 80,
+      "height": 64,
+      "anchor": [
+        43,
+        42
+      ],
+      "anchorX": 43,
+      "anchorY": 42,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": null,
+      "files": {
+        "day": "assets/landmarks/cantonese_opera_museum_day.png",
+        "normal": "assets/landmarks/cantonese_opera_museum_normal.png",
+        "emit": "assets/landmarks/cantonese_opera_museum_emit.png"
+      },
+      "adjustReason": "Centered on Lingnan garden pavilions & Guangfutai waterside stage beside pond way/1282349114",
+      "groundFootprints": [
+        [
+          [
+            273.5,
+            -286.4
+          ],
+          [
+            313.5,
+            -266.4
+          ],
+          [
+            283.5,
+            -251.4
+          ],
+          [
+            243.5,
+            -271.4
+          ]
+        ]
+      ]
+    },
+    "moon_bridge": {
+      "id": "moon_bridge",
+      "nameZh": "叠月桥（月亮桥）",
+      "nameEn": "Moon Bridge (Dieyue Bridge)",
+      "district": "永庆坊 · 荔枝湾涌",
+      "zone": "yongqingfang",
+      "captionZh": "跨荔枝湾涌高拱石桥，晚间拱圈灯光与水影合为满月",
+      "lat": 23.11869,
+      "lon": 113.23304,
+      "realHeightM": 9,
+      "osmCenter": [
+        319.7,
+        -273.2
+      ],
+      "world": [
+        319.7,
+        -273.2
+      ],
+      "worldX": 319.7,
+      "worldY": -273.2,
+      "sortY": -271.2,
+      "width": 50,
+      "height": 38,
+      "anchor": [
+        20,
+        28
+      ],
+      "anchorX": 20,
+      "anchorY": 28,
+      "reflectInWater": true,
+      "castShadow": true,
+      "specialFx": "moon_bridge_glow",
+      "files": {
+        "day": "assets/landmarks/moon_bridge_day.png",
+        "normal": "assets/landmarks/moon_bridge_normal.png",
+        "emit": "assets/landmarks/moon_bridge_emit.png"
+      },
+      "adjustReason": "Exact OSM high-arch footbridge spanning Lizhiwan Canal for 19:00 golden full-moon reflection"
+    }
+  }
+}

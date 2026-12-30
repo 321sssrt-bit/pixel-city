@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="day">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#fbf7ea" />
+  <meta name="description" content="广州荔湾白鹅潭、沙面与永庆坊微缩像素地图，48 秒走过三江一昼夜。" />
+  <meta property="og:title" content="广州 · 白鹅潭" />
+  <meta property="og:description" content="从永庆坊骑楼到沙面洋房与白鹅潭三江交汇，48 秒走过一昼夜。" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23161d2e'/%3E%3Cpath fill='%23f3c469' d='M2 10c2-3 4-4 6-4s4 1 6 4H2zm2 1h8v1H4v-1zm1 2h6v1H5v-1z'/%3E%3C/svg%3E" />
+  <title>广州 · 白鹅潭</title>
+  <link rel="stylesheet" href="/web/style.css" />
+</head>
+<body>
+  <canvas id="diorama-canvas" aria-label="广州白鹅潭微缩像素地图"></canvas>
+  <p id="viewer-status" role="status">正在载入广州白鹅潭…<noscript>请开启 JavaScript 后重新打开。</noscript></p>
+
+  <header class="title-badge" aria-label="地图标题">
+    <span class="title-main">广州 · 白鹅潭</span>
+  </header>
+
+  <div id="timelapse-clock" class="timelapse-clock" aria-live="off">06:00</div>
+
+  <aside id="landmark-popover" class="landmark-popover" hidden role="dialog" aria-live="polite">
+    <div class="popover-head">
+      <div class="popover-title-row">
+        <h2 id="popover-title" class="popover-title"></h2>
+        <span id="popover-tag" class="popover-tag"></span>
+      </div>
+      <button id="popover-close" class="popover-close" type="button" aria-label="关闭">×</button>
+    </div>
+    <p id="popover-caption" class="popover-caption"></p>
+  </aside>
+
+  <nav class="control-pill" aria-label="视图控制">
+    <div class="pill-group time-toggle" role="radiogroup" aria-label="时辰光照">
+      <button type="button" class="pill-btn" data-time="day" aria-checked="false" role="radio" title="日间 (L)">昼</button>
+      <button type="button" class="pill-btn" data-time="dusk" aria-checked="false" role="radio" title="暮色 (L)">暮</button>
+      <button type="button" class="pill-btn" data-time="night" aria-checked="false" role="radio" title="夜景 (L)">夜</button>
+      <button type="button" id="btn-timelapse" class="pill-btn is-active" aria-pressed="true" aria-label="昼夜循环" title="昼夜循环 (T)">循环</button>
+    </div>
+
+    <span class="pill-divider" aria-hidden="true"></span>
+
+    <div id="station-dots" class="pill-group station-dots" role="group" aria-label="片区机位"></div>
+
+    <span class="pill-divider" aria-hidden="true"></span>
+
+    <div class="pill-group zoom-controls" role="group" aria-label="缩放、动画与配乐">
+      <button type="button" id="btn-zoom-step" class="pill-btn pill-mono" title="切换像素倍率">1×</button>
+      <button type="button" id="btn-reset" class="pill-btn pill-icon" title="复位全景 (R)" aria-label="复位全景">
+        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <circle cx="8" cy="8" r="4.5" />
+          <path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2" />
+        </svg>
+      </button>
+      <button type="button" id="btn-pause" class="pill-btn pill-icon" title="暂停/继续 (Space)" aria-label="暂停或继续动画">
+        <svg id="icon-pause" viewBox="0 0 16 16" width="12" height="12" fill="currentColor">
+          <rect x="3.5" y="2.5" width="3" height="11" rx="0.8" />
+          <rect x="9.5" y="2.5" width="3" height="11" rx="0.8" />
+        </svg>
+        <svg id="icon-play" viewBox="0 0 16 16" width="12" height="12" fill="currentColor" hidden>
+          <path d="M4.2 2.6a.6.6 0 0 1 .9-.5l8.1 5.1a.6.6 0 0 1 0 1L5.1 13.3a.6.6 0 0 1-.9-.5V2.6Z" />
+        </svg>
+      </button>
+      <div class="music-control">
+        <button type="button" id="btn-music" class="pill-btn pill-icon" aria-label="配乐《西关叹茶》"
+          title="开启配乐《西关叹茶》(M)" aria-pressed="false" aria-keyshortcuts="M"
+          data-track="/audio/xiguan-tea-48s.mp3">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true">
+            <path d="M5 3H9V2H14V12H13V13H10V12H9V10H10V9H12V5H9V6H7V13H6V14H3V13H2V11H3V10H5Z"/>
+          </svg>
+        </button>
+        <label class="music-volume">
+          <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
+            <path d="M2 6h3V5h1V4h1V3h2v10H7v-1H6v-1H5v-1H2zm9-1h1v1h1v4h-1v1h-1V9h1V7h-1z"/>
+          </svg>
+          <input id="music-level" type="range" min="0" max="100" value="70" aria-label="配乐音量" />
+        </label>
+      </div>
+    </div>
+  </nav>
+
+  <footer class="map-credit">
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>
+    <details class="credits">
+      <summary>署名</summary>
+      <article>
+        <h2>广州 · 白鹅潭</h2>
+        <p>地图数据 © OpenStreetMap 贡献者，采用 <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>。车流、航线、人流与日照为艺术模拟。</p>
+        <p>纸模美术参考 <a href="https://github.com/d8dzmf5mfn/afterbloom-paper-diorama/tree/v1.2.0" target="_blank" rel="noopener noreferrer">Afterbloom Paper Diorama</a>。指定素材 © 2026 Banana / Afterbloom Project，采用 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>。</p>
+        <p>原创配乐《西关叹茶》，由 Sound 合成。琵琶与高胡在 16-bit 节拍中应答，每 48 秒循环一次。</p>
+        <details>
+          <summary>上游代码许可 · MIT</summary>
+          <pre lang="en">
+MIT License
+
+Copyright (c) 2026 Banana / Afterbloom Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+          </pre>
+        </details>
+      </article>
+    </details>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (document.querySelector('script[type=importmap]') &&
+          !(HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) {
+        document.getElementById('viewer-status').textContent = '请用支持导入映射和 WebGL 2 的新版浏览器打开。';
+      }
+    });
+  </script>
+  <script type="module" src="/web/js/main.js"></script>
+</body>
+</html>

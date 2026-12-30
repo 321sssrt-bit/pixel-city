@@ -22,6 +22,12 @@
 
 想离线漫游，可以从[托管仓库](https://github.com/321sssrt-bit/pixel-guangzhou-pages)下载 `index.html`。两个场景和两首配乐都在这一个文件里。
 
+## 从源码构建广州 H5
+
+使用 Node.js 24 和 Python 3.10 以上版本，在仓库根目录运行 `npm run build`，再用 `npm run preview` 本地预览。生成的 `dist/index.html` 默认打开[新中轴](gz-diorama/)，地址后加 `#baietan` 即可直达[白鹅潭](baietan-diorama/)。
+
+运行 `npm run package` 可同时生成双场景网页包和独立技能包。构建检查、托管范围及两片街区的修改入口见 [H5 交付](docs/h5.md)。
+
 ## 使用 Skill
 
 `$pixel-city` 依赖上游 [Afterbloom Paper Diorama](https://github.com/d8dzmf5mfn/afterbloom-paper-diorama) 的基础技能。将 [.agents/skills/](.agents/skills/) 下的 `pixel-city` 与 `afterbloom-paper-*` 一并复制到 `~/.agents/skills/` 或目标项目的 `.agents/skills/`（若已装上游技能，仅复制 `pixel-city/`），重启会话后用 `$pixel-city` 调用即可。

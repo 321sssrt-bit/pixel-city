@@ -5,10 +5,10 @@
   "type": "module",
   "engines": { "node": ">=24" },
   "scripts": {
-    "test": "node --test gz-diorama/tools/test_*.mjs",
-    "check": "python3 -B gz-diorama/tools/package_h5.py --check",
-    "build": "python3 -B gz-diorama/tools/package_h5.py --site-only",
-    "package": "python3 -B gz-diorama/tools/package_h5.py",
+    "test": "node --test gz-diorama/tools/test_*.mjs baietan-diorama/tools/test_*.mjs",
+    "check": "python3 -B baietan-diorama/tools/package_h5.py --project --check",
+    "build": "python3 -B baietan-diorama/tools/package_h5.py --project --site-only",
+    "package": "python3 -B baietan-diorama/tools/package_h5.py --project",
     "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
   }
 }
