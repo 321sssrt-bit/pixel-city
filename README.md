@@ -7,7 +7,7 @@
 
 ## 在线漫游广州
 
-**[新中轴](https://pixel-guangzhou.monouma.com/)** · **[白鹅潭](https://pixel-guangzhou.monouma.com/#baietan)**
+**[打开广州 H5 · 新中轴](https://pixel-guangzhou.monouma.com/)** · **[直达白鹅潭](https://pixel-guangzhou.monouma.com/#baietan)**
 
 沿新中轴从中信广场走到广州塔，听《珠江跳格》。切到白鹅潭，跟着《西关叹茶》的琵琶和高胡，从万象城望向沙面，经过黄沙，再走进永庆坊的骑楼街。
 
@@ -17,8 +17,8 @@
 
 | 场景 | 白昼 | 夜色 |
 | --- | --- | --- |
-| [新中轴](https://pixel-guangzhou.monouma.com/)<br>[30 秒短片](gz-diorama/proof/guangzhou_72h_timelapse_30s.mp4) | ![广州新中轴白昼全景](gz-diorama/proof/overview_day.png) | ![广州新中轴珠江夜色](gz-diorama/proof/overview_night.png) |
-| [白鹅潭](https://pixel-guangzhou.monouma.com/#baietan)<br>[30 秒短片](baietan-diorama/proof/baietan_72h_timelapse_30s.mp4) | ![白鹅潭江面与沙面红屋顶](baietan-diorama/proof/overview_day.png) | ![白鹅潭夜景与永庆坊灯火](baietan-diorama/proof/overview_night.png) |
+| [新中轴](https://pixel-guangzhou.monouma.com/) | ![广州新中轴白昼全景](gz-diorama/proof/overview_day.png) | ![广州新中轴珠江夜色](gz-diorama/proof/overview_night.png) |
+| [白鹅潭](https://pixel-guangzhou.monouma.com/#baietan) | ![白鹅潭江面与沙面红屋顶](baietan-diorama/proof/overview_day.png) | ![白鹅潭夜景与永庆坊灯火](baietan-diorama/proof/overview_night.png) |
 
 想离线漫游，可以从[托管仓库](https://github.com/321sssrt-bit/pixel-guangzhou-pages)下载 `index.html`。两个场景和两首配乐都在这一个文件里。
 

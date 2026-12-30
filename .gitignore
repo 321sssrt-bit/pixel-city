@@ -10,3 +10,5 @@ node_modules/
 /.sound-originals/
 /dist/
 /release/
+# Keep rendered social videos local.
+/*-diorama/proof/*.mp4
